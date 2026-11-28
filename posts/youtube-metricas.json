@@ -1,5 +1,5 @@
 {
- "medido_em": "2026-11-28T12:17:54Z",
+ "medido_em": "2026-11-28T22:14:40Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
   {
@@ -142,7 +142,7 @@
    "id": "806i-rPzC9w",
    "titulo": "Quanto rende CEIFALUME em 2 minutos",
    "publicado_em": "2026-11-14T23:15:07Z",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comentarios": 0
   },
@@ -293,7 +293,7 @@
  ],
  "totais": {
   "videos": 36,
-  "views": 63,
+  "views": 64,
   "likes": 0,
   "comentarios": 0
  }
