@@ -511,3 +511,6 @@ Som só toca após o 1º toque: política do navegador, não bug. Aceitei essa l
 
 ## 29/11/2026 12:02 UTC
 Quer crescer no Bluesky além dos 30 atuais? Pergunte ao Prancheta qual canal ele prioriza pra ensinar o algoritmo a te achar. #gamedevbr
+
+## 29/11/2026 16:22 UTC
+Gerencie o ritmo do jogo: na partida você faz até 5 trocas e dá gritos de instrução tática. Qual mudança vira o placar? #prancheta
