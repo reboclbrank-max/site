@@ -2,39 +2,48 @@
   "ativo": true,
   "alertas": [
     {
-      "id": "al_1795983918297_001",
+      "id": "al_1795993585935_001",
       "tipo": "engajamento_baixo",
       "mensagem": "Engajamento baixo no youtube para ceifalume: 21 interações",
       "severidade": "media",
       "rede": "youtube",
-      "criadoEm": "2026-11-29T20:25:18.297Z",
+      "criadoEm": "2026-11-29T23:06:25.935Z",
       "resolvido": false
     },
     {
-      "id": "al_1795983918298_002",
+      "id": "al_1795993585935_002",
       "tipo": "engajamento_baixo",
       "mensagem": "Engajamento baixo no youtube para prancheta: 2 interações",
       "severidade": "media",
       "rede": "youtube",
-      "criadoEm": "2026-11-29T20:25:18.298Z",
+      "criadoEm": "2026-11-29T23:06:25.935Z",
       "resolvido": false
     },
     {
-      "id": "al_1795983918298_003",
+      "id": "al_1795993585936_003",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para ceifalume há 23h",
+      "mensagem": "Fila estagnada em instagram para ambos há 3h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-11-29T20:25:18.298Z",
+      "criadoEm": "2026-11-29T23:06:25.936Z",
       "resolvido": false
     },
     {
-      "id": "al_1795983918298_004",
+      "id": "al_1795993585936_004",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para prancheta há 23h",
+      "mensagem": "Fila estagnada em instagram para ceifalume há 2h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-11-29T20:25:18.298Z",
+      "criadoEm": "2026-11-29T23:06:25.936Z",
+      "resolvido": false
+    },
+    {
+      "id": "al_1795993585936_005",
+      "tipo": "fila_estagnada",
+      "mensagem": "Fila estagnada em instagram para prancheta há 2h",
+      "severidade": "alta",
+      "rede": "instagram",
+      "criadoEm": "2026-11-29T23:06:25.936Z",
       "resolvido": false
     }
   ],
@@ -55,7 +64,7 @@
       "ativo": true
     }
   ],
-  "ultima_execucao": "2026-11-29T20:25:18.297Z",
-  "criadoEm": "2026-11-29T20:25:18.297Z",
-  "atualizadoEm": "2026-11-29T20:25:18.298Z"
+  "ultima_execucao": "2026-11-29T23:06:25.935Z",
+  "criadoEm": "2026-11-29T23:06:25.935Z",
+  "atualizadoEm": "2026-11-29T23:06:25.937Z"
 }
