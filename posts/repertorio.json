@@ -1548,6 +1548,52 @@
    "hashtags": 1,
    "nota": 0.692,
    "texto": "137 posts no Instagram hoje: o feed do Ceifalume não para. #gamedevbr"
+  },
+  {
+   "quando": "2026-11-29T12:02:21Z",
+   "canal": "site",
+   "angulo": "pergunta_que_ensina",
+   "assunto": "casa",
+   "fatos": [
+    "medido-video",
+    "medido-instagram-publicacoes-2026-11-22",
+    "medido-bluesky-seguidores-2026-11-22",
+    "medido-youtube-inscritos-2026-11-22",
+    "medido-youtube-shorts-2026-11-22",
+    "medido-instagram-publicacoes-2026-11-23",
+    "medido-bluesky-seguidores-2026-11-23",
+    "medido-youtube-inscritos-2026-11-23",
+    "medido-youtube-shorts-2026-11-23",
+    "medido-instagram-publicacoes-2026-11-25",
+    "medido-bluesky-seguidores-2026-11-25",
+    "medido-youtube-inscritos-2026-11-25",
+    "medido-youtube-shorts-2026-11-25",
+    "medido-instagram-publicacoes-2026-11-26",
+    "medido-views-lvc90miwqs0-2026-11-26",
+    "medido-bluesky-seguidores-2026-11-26",
+    "medido-youtube-inscritos-2026-11-26",
+    "medido-youtube-shorts-2026-11-26",
+    "medido-instagram-publicacoes-2026-11-27",
+    "medido-views-lvc90miwqs0-2026-11-27",
+    "medido-bluesky-seguidores-2026-11-27",
+    "medido-youtube-inscritos-2026-11-27",
+    "medido-youtube-shorts-2026-11-27",
+    "medido-instagram-publicacoes-2026-11-28",
+    "medido-views-lvc90miwqs0-2026-11-28",
+    "medido-bluesky-seguidores-2026-11-28",
+    "medido-youtube-inscritos-2026-11-28",
+    "medido-youtube-shorts-2026-11-28"
+   ],
+   "abertura": "quer crescer",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.846,
+   "texto": "Quer crescer no Bluesky além dos 30 atuais? Pergunte ao Prancheta qual canal ele prioriza pra ensinar o algoritmo a te achar. #gamedevbr"
   }
  ],
  "fatos_de_uma_vez": [
@@ -1691,9 +1737,9 @@
   "medido-youtube-shorts-2026-11-28"
  ],
  "ultimo": {
-  "quando": "2026-11-28T18:21:13Z",
+  "quando": "2026-11-29T12:02:21Z",
   "canal": "site",
-  "angulo": "numero_medido",
+  "angulo": "pergunta_que_ensina",
   "assunto": "casa",
   "fatos": [
    "medido-video",
@@ -1706,7 +1752,6 @@
    "medido-youtube-inscritos-2026-11-23",
    "medido-youtube-shorts-2026-11-23",
    "medido-instagram-publicacoes-2026-11-25",
-   "medido-views-lvc90miwqs0-2026-11-25",
    "medido-bluesky-seguidores-2026-11-25",
    "medido-youtube-inscritos-2026-11-25",
    "medido-youtube-shorts-2026-11-25",
@@ -1726,15 +1771,16 @@
    "medido-youtube-inscritos-2026-11-28",
    "medido-youtube-shorts-2026-11-28"
   ],
-  "abertura": "137 posts",
-  "tipo_abertura": "rotulo",
+  "abertura": "quer crescer",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "rotulo",
+   "pergunta",
+   "frase",
    "frase"
   ],
   "hashtags": 1,
-  "nota": 0.692,
-  "texto": "137 posts no Instagram hoje: o feed do Ceifalume não para. #gamedevbr"
+  "nota": 0.846,
+  "texto": "Quer crescer no Bluesky além dos 30 atuais? Pergunte ao Prancheta qual canal ele prioriza pra ensinar o algoritmo a te achar. #gamedevbr"
  },
  "publicacoes": [
   {
@@ -2329,6 +2375,17 @@
    "texto": "137 posts no Instagram hoje: o feed do Ceifalume não para. #gamedevbr",
    "titulo": "137 posts no Instagram hoje: o feed do Ceifalume não para.",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-11-29T12:02:21Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Quer crescer no Bluesky além dos 30 atuais? Pergunte ao Prancheta qual canal ele prioriza pra ensinar o algoritmo a te achar. #gamedevbr",
+   "titulo": "Quer crescer no Bluesky além dos 30 atuais?",
+   "nota": 0.846,
    "tipo": "publicacao"
   }
  ]

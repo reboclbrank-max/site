@@ -508,3 +508,6 @@ Som só toca após o 1º toque: política do navegador, não bug. Aceitei essa l
 
 ## 28/11/2026 18:21 UTC
 137 posts no Instagram hoje: o feed do Ceifalume não para. #gamedevbr
+
+## 29/11/2026 12:02 UTC
+Quer crescer no Bluesky além dos 30 atuais? Pergunte ao Prancheta qual canal ele prioriza pra ensinar o algoritmo a te achar. #gamedevbr
