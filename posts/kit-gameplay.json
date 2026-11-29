@@ -2356,12 +2356,12 @@
    "slug": "prancheta",
    "angulo": null,
    "origem_do_texto": "molde (o redator recusou todos os ângulos)",
-   "estrategia": "pressao_rapida",
-   "vinheta": "2c4643a0334e",
+   "estrategia": "posse_normal",
+   "vinheta": "049522152927",
    "numeros": {
-    "passos": 17,
-    "passos_confirmados": 14,
-    "toques_partida": 8
+    "passos": 12,
+    "passos_confirmados": 9,
+    "toques_partida": 5
    },
    "arquivo": "media/gameplay/prancheta-gameplay.mp4",
    "capa": "media/gameplay/prancheta-capa.png",
@@ -2370,8 +2370,8 @@
     720
    ],
    "formato": "vídeo normal (16:9)",
-   "titulo": "PRANCHETA: pressão na instrução e a partida até o fim · 8 toques",
-   "descricao": "Gravação automática do PRANCHETA: o agente atravessou menu, carreira, escolha de clube e staff até a prancheta tática, e jogou a partida com o plano recomendado.\n\nA cena desta vez foi \"pressao_rapida\": 17 passos, 14 confirmados por mudança de tela.\n\nNa partida foram 8 toques registrados pelo gravador.\n\nFonte: posts/cenas.json (partida 2c4643a0334e, conferida em 2026-11-29).\n\nJogo: PRANCHETA — simulador de gestão de futebol 100% fictício, Godot, feito no Brasil.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/prancheta/\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\n#prancheta #godot",
+   "titulo": "PRANCHETA: a partida inteira sem mexer no plano do staff · 5 toques",
+   "descricao": "Gravação automática do PRANCHETA: o agente atravessou menu, carreira, escolha de clube e staff até a prancheta tática, e jogou a partida com o plano recomendado.\n\nA cena desta vez foi \"posse_normal\": 12 passos, 9 confirmados por mudança de tela.\n\nNa partida foram 5 toques registrados pelo gravador.\n\nFonte: posts/cenas.json (partida 049522152927, conferida em 2026-11-29).\n\nJogo: PRANCHETA — simulador de gestão de futebol 100% fictício, Godot, feito no Brasil.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/prancheta/\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\n#prancheta #godot",
    "tags": [
     "prancheta",
     "manager de futebol",
@@ -2387,7 +2387,7 @@
    "feito_para_criancas": "não",
    "origem": "Gameplay: gravado automaticamente do PRANCHETA rodando no build web do itch.io. A trilha é sintetizada pelo script de produção e as legendas descrevem o que o agente fez na partida.",
    "arquivo_existe": true,
-   "bytes": 1124110,
+   "bytes": 1099448,
    "capa_existe": true
   }
  ],
