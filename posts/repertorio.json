@@ -1619,6 +1619,30 @@
    "hashtags": 1,
    "nota": 0.846,
    "texto": "Gerencie o ritmo do jogo: na partida você faz até 5 trocas e dá gritos de instrução tática. Qual mudança vira o placar? #prancheta"
+  },
+  {
+   "quando": "2026-11-29T20:41:56Z",
+   "canal": "site",
+   "angulo": "dica_de_jogador",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "perdeu o",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "rotulo",
+    "frase"
+   ],
+   "hashtags": 2,
+   "nota": 0.846,
+   "texto": "Perdeu o time no 2º tempo? Não guarde trocas pro fim: use as 5 paradas pra mudar postura e dar instrução tática no intervalo. #prancheta #jogobrasileiro"
   }
  ],
  "fatos_de_uma_vez": [
@@ -1762,29 +1786,28 @@
   "medido-youtube-shorts-2026-11-28"
  ],
  "ultimo": {
-  "quando": "2026-11-29T16:22:29Z",
+  "quando": "2026-11-29T20:41:56Z",
   "canal": "site",
-  "angulo": "pergunta_ao_publico",
+  "angulo": "dica_de_jogador",
   "assunto": "prancheta",
   "fatos": [
    "prancheta-trocas",
    "prancheta-narracao",
-   "prancheta-ficticio",
    "prancheta-divisoes",
    "prancheta-mercado",
    "prancheta-acessibilidade",
    "prancheta-guia"
   ],
-  "abertura": "gerencie o",
-  "tipo_abertura": "rotulo",
+  "abertura": "perdeu o",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "rotulo",
    "pergunta",
+   "rotulo",
    "frase"
   ],
-  "hashtags": 1,
+  "hashtags": 2,
   "nota": 0.846,
-  "texto": "Gerencie o ritmo do jogo: na partida você faz até 5 trocas e dá gritos de instrução tática. Qual mudança vira o placar? #prancheta"
+  "texto": "Perdeu o time no 2º tempo? Não guarde trocas pro fim: use as 5 paradas pra mudar postura e dar instrução tática no intervalo. #prancheta #jogobrasileiro"
  },
  "publicacoes": [
   {
@@ -2400,6 +2423,17 @@
    "fatos": [],
    "texto": "Gerencie o ritmo do jogo: na partida você faz até 5 trocas e dá gritos de instrução tática. Qual mudança vira o placar? #prancheta",
    "titulo": "Gerencie o ritmo do jogo: na partida você faz até 5 trocas e dá gritos de instrução táti",
+   "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-11-29T20:41:56Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Perdeu o time no 2º tempo? Não guarde trocas pro fim: use as 5 paradas pra mudar postura e dar instrução tática no intervalo. #prancheta #jogobrasileiro",
+   "titulo": "Perdeu o time no 2º tempo?",
    "nota": 0.846,
    "tipo": "publicacao"
   }

@@ -514,3 +514,6 @@ Quer crescer no Bluesky além dos 30 atuais? Pergunte ao Prancheta qual canal el
 
 ## 29/11/2026 16:22 UTC
 Gerencie o ritmo do jogo: na partida você faz até 5 trocas e dá gritos de instrução tática. Qual mudança vira o placar? #prancheta
+
+## 29/11/2026 20:42 UTC
+Perdeu o time no 2º tempo? Não guarde trocas pro fim: use as 5 paradas pra mudar postura e dar instrução tática no intervalo. #prancheta #jogobrasileiro
