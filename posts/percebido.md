@@ -1,15 +1,14 @@
 # O que precisa ser feito
 
-Gerado em 2026-11-29T12:20:15Z pelo próprio ciclo, olhando o estado medido (não o relógio).
+Gerado em 2026-11-29T12:40:13Z pelo próprio ciclo, olhando o estado medido (não o relógio).
 
 > necessidade sem número não entra; o robô enfileira o que pode fazer e entrega ao dono o que só ele pode decidir.
 
-## O robô já colocou na fila (2)
+## O robô já colocou na fila (1)
 
 | o que | por quê (medido) | como | verifica |
 | --- | --- | --- | --- |
-| meta parada: Instagram: seguidores | 0 em 46 dias — o ritmo medido é 0,0/dia; empurrar de novo é repetir o que não funcionou | procurar outra abordagem antes de publicar de novo sobre esta meta | o número observado se move, ou o dono aposenta a meta (posts/metas.json) |
-| meta parada: YouTube: inscritos | 24 em 46 dias — o ritmo medido é 0,0/dia; empurrar de novo é repetir o que não funcionou | procurar outra abordagem antes de publicar de novo sobre esta meta | o número observado se move, ou o dono aposenta a meta (posts/metas.json) |
+| meta parada: Instagram: seguidores | 0 em 47 dias — o ritmo medido é 0,0/dia; empurrar de novo é repetir o que não funcionou | procurar outra abordagem antes de publicar de novo sobre esta meta | o número observado se move, ou o dono aposenta a meta (posts/metas.json) |
 
 ## Espera o dono (2)
 
