@@ -3193,10 +3193,12 @@
    "estado": "pendente",
    "tentativas": 0,
    "criada": "2026-11-28T20:20:23Z",
-   "executada": null,
-   "resultado": null,
+   "executada": "2026-11-29T18:20:24Z",
+   "resultado": "adiada: RESUMO: cadencia=PULADO (intervalo minimo entre ciclos) | instagram: vez pedida ao publicar-instagram.yml",
    "motivo": "decisão do relógio",
-   "chave": "publicar-2026112820"
+   "chave": "publicar-2026112820",
+   "adiamentos": 1,
+   "adiada_em": "2026-11-29T18:20:25Z"
   },
   {
    "id": "medir-20261129T004019Z",
@@ -3270,6 +3272,18 @@
    "resultado": null,
    "motivo": "decisão do relógio",
    "chave": "publicar-2026112914"
+  },
+  {
+   "id": "publicar-20261129T182024Z",
+   "tipo": "publicar",
+   "prioridade": 60,
+   "estado": "pendente",
+   "tentativas": 0,
+   "criada": "2026-11-29T18:20:24Z",
+   "executada": null,
+   "resultado": null,
+   "motivo": "decisão do relógio",
+   "chave": "publicar-2026112918"
   }
  ],
  "recusadas": [
