@@ -517,3 +517,6 @@ Gerencie o ritmo do jogo: na partida você faz até 5 trocas e dá gritos de ins
 
 ## 29/11/2026 20:42 UTC
 Perdeu o time no 2º tempo? Não guarde trocas pro fim: use as 5 paradas pra mudar postura e dar instrução tática no intervalo. #prancheta #jogobrasileiro
+
+## 30/11/2026 14:02 UTC
+No Prancheta, você escolhe o texto: 16, 18 ou 20. Testando o modo? Conte o que achou! #prancheta

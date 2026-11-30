@@ -1643,6 +1643,32 @@
    "hashtags": 2,
    "nota": 0.846,
    "texto": "Perdeu o time no 2º tempo? Não guarde trocas pro fim: use as 5 paradas pra mudar postura e dar instrução tática no intervalo. #prancheta #jogobrasileiro"
+  },
+  {
+   "quando": "2026-11-30T14:01:31Z",
+   "canal": "site",
+   "angulo": "convite_a_testar",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-offline",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "no prancheta,",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "pergunta",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "No Prancheta, você escolhe o texto: 16, 18 ou 20. Testando o modo? Conte o que achou! #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -1786,28 +1812,30 @@
   "medido-youtube-shorts-2026-11-28"
  ],
  "ultimo": {
-  "quando": "2026-11-29T20:41:56Z",
+  "quando": "2026-11-30T14:01:31Z",
   "canal": "site",
-  "angulo": "dica_de_jogador",
+  "angulo": "convite_a_testar",
   "assunto": "prancheta",
   "fatos": [
    "prancheta-trocas",
    "prancheta-narracao",
    "prancheta-divisoes",
    "prancheta-mercado",
+   "prancheta-offline",
    "prancheta-acessibilidade",
    "prancheta-guia"
   ],
-  "abertura": "perdeu o",
-  "tipo_abertura": "frase",
+  "abertura": "no prancheta,",
+  "tipo_abertura": "rotulo",
   "esqueleto": [
-   "pergunta",
    "rotulo",
+   "pergunta",
+   "frase",
    "frase"
   ],
-  "hashtags": 2,
-  "nota": 0.846,
-  "texto": "Perdeu o time no 2º tempo? Não guarde trocas pro fim: use as 5 paradas pra mudar postura e dar instrução tática no intervalo. #prancheta #jogobrasileiro"
+  "hashtags": 1,
+  "nota": 0.769,
+  "texto": "No Prancheta, você escolhe o texto: 16, 18 ou 20. Testando o modo? Conte o que achou! #prancheta"
  },
  "publicacoes": [
   {
@@ -2435,6 +2463,17 @@
    "texto": "Perdeu o time no 2º tempo? Não guarde trocas pro fim: use as 5 paradas pra mudar postura e dar instrução tática no intervalo. #prancheta #jogobrasileiro",
    "titulo": "Perdeu o time no 2º tempo?",
    "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-11-30T14:01:31Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "No Prancheta, você escolhe o texto: 16, 18 ou 20. Testando o modo? Conte o que achou! #prancheta",
+   "titulo": "No Prancheta, você escolhe o texto: 16, 18 ou 20.",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]
