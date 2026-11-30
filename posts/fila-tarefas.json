@@ -3089,11 +3089,11 @@
    "id": "pesquisar-20261128T062019Z",
    "tipo": "pesquisar",
    "prioridade": 95,
-   "estado": "pendente",
+   "estado": "feito",
    "tentativas": 0,
    "criada": "2026-11-28T06:20:19Z",
-   "executada": null,
-   "resultado": null,
+   "executada": "2026-11-30T06:00:21Z",
+   "resultado": "meta em risco: None (falta None · None/dia)\nformatos a evitar: comentário em post alheio\ntema do dia: ⚽ Sou TÉCNICO, não jogador.\nPRANCHETA é um manager de futebol 100% fictício: des\nhorário: sem prova estatística: mantém a janela do calendário\nplano gravado em posts/plano-do-dia.json",
    "motivo": "meta parada: Instagram: seguidores: 0 em 45 dias — o ritmo medido é 0,0/dia; empurrar de novo é repetir o que não funcionou",
    "chave": "parada-Instagram: seguidores",
    "origem": "perceber"
@@ -3311,18 +3311,6 @@
   }
  ],
  "recusadas": [
-  {
-   "tipo": "publicar",
-   "motivo": "empurrar a meta: YouTube: inscritos: faltam 16 e o ritmo necessário é 1.78 por dia",
-   "quando": "2026-11-07T02:55:14Z",
-   "teto": 3,
-   "ja_pendentes": 3,
-   "esperando": [
-    "publicar-20261106T203527Z",
-    "publicar-20261107T001953Z",
-    "publicar-20261107T025514Z"
-   ]
-  },
   {
    "tipo": "publicar",
    "motivo": "empurrar a meta: YouTube: inscritos: faltam 16 e o ritmo necessário é 3.2 por dia (prazo em 5 dias)",
@@ -3909,6 +3897,18 @@
     "publicar-20261128T202023Z",
     "publicar-20261129T140025Z",
     "publicar-20261129T182024Z"
+   ]
+  },
+  {
+   "tipo": "pesquisar",
+   "motivo": "decisão do relógio",
+   "quando": "2026-11-30T06:00:21Z",
+   "teto": 3,
+   "ja_pendentes": 3,
+   "esperando": [
+    "pesquisar-20261107T064637Z",
+    "pesquisar-20261128T062019Z",
+    "pesquisar-20261129T062025Z"
    ]
   }
  ]
