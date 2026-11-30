@@ -1,5 +1,5 @@
 {
- "quando": "2026-11-30T06:00:21Z",
+ "quando": "2026-11-30T06:20:15Z",
  "_lei": "necessidade sem número não entra; o robô enfileira o que pode fazer e entrega ao dono o que só ele pode decidir.",
  "robo": [
   {
@@ -32,10 +32,12 @@
    "chave": "dono-segredo-nostr"
   }
  ],
- "enfileiradas": [],
+ "enfileiradas": [
+  "pesquisar-20261130T062015Z"
+ ],
  "contagem": {
   "robo": 1,
   "dono": 2,
-  "enfileiradas": 0
+  "enfileiradas": 1
  }
 }
