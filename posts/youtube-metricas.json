@@ -1,5 +1,5 @@
 {
- "medido_em": "2026-11-29T22:15:12Z",
+ "medido_em": "2026-11-30T14:23:42Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
   {
@@ -30,7 +30,7 @@
    "id": "kbIZYGerREs",
    "titulo": "De 25 a 662 moedas em 2 min de CEIFALUME",
    "publicado_em": "2026-11-21T19:37:41Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comentarios": 0
   },
@@ -286,14 +286,14 @@
    "id": "f5kQFOQs0To",
    "titulo": "CEIFALUME 0.1 — jogo idle de fazenda noturna (jogo indie brasileiro) — gameplay gravado no navegador",
    "publicado_em": "2026-11-04T05:17:56Z",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comentarios": 0
   }
  ],
  "totais": {
   "videos": 36,
-  "views": 67,
+  "views": 69,
   "likes": 0,
   "comentarios": 0
  }
