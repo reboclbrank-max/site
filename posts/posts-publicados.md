@@ -520,3 +520,6 @@ Perdeu o time no 2º tempo? Não guarde trocas pro fim: use as 5 paradas pra mud
 
 ## 30/11/2026 14:02 UTC
 No Prancheta, você escolhe o texto: 16, 18 ou 20. Testando o modo? Conte o que achou! #prancheta
+
+## 30/11/2026 16:23 UTC
+1. Abra no navegador ou instale no Android 2. Toque na tela para colher a primeira safra 3. Compre celeiro, poço e lanterna entre as 6 melhorias #ceifalume
