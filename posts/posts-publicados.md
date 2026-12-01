@@ -523,3 +523,6 @@ No Prancheta, você escolhe o texto: 16, 18 ou 20. Testando o modo? Conte o que 
 
 ## 30/11/2026 16:23 UTC
 1. Abra no navegador ou instale no Android 2. Toque na tela para colher a primeira safra 3. Compre celeiro, poço e lanterna entre as 6 melhorias #ceifalume
+
+## 01/12/2026 12:01 UTC
+Fazer jogo solo é trocar o chapéu toda hora: dev, teste, comunidade. No Discord da casa, o canal Ceifalume recebe feedback e bugs. #gamedevbr

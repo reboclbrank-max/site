@@ -1695,6 +1695,26 @@
    "hashtags": 1,
    "nota": 0.692,
    "texto": "1. Abra no navegador ou instale no Android 2. Toque na tela para colher a primeira safra 3. Compre celeiro, poço e lanterna entre as 6 melhorias #ceifalume"
+  },
+  {
+   "quando": "2026-12-01T12:01:33Z",
+   "canal": "site",
+   "angulo": "ponte_de_canal",
+   "assunto": "oficio",
+   "fatos": [
+    "oficio-devlog",
+    "oficio-discord"
+   ],
+   "abertura": "fazer jogo",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.692,
+   "texto": "Fazer jogo solo é trocar o chapéu toda hora: dev, teste, comunidade. No Discord da casa, o canal Ceifalume recebe feedback e bugs. #gamedevbr"
   }
  ],
  "fatos_de_uma_vez": [
@@ -1838,30 +1858,24 @@
   "medido-youtube-shorts-2026-11-28"
  ],
  "ultimo": {
-  "quando": "2026-11-30T16:21:43Z",
+  "quando": "2026-12-01T12:01:33Z",
   "canal": "site",
-  "angulo": "tres_passos",
-  "assunto": "ceifalume",
+  "angulo": "ponte_de_canal",
+  "assunto": "oficio",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-apk",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias"
+   "oficio-devlog",
+   "oficio-discord"
   ],
-  "abertura": "1. abra",
+  "abertura": "fazer jogo",
   "tipo_abertura": "frase",
   "esqueleto": [
-   "passo",
    "frase",
    "frase",
    "frase"
   ],
   "hashtags": 1,
   "nota": 0.692,
-  "texto": "1. Abra no navegador ou instale no Android 2. Toque na tela para colher a primeira safra 3. Compre celeiro, poço e lanterna entre as 6 melhorias #ceifalume"
+  "texto": "Fazer jogo solo é trocar o chapéu toda hora: dev, teste, comunidade. No Discord da casa, o canal Ceifalume recebe feedback e bugs. #gamedevbr"
  },
  "publicacoes": [
   {
@@ -2510,6 +2524,17 @@
    "fatos": [],
    "texto": "1. Abra no navegador ou instale no Android 2. Toque na tela para colher a primeira safra 3. Compre celeiro, poço e lanterna entre as 6 melhorias #ceifalume",
    "titulo": "Ceifalume — 1. Abra no navegador ou instale no Android 2. Toque na tela para colher a pr",
+   "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-01T12:01:33Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Fazer jogo solo é trocar o chapéu toda hora: dev, teste, comunidade. No Discord da casa, o canal Ceifalume recebe feedback e bugs. #gamedevbr",
+   "titulo": "Fazer jogo solo é trocar o chapéu toda hora: dev, teste, comunidade.",
    "nota": 0.692,
    "tipo": "publicacao"
   }
