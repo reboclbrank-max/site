@@ -2,48 +2,48 @@
   "ativo": true,
   "alertas": [
     {
-      "id": "al_1796052261617_001",
+      "id": "al_1796089765918_001",
       "tipo": "engajamento_baixo",
       "mensagem": "Engajamento baixo no youtube para ceifalume: 22 interações",
       "severidade": "media",
       "rede": "youtube",
-      "criadoEm": "2026-11-30T15:24:21.617Z",
+      "criadoEm": "2026-12-01T01:49:25.918Z",
       "resolvido": false
     },
     {
-      "id": "al_1796052261617_002",
+      "id": "al_1796089765918_002",
       "tipo": "engajamento_baixo",
       "mensagem": "Engajamento baixo no youtube para prancheta: 2 interações",
       "severidade": "media",
       "rede": "youtube",
-      "criadoEm": "2026-11-30T15:24:21.617Z",
+      "criadoEm": "2026-12-01T01:49:25.918Z",
       "resolvido": false
     },
     {
-      "id": "al_1796052261618_003",
+      "id": "al_1796089765918_003",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para ambos há 19h",
+      "mensagem": "Fila estagnada em instagram para ambos há 5h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-11-30T15:24:21.618Z",
+      "criadoEm": "2026-12-01T01:49:25.918Z",
       "resolvido": false
     },
     {
-      "id": "al_1796052261618_004",
+      "id": "al_1796089765918_004",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para ceifalume há 18h",
+      "mensagem": "Fila estagnada em instagram para ceifalume há 4h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-11-30T15:24:21.618Z",
+      "criadoEm": "2026-12-01T01:49:25.918Z",
       "resolvido": false
     },
     {
-      "id": "al_1796052261618_005",
+      "id": "al_1796089765919_005",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para prancheta há 18h",
+      "mensagem": "Fila estagnada em instagram para prancheta há 4h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-11-30T15:24:21.618Z",
+      "criadoEm": "2026-12-01T01:49:25.919Z",
       "resolvido": false
     }
   ],
@@ -64,7 +64,7 @@
       "ativo": true
     }
   ],
-  "ultima_execucao": "2026-11-30T15:24:21.617Z",
-  "criadoEm": "2026-11-30T15:24:21.617Z",
-  "atualizadoEm": "2026-11-30T15:24:21.618Z"
+  "ultima_execucao": "2026-12-01T01:49:25.918Z",
+  "criadoEm": "2026-12-01T01:49:25.917Z",
+  "atualizadoEm": "2026-12-01T01:49:25.920Z"
 }
