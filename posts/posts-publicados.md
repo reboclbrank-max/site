@@ -526,3 +526,6 @@ No Prancheta, você escolhe o texto: 16, 18 ou 20. Testando o modo? Conte o que 
 
 ## 01/12/2026 12:01 UTC
 Fazer jogo solo é trocar o chapéu toda hora: dev, teste, comunidade. No Discord da casa, o canal Ceifalume recebe feedback e bugs. #gamedevbr
+
+## 01/12/2026 16:25 UTC
+No navegador ou no Android: Ceifalume é uma fazenda idle noturna; o APK tem 79 MB, mas fica fora da Play Store.

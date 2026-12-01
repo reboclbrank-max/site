@@ -1715,6 +1715,29 @@
    "hashtags": 1,
    "nota": 0.692,
    "texto": "Fazer jogo solo é trocar o chapéu toda hora: dev, teste, comunidade. No Discord da casa, o canal Ceifalume recebe feedback e bugs. #gamedevbr"
+  },
+  {
+   "quando": "2026-12-01T16:24:55Z",
+   "canal": "site",
+   "angulo": "comparacao_honesta",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-8h",
+    "ceifalume-chuva",
+    "ceifalume-tutorial",
+    "ceifalume-apk",
+    "ceifalume-save",
+    "ceifalume-culturas",
+    "ceifalume-melhorias"
+   ],
+   "abertura": "no navegador",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo"
+   ],
+   "hashtags": 0,
+   "nota": 0.692,
+   "texto": "No navegador ou no Android: Ceifalume é uma fazenda idle noturna; o APK tem 79 MB, mas fica fora da Play Store."
   }
  ],
  "fatos_de_uma_vez": [
@@ -1858,24 +1881,27 @@
   "medido-youtube-shorts-2026-11-28"
  ],
  "ultimo": {
-  "quando": "2026-12-01T12:01:33Z",
+  "quando": "2026-12-01T16:24:55Z",
   "canal": "site",
-  "angulo": "ponte_de_canal",
-  "assunto": "oficio",
+  "angulo": "comparacao_honesta",
+  "assunto": "ceifalume",
   "fatos": [
-   "oficio-devlog",
-   "oficio-discord"
+   "ceifalume-8h",
+   "ceifalume-chuva",
+   "ceifalume-tutorial",
+   "ceifalume-apk",
+   "ceifalume-save",
+   "ceifalume-culturas",
+   "ceifalume-melhorias"
   ],
-  "abertura": "fazer jogo",
-  "tipo_abertura": "frase",
+  "abertura": "no navegador",
+  "tipo_abertura": "rotulo",
   "esqueleto": [
-   "frase",
-   "frase",
-   "frase"
+   "rotulo"
   ],
-  "hashtags": 1,
+  "hashtags": 0,
   "nota": 0.692,
-  "texto": "Fazer jogo solo é trocar o chapéu toda hora: dev, teste, comunidade. No Discord da casa, o canal Ceifalume recebe feedback e bugs. #gamedevbr"
+  "texto": "No navegador ou no Android: Ceifalume é uma fazenda idle noturna; o APK tem 79 MB, mas fica fora da Play Store."
  },
  "publicacoes": [
   {
@@ -2535,6 +2561,17 @@
    "fatos": [],
    "texto": "Fazer jogo solo é trocar o chapéu toda hora: dev, teste, comunidade. No Discord da casa, o canal Ceifalume recebe feedback e bugs. #gamedevbr",
    "titulo": "Fazer jogo solo é trocar o chapéu toda hora: dev, teste, comunidade.",
+   "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-01T16:24:55Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "No navegador ou no Android: Ceifalume é uma fazenda idle noturna; o APK tem 79 MB, mas fica fora da Play Store.",
+   "titulo": "No navegador ou no Android: Ceifalume é uma fazenda idle noturna; o APK tem 79 MB, mas f",
    "nota": 0.692,
    "tipo": "publicacao"
   }
