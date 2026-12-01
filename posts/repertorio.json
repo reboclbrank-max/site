@@ -1738,6 +1738,29 @@
    "hashtags": 0,
    "nota": 0.692,
    "texto": "No navegador ou no Android: Ceifalume é uma fazenda idle noturna; o APK tem 79 MB, mas fica fora da Play Store."
+  },
+  {
+   "quando": "2026-12-01T20:42:59Z",
+   "canal": "site",
+   "angulo": "pergunta_que_ensina",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "voce ja",
+   "tipo_abertura": "voce",
+   "esqueleto": [
+    "pergunta",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "Você já organizou contratos e empréstimos de futebol usando apenas uma prancheta no navegador do Android? #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -1881,27 +1904,27 @@
   "medido-youtube-shorts-2026-11-28"
  ],
  "ultimo": {
-  "quando": "2026-12-01T16:24:55Z",
+  "quando": "2026-12-01T20:42:59Z",
   "canal": "site",
-  "angulo": "comparacao_honesta",
-  "assunto": "ceifalume",
+  "angulo": "pergunta_que_ensina",
+  "assunto": "prancheta",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-apk",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-acessibilidade",
+   "prancheta-guia"
   ],
-  "abertura": "no navegador",
-  "tipo_abertura": "rotulo",
+  "abertura": "voce ja",
+  "tipo_abertura": "voce",
   "esqueleto": [
-   "rotulo"
+   "pergunta",
+   "frase"
   ],
-  "hashtags": 0,
-  "nota": 0.692,
-  "texto": "No navegador ou no Android: Ceifalume é uma fazenda idle noturna; o APK tem 79 MB, mas fica fora da Play Store."
+  "hashtags": 1,
+  "nota": 0.769,
+  "texto": "Você já organizou contratos e empréstimos de futebol usando apenas uma prancheta no navegador do Android? #prancheta"
  },
  "publicacoes": [
   {
@@ -2573,6 +2596,17 @@
    "texto": "No navegador ou no Android: Ceifalume é uma fazenda idle noturna; o APK tem 79 MB, mas fica fora da Play Store.",
    "titulo": "No navegador ou no Android: Ceifalume é uma fazenda idle noturna; o APK tem 79 MB, mas f",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-01T20:42:59Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Você já organizou contratos e empréstimos de futebol usando apenas uma prancheta no navegador do Android? #prancheta",
+   "titulo": "Você já organizou contratos e empréstimos de futebol usando apenas uma prancheta no nave",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]

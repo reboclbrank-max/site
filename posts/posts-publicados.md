@@ -529,3 +529,6 @@ Fazer jogo solo é trocar o chapéu toda hora: dev, teste, comunidade. No Discor
 
 ## 01/12/2026 16:25 UTC
 No navegador ou no Android: Ceifalume é uma fazenda idle noturna; o APK tem 79 MB, mas fica fora da Play Store.
+
+## 01/12/2026 20:43 UTC
+Você já organizou contratos e empréstimos de futebol usando apenas uma prancheta no navegador do Android? #prancheta
