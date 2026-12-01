@@ -3,17 +3,10 @@
  "versao": 1,
  "ultima_publicacao": "2026-11-30T20:40:22Z",
  "ultima_medicao": "2026-12-01T00:20:24Z",
- "ultima_pesquisa": "2026-11-30T06:00:21Z",
+ "ultima_pesquisa": "2026-12-01T06:00:21Z",
  "ultima_aprendizagem": "2026-11-30T07:00:17Z",
- "pulsos": 1043,
+ "pulsos": 1044,
  "historico": [
-  {
-   "quando": "2026-11-30T12:00:17Z",
-   "acao": "medir",
-   "motivo": "fila: [publicar-20261129T140025Z] decisão do relógio; fila: [medir-20261130T120017Z] decisão do relógio",
-   "codigo": 0,
-   "saida": "fila: 2 de 2 tarefa(s) feita(s) neste pulso"
-  },
   {
    "quando": "2026-11-30T12:20:16Z",
    "acao": "dormir",
@@ -286,6 +279,13 @@
    "motivo": "teto diario atingido (5 de 5)",
    "codigo": 0,
    "saida": "nada a fazer (dormir)"
+  },
+  {
+   "quando": "2026-12-01T06:00:21Z",
+   "acao": "pesquisar",
+   "motivo": "fila: [pesquisar-20261129T062025Z] meta parada: YouTube: inscritos: 24 em 46 dias — o ritmo medido é 0,0/dia; empurrar de novo é repetir o que não funcionou",
+   "codigo": 0,
+   "saida": "fila: 1 de 1 tarefa(s) feita(s) neste pulso"
   }
  ]
 }
