@@ -538,3 +538,6 @@ O som só toca depois do primeiro toque, política do navegador. #prancheta
 
 ## 02/12/2026 14:24 UTC
 Faça até 5 trocas durante o jogo: pause, acesse o painel tático, escolha quem sai e quem entra, depois confirme. #prancheta
+
+## 02/12/2026 16:31 UTC
+Ceifalume 0.1 saiu em dezessete de setembro de vinte e vinte e seis. Feito no Godot 4. Jogue no navegador ou Android.

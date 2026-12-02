@@ -1802,6 +1802,25 @@
    "hashtags": 1,
    "nota": 0.769,
    "texto": "Faça até 5 trocas durante o jogo: pause, acesse o painel tático, escolha quem sai e quem entra, depois confirme. #prancheta"
+  },
+  {
+   "quando": "2026-12-02T16:31:21Z",
+   "canal": "site",
+   "angulo": "marco_com_data",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-versao"
+   ],
+   "abertura": "ceifalume 0.1",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "convite"
+   ],
+   "hashtags": 0,
+   "nota": 0.692,
+   "texto": "Ceifalume 0.1 saiu em dezessete de setembro de vinte e vinte e seis. Feito no Godot 4. Jogue no navegador ou Android."
   }
  ],
  "fatos_de_uma_vez": [
@@ -1945,27 +1964,23 @@
   "medido-youtube-shorts-2026-11-28"
  ],
  "ultimo": {
-  "quando": "2026-12-02T14:23:36Z",
+  "quando": "2026-12-02T16:31:21Z",
   "canal": "site",
-  "angulo": "mecanica_por_dentro",
-  "assunto": "prancheta",
+  "angulo": "marco_com_data",
+  "assunto": "ceifalume",
   "fatos": [
-   "prancheta-trocas",
-   "prancheta-narracao",
-   "prancheta-divisoes",
-   "prancheta-mercado",
-   "prancheta-acessibilidade",
-   "prancheta-guia"
+   "ceifalume-versao"
   ],
-  "abertura": "faca ate",
-  "tipo_abertura": "rotulo",
+  "abertura": "ceifalume 0.1",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "rotulo",
-   "frase"
+   "frase",
+   "frase",
+   "convite"
   ],
-  "hashtags": 1,
-  "nota": 0.769,
-  "texto": "Faça até 5 trocas durante o jogo: pause, acesse o painel tático, escolha quem sai e quem entra, depois confirme. #prancheta"
+  "hashtags": 0,
+  "nota": 0.692,
+  "texto": "Ceifalume 0.1 saiu em dezessete de setembro de vinte e vinte e seis. Feito no Godot 4. Jogue no navegador ou Android."
  },
  "publicacoes": [
   {
@@ -2670,6 +2685,17 @@
    "texto": "Faça até 5 trocas durante o jogo: pause, acesse o painel tático, escolha quem sai e quem entra, depois confirme. #prancheta",
    "titulo": "Faça até 5 trocas durante o jogo: pause, acesse o painel tático, escolha quem sai e quem",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-02T16:31:21Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Ceifalume 0.1 saiu em dezessete de setembro de vinte e vinte e seis. Feito no Godot 4. Jogue no navegador ou Android.",
+   "titulo": "Ceifalume 0.1 saiu em dezessete de setembro de vinte e vinte e seis.",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]
