@@ -532,3 +532,6 @@ No navegador ou no Android: Ceifalume é uma fazenda idle noturna; o APK tem 79 
 
 ## 01/12/2026 20:43 UTC
 Você já organizou contratos e empréstimos de futebol usando apenas uma prancheta no navegador do Android? #prancheta
+
+## 02/12/2026 12:02 UTC
+O som só toca depois do primeiro toque, política do navegador. #prancheta

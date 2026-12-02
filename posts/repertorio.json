@@ -1761,6 +1761,24 @@
    "hashtags": 1,
    "nota": 0.769,
    "texto": "Você já organizou contratos e empréstimos de futebol usando apenas uma prancheta no navegador do Android? #prancheta"
+  },
+  {
+   "quando": "2026-12-02T12:01:46Z",
+   "canal": "site",
+   "angulo": "bastidor_de_erro",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-som"
+   ],
+   "abertura": "o som",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.692,
+   "texto": "O som só toca depois do primeiro toque, política do navegador. #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -1904,27 +1922,22 @@
   "medido-youtube-shorts-2026-11-28"
  ],
  "ultimo": {
-  "quando": "2026-12-01T20:42:59Z",
+  "quando": "2026-12-02T12:01:46Z",
   "canal": "site",
-  "angulo": "pergunta_que_ensina",
+  "angulo": "bastidor_de_erro",
   "assunto": "prancheta",
   "fatos": [
-   "prancheta-trocas",
-   "prancheta-narracao",
-   "prancheta-divisoes",
-   "prancheta-mercado",
-   "prancheta-acessibilidade",
-   "prancheta-guia"
+   "prancheta-som"
   ],
-  "abertura": "voce ja",
-  "tipo_abertura": "voce",
+  "abertura": "o som",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "pergunta",
+   "frase",
    "frase"
   ],
   "hashtags": 1,
-  "nota": 0.769,
-  "texto": "Você já organizou contratos e empréstimos de futebol usando apenas uma prancheta no navegador do Android? #prancheta"
+  "nota": 0.692,
+  "texto": "O som só toca depois do primeiro toque, política do navegador. #prancheta"
  },
  "publicacoes": [
   {
@@ -2607,6 +2620,17 @@
    "texto": "Você já organizou contratos e empréstimos de futebol usando apenas uma prancheta no navegador do Android? #prancheta",
    "titulo": "Você já organizou contratos e empréstimos de futebol usando apenas uma prancheta no nave",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-02T12:01:46Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "O som só toca depois do primeiro toque, política do navegador. #prancheta",
+   "titulo": "O som só toca depois do primeiro toque, política do navegador.",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]
