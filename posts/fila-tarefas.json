@@ -3585,11 +3585,11 @@
    "id": "publicar-20261202T142016Z",
    "tipo": "publicar",
    "prioridade": 60,
-   "estado": "pendente",
+   "estado": "feito",
    "tentativas": 0,
    "criada": "2026-12-02T14:20:16Z",
-   "executada": "2026-12-02T18:29:47Z",
-   "resultado": "adiada: RESUMO: cadencia=PULADO (intervalo minimo entre ciclos) | instagram: vez pedida ao publicar-instagram.yml",
+   "executada": "2026-12-02T20:40:16Z",
+   "resultado": "582: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).\n  cab = \"\\n## %s\\n\" % datetime.datetime.utcnow().strftime(\"%d/%m/%Y\")\n/home/runner/work/site/site/tools/postador.py:1627: DeprecationWarning: datetime.datetime.utcnow() is deprecated and sched",
    "motivo": "decisão do relógio",
    "chave": "publicar-2026120214",
    "adiamentos": 1,
@@ -3633,18 +3633,6 @@
   }
  ],
  "recusadas": [
-  {
-   "tipo": "publicar",
-   "motivo": "empurrar a meta: YouTube: inscritos: faltam 16 e o ritmo necessário é 3.2 por dia (prazo em 5 dias) · ritmo medido: 0.0 ",
-   "quando": "2026-11-07T04:39:17Z",
-   "teto": 3,
-   "ja_pendentes": 3,
-   "esperando": [
-    "publicar-20261106T203527Z",
-    "publicar-20261107T001953Z",
-    "publicar-20261107T025514Z"
-   ]
-  },
   {
    "tipo": "publicar",
    "motivo": "decisão do relógio",
@@ -4231,6 +4219,18 @@
     "publicar-20261201T120019Z",
     "publicar-20261201T140024Z",
     "publicar-20261201T182030Z"
+   ]
+  },
+  {
+   "tipo": "publicar",
+   "motivo": "decisão do relógio",
+   "quando": "2026-12-02T20:40:16Z",
+   "teto": 3,
+   "ja_pendentes": 3,
+   "esperando": [
+    "publicar-20261202T142016Z",
+    "publicar-20261202T162907Z",
+    "publicar-20261202T182947Z"
    ]
   }
  ]

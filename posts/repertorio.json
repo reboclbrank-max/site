@@ -1821,6 +1821,25 @@
    "hashtags": 0,
    "nota": 0.692,
    "texto": "Ceifalume 0.1 saiu em dezessete de setembro de vinte e vinte e seis. Feito no Godot 4. Jogue no navegador ou Android."
+  },
+  {
+   "quando": "2026-12-02T20:42:03Z",
+   "canal": "site",
+   "angulo": "o_que_nao_tem",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-apk",
+    "ceifalume-anuncio"
+   ],
+   "abertura": "ceifalume nao",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase"
+   ],
+   "hashtags": 0,
+   "nota": 0.692,
+   "texto": "Ceifalume não tem anúncios invasivos: o único é um vídeo opcional que dá. Para curtir a fazenda idle noturna no navegador ou Android, sem interrupções."
   }
  ],
  "fatos_de_uma_vez": [
@@ -1961,26 +1980,27 @@
   "medido-views-lvc90miwqs0-2026-11-28",
   "medido-bluesky-seguidores-2026-11-28",
   "medido-youtube-inscritos-2026-11-28",
-  "medido-youtube-shorts-2026-11-28"
+  "medido-youtube-shorts-2026-11-28",
+  "ceifalume-anuncio"
  ],
  "ultimo": {
-  "quando": "2026-12-02T16:31:21Z",
+  "quando": "2026-12-02T20:42:03Z",
   "canal": "site",
-  "angulo": "marco_com_data",
+  "angulo": "o_que_nao_tem",
   "assunto": "ceifalume",
   "fatos": [
-   "ceifalume-versao"
+   "ceifalume-apk",
+   "ceifalume-anuncio"
   ],
-  "abertura": "ceifalume 0.1",
-  "tipo_abertura": "frase",
+  "abertura": "ceifalume nao",
+  "tipo_abertura": "rotulo",
   "esqueleto": [
-   "frase",
-   "frase",
-   "convite"
+   "rotulo",
+   "frase"
   ],
   "hashtags": 0,
   "nota": 0.692,
-  "texto": "Ceifalume 0.1 saiu em dezessete de setembro de vinte e vinte e seis. Feito no Godot 4. Jogue no navegador ou Android."
+  "texto": "Ceifalume não tem anúncios invasivos: o único é um vídeo opcional que dá. Para curtir a fazenda idle noturna no navegador ou Android, sem interrupções."
  },
  "publicacoes": [
   {
@@ -2695,6 +2715,17 @@
    "fatos": [],
    "texto": "Ceifalume 0.1 saiu em dezessete de setembro de vinte e vinte e seis. Feito no Godot 4. Jogue no navegador ou Android.",
    "titulo": "Ceifalume 0.1 saiu em dezessete de setembro de vinte e vinte e seis.",
+   "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-02T20:42:03Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Ceifalume não tem anúncios invasivos: o único é um vídeo opcional que dá. Para curtir a fazenda idle noturna no navegador ou Android, sem interrupções.",
+   "titulo": "Ceifalume não tem anúncios invasivos: o único é um vídeo opcional que dá.",
    "nota": 0.692,
    "tipo": "publicacao"
   }

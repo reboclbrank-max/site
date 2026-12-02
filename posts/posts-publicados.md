@@ -541,3 +541,6 @@ Faça até 5 trocas durante o jogo: pause, acesse o painel tático, escolha quem
 
 ## 02/12/2026 16:31 UTC
 Ceifalume 0.1 saiu em dezessete de setembro de vinte e vinte e seis. Feito no Godot 4. Jogue no navegador ou Android.
+
+## 02/12/2026 20:42 UTC
+Ceifalume não tem anúncios invasivos: o único é um vídeo opcional que dá. Para curtir a fazenda idle noturna no navegador ou Android, sem interrupções.
