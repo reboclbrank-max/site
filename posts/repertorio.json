@@ -1779,6 +1779,29 @@
    "hashtags": 1,
    "nota": 0.692,
    "texto": "O som só toca depois do primeiro toque, política do navegador. #prancheta"
+  },
+  {
+   "quando": "2026-12-02T14:23:36Z",
+   "canal": "site",
+   "angulo": "mecanica_por_dentro",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "faca ate",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "Faça até 5 trocas durante o jogo: pause, acesse o painel tático, escolha quem sai e quem entra, depois confirme. #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -1922,22 +1945,27 @@
   "medido-youtube-shorts-2026-11-28"
  ],
  "ultimo": {
-  "quando": "2026-12-02T12:01:46Z",
+  "quando": "2026-12-02T14:23:36Z",
   "canal": "site",
-  "angulo": "bastidor_de_erro",
+  "angulo": "mecanica_por_dentro",
   "assunto": "prancheta",
   "fatos": [
-   "prancheta-som"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-acessibilidade",
+   "prancheta-guia"
   ],
-  "abertura": "o som",
-  "tipo_abertura": "frase",
+  "abertura": "faca ate",
+  "tipo_abertura": "rotulo",
   "esqueleto": [
-   "frase",
+   "rotulo",
    "frase"
   ],
   "hashtags": 1,
-  "nota": 0.692,
-  "texto": "O som só toca depois do primeiro toque, política do navegador. #prancheta"
+  "nota": 0.769,
+  "texto": "Faça até 5 trocas durante o jogo: pause, acesse o painel tático, escolha quem sai e quem entra, depois confirme. #prancheta"
  },
  "publicacoes": [
   {
@@ -2631,6 +2659,17 @@
    "texto": "O som só toca depois do primeiro toque, política do navegador. #prancheta",
    "titulo": "O som só toca depois do primeiro toque, política do navegador.",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-02T14:23:36Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Faça até 5 trocas durante o jogo: pause, acesse o painel tático, escolha quem sai e quem entra, depois confirme. #prancheta",
+   "titulo": "Faça até 5 trocas durante o jogo: pause, acesse o painel tático, escolha quem sai e quem",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]

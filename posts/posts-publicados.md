@@ -535,3 +535,6 @@ Você já organizou contratos e empréstimos de futebol usando apenas uma pranch
 
 ## 02/12/2026 12:02 UTC
 O som só toca depois do primeiro toque, política do navegador. #prancheta
+
+## 02/12/2026 14:24 UTC
+Faça até 5 trocas durante o jogo: pause, acesse o painel tático, escolha quem sai e quem entra, depois confirme. #prancheta
