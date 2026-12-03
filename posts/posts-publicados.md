@@ -550,3 +550,6 @@ Perdeu lore do Ceifalume? O Instagram da casa tem 223 posts hoje — é lá que 
 
 ## 03/12/2026 16:21 UTC
 Aos 90, você pausa a escalação e encara a final da copa nacional. Prancheta, gestão de futebol no navegador e Android.
+
+## 03/12/2026 18:41 UTC
+Prancheta reúne jogatina, devlog e protótipos grátis: sem cadastro, sem compra. Por qual você começa?

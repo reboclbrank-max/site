@@ -1909,6 +1909,24 @@
    "hashtags": 0,
    "nota": 0.692,
    "texto": "Aos 90, você pausa a escalação e encara a final da copa nacional. Prancheta, gestão de futebol no navegador e Android."
+  },
+  {
+   "quando": "2026-12-03T18:41:18Z",
+   "canal": "site",
+   "angulo": "pergunta_ao_publico",
+   "assunto": "casa",
+   "fatos": [
+    "casa-site-gratis"
+   ],
+   "abertura": "prancheta reune",
+   "tipo_abertura": "pergunta",
+   "esqueleto": [
+    "convite",
+    "pergunta"
+   ],
+   "hashtags": 0,
+   "nota": 0.769,
+   "texto": "Prancheta reúne jogatina, devlog e protótipos grátis: sem cadastro, sem compra. Por qual você começa?"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2067,28 +2085,22 @@
   "medido-youtube-shorts-2026-12-01"
  ],
  "ultimo": {
-  "quando": "2026-12-03T16:21:22Z",
+  "quando": "2026-12-03T18:41:18Z",
   "canal": "site",
-  "angulo": "cena_de_dois_segundos",
-  "assunto": "prancheta",
+  "angulo": "pergunta_ao_publico",
+  "assunto": "casa",
   "fatos": [
-   "prancheta-trocas",
-   "prancheta-narracao",
-   "prancheta-ficticio",
-   "prancheta-divisoes",
-   "prancheta-mercado",
-   "prancheta-acessibilidade",
-   "prancheta-guia"
+   "casa-site-gratis"
   ],
-  "abertura": "aos 90,",
-  "tipo_abertura": "frase",
+  "abertura": "prancheta reune",
+  "tipo_abertura": "pergunta",
   "esqueleto": [
-   "frase",
-   "frase"
+   "convite",
+   "pergunta"
   ],
   "hashtags": 0,
-  "nota": 0.692,
-  "texto": "Aos 90, você pausa a escalação e encara a final da copa nacional. Prancheta, gestão de futebol no navegador e Android."
+  "nota": 0.769,
+  "texto": "Prancheta reúne jogatina, devlog e protótipos grátis: sem cadastro, sem compra. Por qual você começa?"
  },
  "publicacoes": [
   {
@@ -2837,6 +2849,17 @@
    "texto": "Aos 90, você pausa a escalação e encara a final da copa nacional. Prancheta, gestão de futebol no navegador e Android.",
    "titulo": "Aos 90, você pausa a escalação e encara a final da copa nacional.",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-03T18:41:18Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Prancheta reúne jogatina, devlog e protótipos grátis: sem cadastro, sem compra. Por qual você começa?",
+   "titulo": "Prancheta reúne jogatina, devlog e protótipos grátis: sem cadastro, sem compra.",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]
