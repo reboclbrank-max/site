@@ -544,3 +544,6 @@ Ceifalume 0.1 saiu em dezessete de setembro de vinte e vinte e seis. Feito no Go
 
 ## 02/12/2026 20:42 UTC
 Ceifalume não tem anúncios invasivos: o único é um vídeo opcional que dá. Para curtir a fazenda idle noturna no navegador ou Android, sem interrupções.
+
+## 03/12/2026 12:01 UTC
+Perdeu lore do Ceifalume? O Instagram da casa tem 223 posts hoje — é lá que a história avança de verdade, não só no jogo. #gamedevbr #godot

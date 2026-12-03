@@ -1840,6 +1840,51 @@
    "hashtags": 0,
    "nota": 0.692,
    "texto": "Ceifalume não tem anúncios invasivos: o único é um vídeo opcional que dá. Para curtir a fazenda idle noturna no navegador ou Android, sem interrupções."
+  },
+  {
+   "quando": "2026-12-03T12:01:18Z",
+   "canal": "site",
+   "angulo": "dica_de_jogador",
+   "assunto": "casa",
+   "fatos": [
+    "medido-video",
+    "medido-instagram-publicacoes-2026-11-26",
+    "medido-bluesky-seguidores-2026-11-26",
+    "medido-youtube-inscritos-2026-11-26",
+    "medido-youtube-shorts-2026-11-26",
+    "medido-instagram-publicacoes-2026-11-27",
+    "medido-bluesky-seguidores-2026-11-27",
+    "medido-youtube-inscritos-2026-11-27",
+    "medido-youtube-shorts-2026-11-27",
+    "medido-instagram-publicacoes-2026-11-28",
+    "medido-bluesky-seguidores-2026-11-28",
+    "medido-youtube-inscritos-2026-11-28",
+    "medido-youtube-shorts-2026-11-28",
+    "medido-instagram-publicacoes-2026-11-29",
+    "medido-bluesky-seguidores-2026-11-29",
+    "medido-youtube-inscritos-2026-11-29",
+    "medido-youtube-shorts-2026-11-29",
+    "medido-instagram-publicacoes-2026-11-30",
+    "medido-views-lvc90miwqs0-2026-11-30",
+    "medido-bluesky-seguidores-2026-11-30",
+    "medido-youtube-inscritos-2026-11-30",
+    "medido-youtube-shorts-2026-11-30",
+    "medido-instagram-publicacoes-2026-12-01",
+    "medido-views-lvc90miwqs0-2026-12-01",
+    "medido-bluesky-seguidores-2026-12-01",
+    "medido-youtube-inscritos-2026-12-01",
+    "medido-youtube-shorts-2026-12-01"
+   ],
+   "abertura": "perdeu lore",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 2,
+   "nota": 0.846,
+   "texto": "Perdeu lore do Ceifalume? O Instagram da casa tem 223 posts hoje — é lá que a história avança de verdade, não só no jogo. #gamedevbr #godot"
   }
  ],
  "fatos_de_uma_vez": [
@@ -1981,26 +2026,66 @@
   "medido-bluesky-seguidores-2026-11-28",
   "medido-youtube-inscritos-2026-11-28",
   "medido-youtube-shorts-2026-11-28",
-  "ceifalume-anuncio"
+  "ceifalume-anuncio",
+  "medido-instagram-publicacoes-2026-11-29",
+  "medido-bluesky-seguidores-2026-11-29",
+  "medido-youtube-inscritos-2026-11-29",
+  "medido-youtube-shorts-2026-11-29",
+  "medido-instagram-publicacoes-2026-11-30",
+  "medido-views-lvc90miwqs0-2026-11-30",
+  "medido-bluesky-seguidores-2026-11-30",
+  "medido-youtube-inscritos-2026-11-30",
+  "medido-youtube-shorts-2026-11-30",
+  "medido-instagram-publicacoes-2026-12-01",
+  "medido-views-lvc90miwqs0-2026-12-01",
+  "medido-bluesky-seguidores-2026-12-01",
+  "medido-youtube-inscritos-2026-12-01",
+  "medido-youtube-shorts-2026-12-01"
  ],
  "ultimo": {
-  "quando": "2026-12-02T20:42:03Z",
+  "quando": "2026-12-03T12:01:18Z",
   "canal": "site",
-  "angulo": "o_que_nao_tem",
-  "assunto": "ceifalume",
+  "angulo": "dica_de_jogador",
+  "assunto": "casa",
   "fatos": [
-   "ceifalume-apk",
-   "ceifalume-anuncio"
+   "medido-video",
+   "medido-instagram-publicacoes-2026-11-26",
+   "medido-bluesky-seguidores-2026-11-26",
+   "medido-youtube-inscritos-2026-11-26",
+   "medido-youtube-shorts-2026-11-26",
+   "medido-instagram-publicacoes-2026-11-27",
+   "medido-bluesky-seguidores-2026-11-27",
+   "medido-youtube-inscritos-2026-11-27",
+   "medido-youtube-shorts-2026-11-27",
+   "medido-instagram-publicacoes-2026-11-28",
+   "medido-bluesky-seguidores-2026-11-28",
+   "medido-youtube-inscritos-2026-11-28",
+   "medido-youtube-shorts-2026-11-28",
+   "medido-instagram-publicacoes-2026-11-29",
+   "medido-bluesky-seguidores-2026-11-29",
+   "medido-youtube-inscritos-2026-11-29",
+   "medido-youtube-shorts-2026-11-29",
+   "medido-instagram-publicacoes-2026-11-30",
+   "medido-views-lvc90miwqs0-2026-11-30",
+   "medido-bluesky-seguidores-2026-11-30",
+   "medido-youtube-inscritos-2026-11-30",
+   "medido-youtube-shorts-2026-11-30",
+   "medido-instagram-publicacoes-2026-12-01",
+   "medido-views-lvc90miwqs0-2026-12-01",
+   "medido-bluesky-seguidores-2026-12-01",
+   "medido-youtube-inscritos-2026-12-01",
+   "medido-youtube-shorts-2026-12-01"
   ],
-  "abertura": "ceifalume nao",
-  "tipo_abertura": "rotulo",
+  "abertura": "perdeu lore",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "rotulo",
+   "pergunta",
+   "frase",
    "frase"
   ],
-  "hashtags": 0,
-  "nota": 0.692,
-  "texto": "Ceifalume não tem anúncios invasivos: o único é um vídeo opcional que dá. Para curtir a fazenda idle noturna no navegador ou Android, sem interrupções."
+  "hashtags": 2,
+  "nota": 0.846,
+  "texto": "Perdeu lore do Ceifalume? O Instagram da casa tem 223 posts hoje — é lá que a história avança de verdade, não só no jogo. #gamedevbr #godot"
  },
  "publicacoes": [
   {
@@ -2727,6 +2812,17 @@
    "texto": "Ceifalume não tem anúncios invasivos: o único é um vídeo opcional que dá. Para curtir a fazenda idle noturna no navegador ou Android, sem interrupções.",
    "titulo": "Ceifalume não tem anúncios invasivos: o único é um vídeo opcional que dá.",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-03T12:01:18Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Perdeu lore do Ceifalume? O Instagram da casa tem 223 posts hoje — é lá que a história avança de verdade, não só no jogo. #gamedevbr #godot",
+   "titulo": "Perdeu lore do Ceifalume?",
+   "nota": 0.846,
    "tipo": "publicacao"
   }
  ]
