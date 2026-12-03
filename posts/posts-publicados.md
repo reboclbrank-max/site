@@ -553,3 +553,6 @@ Aos 90, você pausa a escalação e encara a final da copa nacional. Prancheta, 
 
 ## 03/12/2026 18:41 UTC
 Prancheta reúne jogatina, devlog e protótipos grátis: sem cadastro, sem compra. Por qual você começa?
+
+## 03/12/2026 21:01 UTC
+Quer acompanhar o dev de perto? A **Prancheta** é o canal pra isso. Todos os canais oficiais tão reunidos na nossa página. Vem ver. #gamedevbr #godot

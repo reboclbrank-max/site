@@ -1927,6 +1927,30 @@
    "hashtags": 0,
    "nota": 0.769,
    "texto": "Prancheta reúne jogatina, devlog e protótipos grátis: sem cadastro, sem compra. Por qual você começa?"
+  },
+  {
+   "quando": "2026-12-03T21:00:56Z",
+   "canal": "site",
+   "angulo": "ponte_de_canal",
+   "assunto": "casa",
+   "fatos": [
+    "casa-canais",
+    "casa-newsletter",
+    "casa-telegram",
+    "prancheta-trailer"
+   ],
+   "abertura": "quer acompanhar",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "frase",
+    "frase",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 2,
+   "nota": 0.769,
+   "texto": "Quer acompanhar o dev de perto? A **Prancheta** é o canal pra isso. Todos os canais oficiais tão reunidos na nossa página. Vem ver. #gamedevbr #godot"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2085,22 +2109,28 @@
   "medido-youtube-shorts-2026-12-01"
  ],
  "ultimo": {
-  "quando": "2026-12-03T18:41:18Z",
+  "quando": "2026-12-03T21:00:56Z",
   "canal": "site",
-  "angulo": "pergunta_ao_publico",
+  "angulo": "ponte_de_canal",
   "assunto": "casa",
   "fatos": [
-   "casa-site-gratis"
+   "casa-canais",
+   "casa-newsletter",
+   "casa-telegram",
+   "prancheta-trailer"
   ],
-  "abertura": "prancheta reune",
-  "tipo_abertura": "pergunta",
+  "abertura": "quer acompanhar",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "convite",
-   "pergunta"
+   "pergunta",
+   "frase",
+   "frase",
+   "frase",
+   "frase"
   ],
-  "hashtags": 0,
+  "hashtags": 2,
   "nota": 0.769,
-  "texto": "Prancheta reúne jogatina, devlog e protótipos grátis: sem cadastro, sem compra. Por qual você começa?"
+  "texto": "Quer acompanhar o dev de perto? A **Prancheta** é o canal pra isso. Todos os canais oficiais tão reunidos na nossa página. Vem ver. #gamedevbr #godot"
  },
  "publicacoes": [
   {
@@ -2859,6 +2889,17 @@
    "fatos": [],
    "texto": "Prancheta reúne jogatina, devlog e protótipos grátis: sem cadastro, sem compra. Por qual você começa?",
    "titulo": "Prancheta reúne jogatina, devlog e protótipos grátis: sem cadastro, sem compra.",
+   "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-03T21:00:56Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Quer acompanhar o dev de perto? A **Prancheta** é o canal pra isso. Todos os canais oficiais tão reunidos na nossa página. Vem ver. #gamedevbr #godot",
+   "titulo": "Quer acompanhar o dev de perto?",
    "nota": 0.769,
    "tipo": "publicacao"
   }
