@@ -1,5 +1,5 @@
 {
- "medido_em": "2026-12-02T07:14:22Z",
+ "medido_em": "2026-12-03T12:00:40Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
   {
@@ -94,7 +94,7 @@
    "id": "TT6XP5Zs__c",
    "titulo": "PRANCHETA: a partida inteira em ritmo normal, sem mexer no plano",
    "publicado_em": "2026-11-16T22:37:49Z",
-   "views": 2,
+   "views": 5,
    "likes": 0,
    "comentarios": 0
   },
@@ -293,7 +293,7 @@
  ],
  "totais": {
   "videos": 36,
-  "views": 72,
+  "views": 75,
   "likes": 0,
   "comentarios": 0
  }
