@@ -5,15 +5,8 @@
  "ultima_medicao": "2026-12-02T19:00:18Z",
  "ultima_pesquisa": "2026-12-02T06:00:20Z",
  "ultima_aprendizagem": "2026-12-02T07:00:19Z",
- "pulsos": 1129,
+ "pulsos": 1130,
  "historico": [
-  {
-   "quando": "2026-12-02T06:00:20Z",
-   "acao": "pesquisar",
-   "motivo": "fila: [pesquisar-20261130T062015Z] meta parada: Instagram: seguidores: 0 em 47 dias — o ritmo medido é 0,0/dia; empurrar de novo é repetir o que não funcionou",
-   "codigo": 0,
-   "saida": "fila: 1 de 1 tarefa(s) feita(s) neste pulso"
-  },
   {
    "quando": "2026-12-02T06:20:27Z",
    "acao": "medir",
@@ -282,6 +275,13 @@
   },
   {
    "quando": "2026-12-02T23:40:16Z",
+   "acao": "dormir",
+   "motivo": "teto diario atingido (5 de 5)",
+   "codigo": 0,
+   "saida": "nada a fazer (dormir)"
+  },
+  {
+   "quando": "2026-12-03T00:00:26Z",
    "acao": "dormir",
    "motivo": "teto diario atingido (5 de 5)",
    "codigo": 0,
