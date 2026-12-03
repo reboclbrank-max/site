@@ -1885,6 +1885,30 @@
    "hashtags": 2,
    "nota": 0.846,
    "texto": "Perdeu lore do Ceifalume? O Instagram da casa tem 223 posts hoje — é lá que a história avança de verdade, não só no jogo. #gamedevbr #godot"
+  },
+  {
+   "quando": "2026-12-03T16:21:22Z",
+   "canal": "site",
+   "angulo": "cena_de_dois_segundos",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-ficticio",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "aos 90,",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase"
+   ],
+   "hashtags": 0,
+   "nota": 0.692,
+   "texto": "Aos 90, você pausa a escalação e encara a final da copa nacional. Prancheta, gestão de futebol no navegador e Android."
   }
  ],
  "fatos_de_uma_vez": [
@@ -2043,49 +2067,28 @@
   "medido-youtube-shorts-2026-12-01"
  ],
  "ultimo": {
-  "quando": "2026-12-03T12:01:18Z",
+  "quando": "2026-12-03T16:21:22Z",
   "canal": "site",
-  "angulo": "dica_de_jogador",
-  "assunto": "casa",
+  "angulo": "cena_de_dois_segundos",
+  "assunto": "prancheta",
   "fatos": [
-   "medido-video",
-   "medido-instagram-publicacoes-2026-11-26",
-   "medido-bluesky-seguidores-2026-11-26",
-   "medido-youtube-inscritos-2026-11-26",
-   "medido-youtube-shorts-2026-11-26",
-   "medido-instagram-publicacoes-2026-11-27",
-   "medido-bluesky-seguidores-2026-11-27",
-   "medido-youtube-inscritos-2026-11-27",
-   "medido-youtube-shorts-2026-11-27",
-   "medido-instagram-publicacoes-2026-11-28",
-   "medido-bluesky-seguidores-2026-11-28",
-   "medido-youtube-inscritos-2026-11-28",
-   "medido-youtube-shorts-2026-11-28",
-   "medido-instagram-publicacoes-2026-11-29",
-   "medido-bluesky-seguidores-2026-11-29",
-   "medido-youtube-inscritos-2026-11-29",
-   "medido-youtube-shorts-2026-11-29",
-   "medido-instagram-publicacoes-2026-11-30",
-   "medido-views-lvc90miwqs0-2026-11-30",
-   "medido-bluesky-seguidores-2026-11-30",
-   "medido-youtube-inscritos-2026-11-30",
-   "medido-youtube-shorts-2026-11-30",
-   "medido-instagram-publicacoes-2026-12-01",
-   "medido-views-lvc90miwqs0-2026-12-01",
-   "medido-bluesky-seguidores-2026-12-01",
-   "medido-youtube-inscritos-2026-12-01",
-   "medido-youtube-shorts-2026-12-01"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-ficticio",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-acessibilidade",
+   "prancheta-guia"
   ],
-  "abertura": "perdeu lore",
+  "abertura": "aos 90,",
   "tipo_abertura": "frase",
   "esqueleto": [
-   "pergunta",
    "frase",
    "frase"
   ],
-  "hashtags": 2,
-  "nota": 0.846,
-  "texto": "Perdeu lore do Ceifalume? O Instagram da casa tem 223 posts hoje — é lá que a história avança de verdade, não só no jogo. #gamedevbr #godot"
+  "hashtags": 0,
+  "nota": 0.692,
+  "texto": "Aos 90, você pausa a escalação e encara a final da copa nacional. Prancheta, gestão de futebol no navegador e Android."
  },
  "publicacoes": [
   {
@@ -2823,6 +2826,17 @@
    "texto": "Perdeu lore do Ceifalume? O Instagram da casa tem 223 posts hoje — é lá que a história avança de verdade, não só no jogo. #gamedevbr #godot",
    "titulo": "Perdeu lore do Ceifalume?",
    "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-03T16:21:22Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Aos 90, você pausa a escalação e encara a final da copa nacional. Prancheta, gestão de futebol no navegador e Android.",
+   "titulo": "Aos 90, você pausa a escalação e encara a final da copa nacional.",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]
