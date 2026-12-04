@@ -556,3 +556,6 @@ Prancheta reúne jogatina, devlog e protótipos grátis: sem cadastro, sem compr
 
 ## 03/12/2026 21:01 UTC
 Quer acompanhar o dev de perto? A **Prancheta** é o canal pra isso. Todos os canais oficiais tão reunidos na nossa página. Vem ver. #gamedevbr #godot
+
+## 04/12/2026 12:04 UTC
+Como as plantações crescem e viram vendas em Ceifalume? Acompanhe sua fazenda idle noturna no navegador e no Android.

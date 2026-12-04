@@ -1951,6 +1951,47 @@
    "hashtags": 2,
    "nota": 0.769,
    "texto": "Quer acompanhar o dev de perto? A **Prancheta** é o canal pra isso. Todos os canais oficiais tão reunidos na nossa página. Vem ver. #gamedevbr #godot"
+  },
+  {
+   "quando": "2026-12-04T12:04:35Z",
+   "canal": "site",
+   "angulo": "pergunta_que_ensina",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-8h",
+    "ceifalume-chuva",
+    "ceifalume-tutorial",
+    "ceifalume-save",
+    "ceifalume-culturas",
+    "ceifalume-melhorias",
+    "medido-bicos",
+    "medido-moedas",
+    "medido-plantadas",
+    "medido-tutorial",
+    "medido-itch-downloads-2026-11-27",
+    "medido-itch-visitas-2026-11-27",
+    "medido-itch-downloads-2026-11-28",
+    "medido-itch-visitas-2026-11-28",
+    "medido-itch-downloads-2026-11-29",
+    "medido-itch-visitas-2026-11-29",
+    "medido-itch-downloads-2026-11-30",
+    "medido-itch-visitas-2026-11-30",
+    "medido-itch-downloads-2026-12-01",
+    "medido-itch-visitas-2026-12-01",
+    "medido-itch-downloads-2026-12-03",
+    "medido-itch-visitas-2026-12-03",
+    "medido-itch-downloads-2026-12-04",
+    "medido-itch-visitas-2026-12-04"
+   ],
+   "abertura": "como as",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "frase"
+   ],
+   "hashtags": 0,
+   "nota": 0.692,
+   "texto": "Como as plantações crescem e viram vendas em Ceifalume? Acompanhe sua fazenda idle noturna no navegador e no Android."
   }
  ],
  "fatos_de_uma_vez": [
@@ -2106,31 +2147,62 @@
   "medido-views-lvc90miwqs0-2026-12-01",
   "medido-bluesky-seguidores-2026-12-01",
   "medido-youtube-inscritos-2026-12-01",
-  "medido-youtube-shorts-2026-12-01"
+  "medido-youtube-shorts-2026-12-01",
+  "medido-itch-downloads-2026-11-27",
+  "medido-itch-visitas-2026-11-27",
+  "medido-itch-downloads-2026-11-28",
+  "medido-itch-visitas-2026-11-28",
+  "medido-itch-downloads-2026-11-29",
+  "medido-itch-visitas-2026-11-29",
+  "medido-itch-downloads-2026-11-30",
+  "medido-itch-visitas-2026-11-30",
+  "medido-itch-downloads-2026-12-01",
+  "medido-itch-visitas-2026-12-01",
+  "medido-itch-downloads-2026-12-03",
+  "medido-itch-visitas-2026-12-03",
+  "medido-itch-downloads-2026-12-04",
+  "medido-itch-visitas-2026-12-04"
  ],
  "ultimo": {
-  "quando": "2026-12-03T21:00:56Z",
+  "quando": "2026-12-04T12:04:35Z",
   "canal": "site",
-  "angulo": "ponte_de_canal",
-  "assunto": "casa",
+  "angulo": "pergunta_que_ensina",
+  "assunto": "ceifalume",
   "fatos": [
-   "casa-canais",
-   "casa-newsletter",
-   "casa-telegram",
-   "prancheta-trailer"
+   "ceifalume-8h",
+   "ceifalume-chuva",
+   "ceifalume-tutorial",
+   "ceifalume-save",
+   "ceifalume-culturas",
+   "ceifalume-melhorias",
+   "medido-bicos",
+   "medido-moedas",
+   "medido-plantadas",
+   "medido-tutorial",
+   "medido-itch-downloads-2026-11-27",
+   "medido-itch-visitas-2026-11-27",
+   "medido-itch-downloads-2026-11-28",
+   "medido-itch-visitas-2026-11-28",
+   "medido-itch-downloads-2026-11-29",
+   "medido-itch-visitas-2026-11-29",
+   "medido-itch-downloads-2026-11-30",
+   "medido-itch-visitas-2026-11-30",
+   "medido-itch-downloads-2026-12-01",
+   "medido-itch-visitas-2026-12-01",
+   "medido-itch-downloads-2026-12-03",
+   "medido-itch-visitas-2026-12-03",
+   "medido-itch-downloads-2026-12-04",
+   "medido-itch-visitas-2026-12-04"
   ],
-  "abertura": "quer acompanhar",
+  "abertura": "como as",
   "tipo_abertura": "frase",
   "esqueleto": [
    "pergunta",
-   "frase",
-   "frase",
-   "frase",
    "frase"
   ],
-  "hashtags": 2,
-  "nota": 0.769,
-  "texto": "Quer acompanhar o dev de perto? A **Prancheta** é o canal pra isso. Todos os canais oficiais tão reunidos na nossa página. Vem ver. #gamedevbr #godot"
+  "hashtags": 0,
+  "nota": 0.692,
+  "texto": "Como as plantações crescem e viram vendas em Ceifalume? Acompanhe sua fazenda idle noturna no navegador e no Android."
  },
  "publicacoes": [
   {
@@ -2901,6 +2973,17 @@
    "texto": "Quer acompanhar o dev de perto? A **Prancheta** é o canal pra isso. Todos os canais oficiais tão reunidos na nossa página. Vem ver. #gamedevbr #godot",
    "titulo": "Quer acompanhar o dev de perto?",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-04T12:04:35Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Como as plantações crescem e viram vendas em Ceifalume? Acompanhe sua fazenda idle noturna no navegador e no Android.",
+   "titulo": "Como as plantações crescem e viram vendas em Ceifalume?",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]
