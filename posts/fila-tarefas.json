@@ -3740,6 +3740,19 @@
    "resultado": null,
    "motivo": "decisão do relógio",
    "chave": "pesquisar-2026120406"
+  },
+  {
+   "id": "pesquisar-20261204T062015Z",
+   "tipo": "pesquisar",
+   "prioridade": 95,
+   "estado": "pendente",
+   "tentativas": 0,
+   "criada": "2026-12-04T06:20:15Z",
+   "executada": null,
+   "resultado": null,
+   "motivo": "meta parada: Instagram: seguidores: 0 em 51 dias — o ritmo medido é 0,0/dia; empurrar de novo é repetir o que não funcionou",
+   "chave": "parada-Instagram: seguidores",
+   "origem": "perceber"
   }
  ],
  "recusadas": [
