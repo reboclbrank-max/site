@@ -559,3 +559,6 @@ Quer acompanhar o dev de perto? A **Prancheta** é o canal pra isso. Todos os ca
 
 ## 04/12/2026 12:04 UTC
 Como as plantações crescem e viram vendas em Ceifalume? Acompanhe sua fazenda idle noturna no navegador e no Android.
+
+## 04/12/2026 18:21 UTC
+Versão 0.1 do Ceifalume: todo bug, arte e linha de código passam só por mim. O ofício solo é peso e liberdade. #gamedevbr #godot
