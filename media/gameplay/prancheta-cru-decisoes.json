@@ -1,79 +1,84 @@
 {
  "jogo": "prancheta",
- "estrategia": "contra_ataque",
- "endereco": "https://html-classic.itch.zone/html/19604665/index.html?v=1791321920&quot;&gt;&lt;/iframe&gt;",
+ "estrategia": "pressao_rapida",
+ "endereco": "https://html-classic.itch.zone/html/19604665/index.html?v=1791321920",
  "decisoes": [
   {
-   "t": 15.3,
+   "t": 15.4,
    "motivo": "abrir o menu do jogo",
    "acao": "toque em 500,87"
   },
   {
-   "t": 20.6,
+   "t": 20.4,
    "motivo": "aceitar o convite do clube",
    "acao": "toque em 500,179"
   },
   {
-   "t": 25.1,
+   "t": 24.7,
    "motivo": "aplicar a sugestão do staff",
    "acao": "toque em 500,232"
   },
   {
-   "t": 29.4,
+   "t": 28.8,
    "motivo": "aplicar o microciclo da semana",
    "acao": "toque em 500,612"
   },
   {
-   "t": 34.3,
+   "t": 33.4,
    "motivo": "abrir a prancheta",
    "acao": "toque em 500,259"
   },
   {
-   "t": 41.3,
+   "t": 39.9,
    "motivo": "jogar com o plano recomendado",
    "acao": "toque em 500,289"
   },
   {
-   "t": 45.4,
-   "motivo": "seguir sem mexer (sem instrução)",
-   "acao": "toque em 636,573"
+   "t": 43.7,
+   "motivo": "dar instrução no intervalo (pressionar)",
+   "acao": "toque em 110,608"
   },
   {
-   "t": 49.7,
+   "t": 47.6,
    "motivo": "acelerar a partida",
    "acao": "toque em 700,685"
   },
   {
-   "t": 54.3,
+   "t": 51.9,
    "motivo": "partida em andamento",
    "acao": "toque em 700,685"
   },
   {
-   "t": 59,
+   "t": 56.4,
    "motivo": "partida em andamento",
    "acao": "toque em 640,360"
   },
   {
-   "t": 63.4,
+   "t": 60.8,
    "motivo": "partida em andamento",
    "acao": "toque em 110,608"
   },
   {
-   "t": 67.9,
+   "t": 65.2,
    "motivo": "partida em andamento",
    "acao": "toque em 636,573"
   },
   {
-   "t": 72.5,
+   "t": 69.6,
    "motivo": "partida em andamento",
    "acao": "toque em 700,685"
   },
   {
-   "t": 77.6,
+   "t": 74,
+   "motivo": "partida em andamento",
+   "acao": "toque em 640,360"
+  },
+  {
+   "t": 78.9,
    "motivo": "pular para o fim da partida",
    "acao": "toque em 900,705"
   }
  ],
- "passos_confirmados": 11,
- "toques_partida": 5
+ "passos_confirmados": 12,
+ "toques_partida": 6
 }
