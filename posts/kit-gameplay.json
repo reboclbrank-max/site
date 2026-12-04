@@ -2356,12 +2356,12 @@
    "slug": "prancheta",
    "angulo": null,
    "origem_do_texto": "molde (o redator recusou todos os ângulos)",
-   "estrategia": "posse_normal",
-   "vinheta": "bd5785ba6885",
+   "estrategia": "contra_ataque",
+   "vinheta": "66c466acb111",
    "numeros": {
-    "passos": 11,
-    "passos_confirmados": 9,
-    "toques_partida": 4
+    "passos": 14,
+    "passos_confirmados": 11,
+    "toques_partida": 5
    },
    "arquivo": "media/gameplay/prancheta-gameplay.mp4",
    "capa": "media/gameplay/prancheta-capa.png",
@@ -2370,8 +2370,8 @@
     720
    ],
    "formato": "vídeo normal (16:9)",
-   "titulo": "PRANCHETA: a partida inteira sem mexer no plano do staff · 4 toques",
-   "descricao": "Gravação automática do PRANCHETA: o agente atravessou menu, carreira, escolha de clube e staff até a prancheta tática, e jogou a partida com o plano recomendado.\n\nA cena desta vez foi \"posse_normal\": 11 passos, 9 confirmados por mudança de tela.\n\nNa partida foram 4 toques registrados pelo gravador.\n\nFonte: posts/cenas.json (partida bd5785ba6885, conferida em 2026-12-03).\n\nJogo: PRANCHETA — simulador de gestão de futebol 100% fictício, Godot, feito no Brasil.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/prancheta/\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\n#prancheta #godot",
+   "titulo": "PRANCHETA: ritmo rápido e a virada sem instrução · 5 toques",
+   "descricao": "Gravação automática do PRANCHETA: o agente atravessou menu, carreira, escolha de clube e staff até a prancheta tática, e jogou a partida com o plano recomendado.\n\nA cena desta vez foi \"contra_ataque\": 14 passos, 11 confirmados por mudança de tela.\n\nNa partida foram 5 toques registrados pelo gravador.\n\nFonte: posts/cenas.json (partida 66c466acb111, conferida em 2026-12-04).\n\nJogo: PRANCHETA — simulador de gestão de futebol 100% fictício, Godot, feito no Brasil.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/prancheta/\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\n#prancheta #godot",
    "tags": [
     "prancheta",
     "manager de futebol",
@@ -2387,7 +2387,7 @@
    "feito_para_criancas": "não",
    "origem": "Gameplay: gravado automaticamente do PRANCHETA rodando no build web do itch.io. A trilha é sintetizada pelo script de produção e as legendas descrevem o que o agente fez na partida.",
    "arquivo_existe": true,
-   "bytes": 1095149,
+   "bytes": 1115479,
    "capa_existe": true
   }
  ],
