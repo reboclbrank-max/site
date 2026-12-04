@@ -2,48 +2,39 @@
   "ativo": true,
   "alertas": [
     {
-      "id": "al_1796391344507_001",
+      "id": "al_1796416930145_001",
       "tipo": "engajamento_baixo",
       "mensagem": "Engajamento baixo no youtube para ceifalume: 29 interações",
       "severidade": "media",
       "rede": "youtube",
-      "criadoEm": "2026-12-04T13:35:44.507Z",
+      "criadoEm": "2026-12-04T20:42:10.145Z",
       "resolvido": false
     },
     {
-      "id": "al_1796391344507_002",
+      "id": "al_1796416930148_002",
       "tipo": "engajamento_baixo",
       "mensagem": "Engajamento baixo no youtube para prancheta: 2 interações",
       "severidade": "media",
       "rede": "youtube",
-      "criadoEm": "2026-12-04T13:35:44.507Z",
+      "criadoEm": "2026-12-04T20:42:10.148Z",
       "resolvido": false
     },
     {
-      "id": "al_1796391344508_003",
+      "id": "al_1796416930151_003",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para ambos há 17h",
+      "mensagem": "Fila estagnada em instagram para ceifalume há 23h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-12-04T13:35:44.508Z",
+      "criadoEm": "2026-12-04T20:42:10.151Z",
       "resolvido": false
     },
     {
-      "id": "al_1796391344508_004",
+      "id": "al_1796416930151_004",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para ceifalume há 16h",
+      "mensagem": "Fila estagnada em instagram para prancheta há 23h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-12-04T13:35:44.508Z",
-      "resolvido": false
-    },
-    {
-      "id": "al_1796391344509_005",
-      "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para prancheta há 16h",
-      "severidade": "alta",
-      "rede": "instagram",
-      "criadoEm": "2026-12-04T13:35:44.509Z",
+      "criadoEm": "2026-12-04T20:42:10.151Z",
       "resolvido": false
     }
   ],
@@ -64,7 +55,7 @@
       "ativo": true
     }
   ],
-  "ultima_execucao": "2026-12-04T13:35:44.507Z",
-  "criadoEm": "2026-12-04T13:35:44.506Z",
-  "atualizadoEm": "2026-12-04T13:35:44.510Z"
+  "ultima_execucao": "2026-12-04T20:42:10.145Z",
+  "criadoEm": "2026-12-04T20:42:10.145Z",
+  "atualizadoEm": "2026-12-04T20:42:10.152Z"
 }
