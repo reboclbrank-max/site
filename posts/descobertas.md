@@ -109,3 +109,6 @@
 
 ## 03/12/2026
 - pesquisei 5 redes: LIVRES meta.discourse, tilvids-peertube, plume, friendica, mastodon.social | MURO lemmy.world(captcha), lemmy.ml(captcha), flarum(turnstile), bookwyrm(captcha), writefreely(inacessivel), diaspora*(inacessivel), pixelfed(inacessivel)
+
+## 04/12/2026
+- pesquisei 5 redes: LIVRES meta.discourse, tilvids-peertube, plume, friendica, mastodon.social | MURO lemmy.world(captcha), lemmy.ml(captcha), flarum(turnstile), bookwyrm(inacessivel), writefreely(inacessivel), diaspora*(inacessivel), pixelfed(inacessivel)
