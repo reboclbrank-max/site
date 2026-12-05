@@ -3512,11 +3512,11 @@
    "id": "pesquisar-20261202T060020Z",
    "tipo": "pesquisar",
    "prioridade": 40,
-   "estado": "pendente",
+   "estado": "feito",
    "tentativas": 0,
    "criada": "2026-12-02T06:00:20Z",
-   "executada": null,
-   "resultado": null,
+   "executada": "2026-12-05T06:00:16Z",
+   "resultado": "meta em risco: None (falta None · None/dia)\nformatos a evitar: comentário em post alheio\ntema do dia: ⚽ Sou TÉCNICO, não jogador.\nPRANCHETA é um manager de futebol 100% fictício: des\nhorário: sem prova estatística: mantém a janela do calendário\nplano gravado em posts/plano-do-dia.json",
    "motivo": "decisão do relógio",
    "chave": "pesquisar-2026120206"
   },
@@ -3880,18 +3880,6 @@
   }
  ],
  "recusadas": [
-  {
-   "tipo": "pesquisar",
-   "motivo": "decisão do relógio",
-   "quando": "2026-11-08T06:00:15Z",
-   "teto": 3,
-   "ja_pendentes": 3,
-   "esperando": [
-    "pesquisar-20261107T044325Z",
-    "pesquisar-20261107T064637Z",
-    "pesquisar-20261107T070013Z"
-   ]
-  },
   {
    "tipo": "publicar",
    "motivo": "decisão do relógio",
@@ -4478,6 +4466,18 @@
     "publicar-20261202T182947Z",
     "publicar-20261203T120015Z",
     "publicar-20261203T140023Z"
+   ]
+  },
+  {
+   "tipo": "pesquisar",
+   "motivo": "decisão do relógio",
+   "quando": "2026-12-05T06:00:16Z",
+   "teto": 3,
+   "ja_pendentes": 3,
+   "esperando": [
+    "pesquisar-20261202T060020Z",
+    "pesquisar-20261204T060027Z",
+    "pesquisar-20261204T062015Z"
    ]
   }
  ]
