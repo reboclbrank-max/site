@@ -565,3 +565,6 @@ Versão 0.1 do Ceifalume: todo bug, arte e linha de código passam só por mim. 
 
 ## 05/12/2026 12:01 UTC
 Sem login, sem loja, sem barreira: o jogador abre o Prancheta e joga. Grátis de verdade porque o acesso não pode ser privilégio. #gamedevbr #godot
+
+## 05/12/2026 16:21 UTC
+1. Escolha sua divisão. 2. Prepare o time para a copa nacional. 3. Aproveite a Data FIFA. Prancheta no navegador e Android. #prancheta
