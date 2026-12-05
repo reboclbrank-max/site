@@ -568,3 +568,6 @@ Sem login, sem loja, sem barreira: o jogador abre o Prancheta e joga. Grátis de
 
 ## 05/12/2026 16:21 UTC
 1. Escolha sua divisão. 2. Prepare o time para a copa nacional. 3. Aproveite a Data FIFA. Prancheta no navegador e Android. #prancheta
+
+## 05/12/2026 20:21 UTC
+Procurando testadores para Ceifalume! 🌙 Colheita ociosa noturna (navegador/Android). Celeiro tem 6 culturas — abóbora já plantada. Vem testar? #ceifalume
