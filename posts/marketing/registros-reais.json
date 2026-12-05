@@ -1356,6 +1356,18 @@
    "hora": 9,
    "quantidade": 1,
    "acumulado_na_hora": 19
+  },
+  {
+   "quando": "2026-12-05T14:00:49.554Z",
+   "evento": "publicacao",
+   "rede": "instagram",
+   "jogo": "ambos",
+   "origem": "cron",
+   "fonte": "",
+   "tipo": "acesso",
+   "hora": 11,
+   "quantidade": 1,
+   "acumulado_na_hora": 19
   }
  ]
 }
