@@ -1789,6 +1789,46 @@
    "quando": "2026-12-04",
    "validade_dias": 3,
    "repetivel": false
+  },
+  {
+   "id": "medido-instagram-publicacoes-2026-12-05",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "Instagram — publicações: 291 hoje, medido pela própria casa em 05/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-05",
+   "validade_dias": 7,
+   "repetivel": false
+  },
+  {
+   "id": "medido-views-rksikwr1qfy-2026-12-05",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "o vídeo \"Como o PRANCHETA simula uma partida a partir da prancheta\" está com 12 views, medido em 05/12",
+   "origem": "posts/youtube-metricas.json",
+   "quando": "2026-12-05",
+   "validade_dias": 3,
+   "repetivel": false
+  },
+  {
+   "id": "medido-bluesky-seguidores-2026-12-05",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "Bluesky — seguidores: 30 hoje, medido pela própria casa em 05/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-05",
+   "validade_dias": 7,
+   "repetivel": false
+  },
+  {
+   "id": "medido-youtube-inscritos-2026-12-05",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "YouTube — inscritos: 25 hoje, medido pela própria casa em 05/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-05",
+   "validade_dias": 7,
+   "repetivel": false
   }
  ]
 }
