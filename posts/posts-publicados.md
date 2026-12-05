@@ -562,3 +562,6 @@ Como as plantações crescem e viram vendas em Ceifalume? Acompanhe sua fazenda 
 
 ## 04/12/2026 18:21 UTC
 Versão 0.1 do Ceifalume: todo bug, arte e linha de código passam só por mim. O ofício solo é peso e liberdade. #gamedevbr #godot
+
+## 05/12/2026 12:01 UTC
+Sem login, sem loja, sem barreira: o jogador abre o Prancheta e joga. Grátis de verdade porque o acesso não pode ser privilégio. #gamedevbr #godot

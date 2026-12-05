@@ -2012,6 +2012,25 @@
    "hashtags": 2,
    "nota": 0.769,
    "texto": "Versão 0.1 do Ceifalume: todo bug, arte e linha de código passam só por mim. O ofício solo é peso e liberdade. #gamedevbr #godot"
+  },
+  {
+   "quando": "2026-12-05T12:01:19Z",
+   "canal": "site",
+   "angulo": "o_que_nao_tem",
+   "assunto": "casa",
+   "fatos": [
+    "casa-site-gratis"
+   ],
+   "abertura": "sem login,",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "convite",
+    "frase"
+   ],
+   "hashtags": 2,
+   "nota": 0.769,
+   "texto": "Sem login, sem loja, sem barreira: o jogador abre o Prancheta e joga. Grátis de verdade porque o acesso não pode ser privilégio. #gamedevbr #godot"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2184,24 +2203,23 @@
   "medido-itch-visitas-2026-12-04"
  ],
  "ultimo": {
-  "quando": "2026-12-04T18:21:48Z",
+  "quando": "2026-12-05T12:01:19Z",
   "canal": "site",
-  "angulo": "numero_medido",
-  "assunto": "oficio",
+  "angulo": "o_que_nao_tem",
+  "assunto": "casa",
   "fatos": [
-   "oficio-versao-prancheta",
-   "oficio-versao-ceifalume"
+   "casa-site-gratis"
   ],
-  "abertura": "versao 0.1",
+  "abertura": "sem login,",
   "tipo_abertura": "rotulo",
   "esqueleto": [
    "rotulo",
-   "frase",
+   "convite",
    "frase"
   ],
   "hashtags": 2,
   "nota": 0.769,
-  "texto": "Versão 0.1 do Ceifalume: todo bug, arte e linha de código passam só por mim. O ofício solo é peso e liberdade. #gamedevbr #godot"
+  "texto": "Sem login, sem loja, sem barreira: o jogador abre o Prancheta e joga. Grátis de verdade porque o acesso não pode ser privilégio. #gamedevbr #godot"
  },
  "publicacoes": [
   {
@@ -2993,6 +3011,17 @@
    "fatos": [],
    "texto": "Versão 0.1 do Ceifalume: todo bug, arte e linha de código passam só por mim. O ofício solo é peso e liberdade. #gamedevbr #godot",
    "titulo": "Versão 0.1 do Ceifalume: todo bug, arte e linha de código passam só por mim.",
+   "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-05T12:01:19Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Sem login, sem loja, sem barreira: o jogador abre o Prancheta e joga. Grátis de verdade porque o acesso não pode ser privilégio. #gamedevbr #godot",
+   "titulo": "Sem login, sem loja, sem barreira: o jogador abre o Prancheta e joga.",
    "nota": 0.769,
    "tipo": "publicacao"
   }
