@@ -2112,6 +2112,24 @@
    "hashtags": 1,
    "nota": 0.769,
    "texto": "Gerencie futebol no navegador ou no Android APK da Prancheta. Sem conta, sem compra. A praticidade do móvel, mas a visão tática do desktop. #prancheta"
+  },
+  {
+   "quando": "2026-12-06T16:22:00Z",
+   "canal": "site",
+   "angulo": "cena_de_dois_segundos",
+   "assunto": "casa",
+   "fatos": [
+    "casa-site-gratis"
+   ],
+   "abertura": "o cronometro",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.846,
+   "texto": "O cronômetro marca 2 segundos: canais da casa REBOCL BRANK mostram jogos grátis de verdade, sem cadastro, sem compra. #gamedevbr"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2284,30 +2302,22 @@
   "medido-itch-visitas-2026-12-04"
  ],
  "ultimo": {
-  "quando": "2026-12-06T12:01:49Z",
+  "quando": "2026-12-06T16:22:00Z",
   "canal": "site",
-  "angulo": "comparacao_honesta",
-  "assunto": "prancheta",
+  "angulo": "cena_de_dois_segundos",
+  "assunto": "casa",
   "fatos": [
-   "prancheta-trocas",
-   "prancheta-narracao",
-   "prancheta-divisoes",
-   "prancheta-mercado",
-   "prancheta-offline",
-   "prancheta-acessibilidade",
-   "prancheta-guia"
+   "casa-site-gratis"
   ],
-  "abertura": "gerencie futebol",
-  "tipo_abertura": "frase",
+  "abertura": "o cronometro",
+  "tipo_abertura": "rotulo",
   "esqueleto": [
-   "frase",
-   "frase",
-   "frase",
+   "rotulo",
    "frase"
   ],
   "hashtags": 1,
-  "nota": 0.769,
-  "texto": "Gerencie futebol no navegador ou no Android APK da Prancheta. Sem conta, sem compra. A praticidade do móvel, mas a visão tática do desktop. #prancheta"
+  "nota": 0.846,
+  "texto": "O cronômetro marca 2 segundos: canais da casa REBOCL BRANK mostram jogos grátis de verdade, sem cadastro, sem compra. #gamedevbr"
  },
  "publicacoes": [
   {
@@ -3144,6 +3154,17 @@
    "texto": "Gerencie futebol no navegador ou no Android APK da Prancheta. Sem conta, sem compra. A praticidade do móvel, mas a visão tática do desktop. #prancheta",
    "titulo": "Gerencie futebol no navegador ou no Android APK da Prancheta.",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-06T16:22:00Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "O cronômetro marca 2 segundos: canais da casa REBOCL BRANK mostram jogos grátis de verdade, sem cadastro, sem compra. #gamedevbr",
+   "titulo": "O cronômetro marca 2 segundos: canais da casa REBOCL BRANK mostram jogos grátis de verda",
+   "nota": 0.846,
    "tipo": "publicacao"
   }
  ]
