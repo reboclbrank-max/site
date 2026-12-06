@@ -3745,11 +3745,11 @@
    "id": "pesquisar-20261204T062015Z",
    "tipo": "pesquisar",
    "prioridade": 95,
-   "estado": "pendente",
+   "estado": "feito",
    "tentativas": 0,
    "criada": "2026-12-04T06:20:15Z",
-   "executada": null,
-   "resultado": null,
+   "executada": "2026-12-06T06:00:26Z",
+   "resultado": "meta em risco: None (falta None · None/dia)\nformatos a evitar: comentário em post alheio\ntema do dia: ⚽ Sou TÉCNICO, não jogador.\nPRANCHETA é um manager de futebol 100% fictício: des\nhorário: sem prova estatística: mantém a janela do calendário\nplano gravado em posts/plano-do-dia.json",
    "motivo": "meta parada: Instagram: seguidores: 0 em 51 dias — o ritmo medido é 0,0/dia; empurrar de novo é repetir o que não funcionou",
    "chave": "parada-Instagram: seguidores",
    "origem": "perceber"
@@ -3953,6 +3953,18 @@
    "resultado": "da em 25/10/2026 — o itch não publica contagem de seguidores em API nem em página pública\"\n  },\n  {\n   \"meta\": \"itch: visitas\",\n   \"alvo\": \"—\",\n   \"observado\": 237,\n   \"falta\": null,\n   \"status\": \"ACOMPANHADA\",\n   \"fonte\": \"api.itch.io/profile/games (chave no runner)\",\n   \"partida\": null,\n   \"delta\": null,\n   \"por_dia\": null,\n   \"motivo\": \"medida no lugar de itch: seguidores, sem alvo (alvo é deci",
    "motivo": "decisão do relógio",
    "chave": "medir-2026120600"
+  },
+  {
+   "id": "pesquisar-20261206T060026Z",
+   "tipo": "pesquisar",
+   "prioridade": 40,
+   "estado": "pendente",
+   "tentativas": 0,
+   "criada": "2026-12-06T06:00:26Z",
+   "executada": null,
+   "resultado": null,
+   "motivo": "decisão do relógio",
+   "chave": "pesquisar-2026120606"
   }
  ],
  "recusadas": [
