@@ -2086,6 +2086,32 @@
    "hashtags": 1,
    "nota": 0.923,
    "texto": "Procurando testadores para Ceifalume! 🌙 Colheita ociosa noturna (navegador/Android). Celeiro tem 6 culturas — abóbora já plantada. Vem testar? #ceifalume"
+  },
+  {
+   "quando": "2026-12-06T12:01:49Z",
+   "canal": "site",
+   "angulo": "comparacao_honesta",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-offline",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "gerencie futebol",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "Gerencie futebol no navegador ou no Android APK da Prancheta. Sem conta, sem compra. A praticidade do móvel, mas a visão tática do desktop. #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2258,31 +2284,30 @@
   "medido-itch-visitas-2026-12-04"
  ],
  "ultimo": {
-  "quando": "2026-12-05T20:21:05Z",
+  "quando": "2026-12-06T12:01:49Z",
   "canal": "site",
-  "angulo": "convite_a_testar",
-  "assunto": "ceifalume",
+  "angulo": "comparacao_honesta",
+  "assunto": "prancheta",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-apk",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-offline",
+   "prancheta-acessibilidade",
+   "prancheta-guia"
   ],
-  "abertura": "procurando testadores",
+  "abertura": "gerencie futebol",
   "tipo_abertura": "frase",
   "esqueleto": [
    "frase",
    "frase",
    "frase",
-   "pergunta",
    "frase"
   ],
   "hashtags": 1,
-  "nota": 0.923,
-  "texto": "Procurando testadores para Ceifalume! 🌙 Colheita ociosa noturna (navegador/Android). Celeiro tem 6 culturas — abóbora já plantada. Vem testar? #ceifalume"
+  "nota": 0.769,
+  "texto": "Gerencie futebol no navegador ou no Android APK da Prancheta. Sem conta, sem compra. A praticidade do móvel, mas a visão tática do desktop. #prancheta"
  },
  "publicacoes": [
   {
@@ -3108,6 +3133,17 @@
    "texto": "Procurando testadores para Ceifalume! 🌙 Colheita ociosa noturna (navegador/Android). Celeiro tem 6 culturas — abóbora já plantada. Vem testar? #ceifalume",
    "titulo": "Procurando testadores para Ceifalume!",
    "nota": 0.923,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-06T12:01:49Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Gerencie futebol no navegador ou no Android APK da Prancheta. Sem conta, sem compra. A praticidade do móvel, mas a visão tática do desktop. #prancheta",
+   "titulo": "Gerencie futebol no navegador ou no Android APK da Prancheta.",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]

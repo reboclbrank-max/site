@@ -571,3 +571,6 @@ Sem login, sem loja, sem barreira: o jogador abre o Prancheta e joga. Grátis de
 
 ## 05/12/2026 20:21 UTC
 Procurando testadores para Ceifalume! 🌙 Colheita ociosa noturna (navegador/Android). Celeiro tem 6 culturas — abóbora já plantada. Vem testar? #ceifalume
+
+## 06/12/2026 12:02 UTC
+Gerencie futebol no navegador ou no Android APK da Prancheta. Sem conta, sem compra. A praticidade do móvel, mas a visão tática do desktop. #prancheta
