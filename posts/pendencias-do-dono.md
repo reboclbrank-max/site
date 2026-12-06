@@ -1,22 +1,22 @@
 # Pendências do dono
 
-Medido em 2026-12-06T09:19:09Z (o devlog do itch é público: dá para conferir de fora).
+Medido em 2026-12-06T20:39:46Z (o devlog do itch é público: dá para conferir de fora).
 
 ## Estado da casa
 
 - Vídeos publicados: 38 · último: fXaPJ-QDMt8 (O que o agente comprou jogando CEIFALUME: Cavar…)
 - Capas da casa: 78 aplicada(s) · canal com 169 vídeos, 51 com capa da casa, 11 citam jogo da casa no título · nenhum da casa sem capa (medido em 2026-11-07T04:43)
 - PRANCHETA no itch: build 19604665 (a casa viu em 2026-11-07T05:38) · esse build não sobe por aqui: o dono publica no itch
-- Fila: 5 pendente(s) (pesquisar 3, publicar 2) · a mais velha: pesquisar-20261204T060027Z há 51.3 h · 312 feita(s)
-- Régua de metas: medida há 21.0 h · prazo 2026-11-12 · prazo vencido há 23 dia(s)
-- Pulsos: 1280 · última publicação 2026-12-05T20:20:22Z · última medição 2026-12-06T06:20:14Z
+- Fila: 5 pendente(s) (pesquisar 3, publicar 2) · a mais velha: pesquisar-20261204T060027Z há 62.7 h · 317 feita(s)
+- Régua de metas: medida há 8.3 h · prazo 2026-11-12 · prazo vencido há 24 dia(s)
+- Pulsos: 1307 · última publicação 2026-12-06T18:40:15Z · última medição 2026-12-06T19:00:18Z
 
-- Agenda: o cron pede **105** disparos/dia e o GitHub entregou **59.84/dia** (janela de 7 dia(s), medido em 2026-12-06). Pior entrega: alertas-proativos 9.9% (1.29/dia); publicar-instagram 21.4% (5.57/dia).
-- Corrente: em dia (último pulso 06/12 04:40, há 99 min) · próximo pulso 06/12 09:00
+- Agenda: o cron pede **105** disparos/dia e o GitHub entregou **63.17/dia** (janela de 7 dia(s), medido em 2026-12-06). Pior entrega: alertas-proativos 11.0% (1.43/dia); publicar-instagram 24.2% (6.29/dia).
+- Corrente: em dia (último pulso 06/12 17:20, há 20 min) · próximo pulso 06/12 17:40
 
-- Originalidade: últimos 7 dias: 18 post(s), todos textos diferentes · média 3.98/dia · o último dia com repetição foi 2026-10-25
+- Originalidade: últimos 7 dias: 21 post(s), todos textos diferentes · média 3.96/dia · o último dia com repetição foi 2026-10-25
 
-- Pauta: 12 par(es) assunto+ângulo livre(s) agora · o redator monta pauta: sim · a rotação volta a partir do 20º uso (medido: 40 escolhas seguidas sem ficar sem pauta)
+- Pauta: 13 par(es) assunto+ângulo livre(s) agora · o redator monta pauta: sim · a rotação volta a partir do 20º uso (medido: 40 escolhas seguidas sem ficar sem pauta)
 
 | item | estado | como |
 | --- | --- | --- |
