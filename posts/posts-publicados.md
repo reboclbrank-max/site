@@ -577,3 +577,6 @@ Gerencie futebol no navegador ou no Android APK da Prancheta. Sem conta, sem com
 
 ## 06/12/2026 16:22 UTC
 O cronômetro marca 2 segundos: canais da casa REBOCL BRANK mostram jogos grátis de verdade, sem cadastro, sem compra. #gamedevbr
+
+## 06/12/2026 18:41 UTC
+Você sabe por que o Prancheta posta devlog no Bluesky com só 30 seguidores? Porque erro cedo vira acerto rápido. #gamedevbr #godot
