@@ -3,17 +3,10 @@
  "versao": 1,
  "ultima_publicacao": "2026-12-06T20:40:16Z",
  "ultima_medicao": "2026-12-07T03:47:45Z",
- "ultima_pesquisa": "2026-12-06T06:00:26Z",
+ "ultima_pesquisa": "2026-12-07T06:00:24Z",
  "ultima_aprendizagem": "2026-12-06T07:00:24Z",
- "pulsos": 1322,
+ "pulsos": 1323,
  "historico": [
-  {
-   "quando": "2026-12-06T12:40:17Z",
-   "acao": "medir",
-   "motivo": "fila: [medir-20261206T124017Z] decisão do relógio",
-   "codigo": 0,
-   "saida": "fila: 1 de 1 tarefa(s) feita(s) neste pulso"
-  },
   {
    "quando": "2026-12-06T13:00:20Z",
    "acao": "dormir",
@@ -284,6 +277,13 @@
    "quando": "2026-12-07T03:47:45Z",
    "acao": "medir",
    "motivo": "fila: [medir-20261207T034745Z] decisão do relógio",
+   "codigo": 0,
+   "saida": "fila: 1 de 1 tarefa(s) feita(s) neste pulso"
+  },
+  {
+   "quando": "2026-12-07T06:00:24Z",
+   "acao": "pesquisar",
+   "motivo": "fila: [pesquisar-20261204T060027Z] decisão do relógio",
    "codigo": 0,
    "saida": "fila: 1 de 1 tarefa(s) feita(s) neste pulso"
   }
