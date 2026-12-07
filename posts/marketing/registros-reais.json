@@ -1512,6 +1512,18 @@
    "hora": 11,
    "quantidade": 1,
    "acumulado_na_hora": 21
+  },
+  {
+   "quando": "2026-12-07T16:21:31.233Z",
+   "evento": "publicacao",
+   "rede": "instagram",
+   "jogo": "ambos",
+   "origem": "cron",
+   "fonte": "",
+   "tipo": "acesso",
+   "hora": 13,
+   "quantidade": 1,
+   "acumulado_na_hora": 20
   }
  ]
 }
