@@ -586,3 +586,6 @@ Você sabe por que o Prancheta posta devlog no Bluesky com só 30 seguidores? Po
 
 ## 07/12/2026 16:20 UTC
 Prancheta: navegador trava áudio até o primeiro toque. Ajustando isso agora. Limite: jogo começa mudo até você clicar. Sem trilha contínua por enquanto.
+
+## 07/12/2026 18:42 UTC
+Marco do Prancheta: versão 0.1 lançada em 6 de outubro de 2026. Gestão de futebol no navegador e Android, feita em Godot 4.5.

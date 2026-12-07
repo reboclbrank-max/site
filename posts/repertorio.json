@@ -2245,6 +2245,24 @@
    "hashtags": 0,
    "nota": 0.692,
    "texto": "Prancheta: navegador trava áudio até o primeiro toque. Ajustando isso agora. Limite: jogo começa mudo até você clicar. Sem trilha contínua por enquanto."
+  },
+  {
+   "quando": "2026-12-07T18:41:57Z",
+   "canal": "site",
+   "angulo": "marco_com_data",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-versao"
+   ],
+   "abertura": "marco do",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase"
+   ],
+   "hashtags": 0,
+   "nota": 0.769,
+   "texto": "Marco do Prancheta: versão 0.1 lançada em 6 de outubro de 2026. Gestão de futebol no navegador e Android, feita em Godot 4.5."
   }
  ],
  "fatos_de_uma_vez": [
@@ -2433,30 +2451,22 @@
   "medido-youtube-shorts-2026-12-05"
  ],
  "ultimo": {
-  "quando": "2026-12-07T16:20:43Z",
+  "quando": "2026-12-07T18:41:57Z",
   "canal": "site",
-  "angulo": "devlog_aberto",
+  "angulo": "marco_com_data",
   "assunto": "prancheta",
   "fatos": [
-   "prancheta-trocas",
-   "prancheta-narracao",
-   "prancheta-divisoes",
-   "prancheta-mercado",
-   "prancheta-acessibilidade",
-   "prancheta-guia",
-   "prancheta-som"
+   "prancheta-versao"
   ],
-  "abertura": "prancheta: navegador",
+  "abertura": "marco do",
   "tipo_abertura": "rotulo",
   "esqueleto": [
-   "rotulo",
-   "frase",
    "rotulo",
    "frase"
   ],
   "hashtags": 0,
-  "nota": 0.692,
-  "texto": "Prancheta: navegador trava áudio até o primeiro toque. Ajustando isso agora. Limite: jogo começa mudo até você clicar. Sem trilha contínua por enquanto."
+  "nota": 0.769,
+  "texto": "Marco do Prancheta: versão 0.1 lançada em 6 de outubro de 2026. Gestão de futebol no navegador e Android, feita em Godot 4.5."
  },
  "publicacoes": [
   {
@@ -3337,6 +3347,17 @@
    "texto": "Prancheta: navegador trava áudio até o primeiro toque. Ajustando isso agora. Limite: jogo começa mudo até você clicar. Sem trilha contínua por enquanto.",
    "titulo": "Prancheta: navegador trava áudio até o primeiro toque.",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-07T18:41:57Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Marco do Prancheta: versão 0.1 lançada em 6 de outubro de 2026. Gestão de futebol no navegador e Android, feita em Godot 4.5.",
+   "titulo": "Marco do Prancheta: versão 0.1 lançada em 6 de outubro de 2026.",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]
