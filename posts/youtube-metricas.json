@@ -1,5 +1,5 @@
 {
- "medido_em": "2026-12-06T22:28:10Z",
+ "medido_em": "2026-12-07T14:10:05Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
   {
@@ -30,7 +30,7 @@
    "id": "kbIZYGerREs",
    "titulo": "De 25 a 662 moedas em 2 min de CEIFALUME",
    "publicado_em": "2026-11-21T19:37:41Z",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comentarios": 0
   },
@@ -214,7 +214,7 @@
    "id": "iCE6O3d_WD0",
    "titulo": "Por que CEIFALUME é grátis de verdade",
    "publicado_em": "2026-11-07T22:55:20Z",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comentarios": 0
   },
@@ -293,7 +293,7 @@
  ],
  "totais": {
   "videos": 36,
-  "views": 88,
+  "views": 90,
   "likes": 0,
   "comentarios": 0
  }
