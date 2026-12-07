@@ -583,3 +583,6 @@ Você sabe por que o Prancheta posta devlog no Bluesky com só 30 seguidores? Po
 
 ## 07/12/2026 12:02 UTC
 13 shorts no YouTube, medidos pela própria casa em 30/11. Ceifalume também passa por lá. #gamedevbr
+
+## 07/12/2026 16:20 UTC
+Prancheta: navegador trava áudio até o primeiro toque. Ajustando isso agora. Limite: jogo começa mudo até você clicar. Sem trilha contínua por enquanto.

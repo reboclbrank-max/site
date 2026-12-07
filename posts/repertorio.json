@@ -2219,6 +2219,32 @@
    "hashtags": 1,
    "nota": 0.692,
    "texto": "13 shorts no YouTube, medidos pela própria casa em 30/11. Ceifalume também passa por lá. #gamedevbr"
+  },
+  {
+   "quando": "2026-12-07T16:20:43Z",
+   "canal": "site",
+   "angulo": "devlog_aberto",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-acessibilidade",
+    "prancheta-guia",
+    "prancheta-som"
+   ],
+   "abertura": "prancheta: navegador",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase",
+    "rotulo",
+    "frase"
+   ],
+   "hashtags": 0,
+   "nota": 0.692,
+   "texto": "Prancheta: navegador trava áudio até o primeiro toque. Ajustando isso agora. Limite: jogo começa mudo até você clicar. Sem trilha contínua por enquanto."
   }
  ],
  "fatos_de_uma_vez": [
@@ -2407,46 +2433,30 @@
   "medido-youtube-shorts-2026-12-05"
  ],
  "ultimo": {
-  "quando": "2026-12-07T12:02:36Z",
+  "quando": "2026-12-07T16:20:43Z",
   "canal": "site",
-  "angulo": "numero_medido",
-  "assunto": "casa",
+  "angulo": "devlog_aberto",
+  "assunto": "prancheta",
   "fatos": [
-   "medido-video",
-   "medido-instagram-publicacoes-2026-11-30",
-   "medido-bluesky-seguidores-2026-11-30",
-   "medido-youtube-inscritos-2026-11-30",
-   "medido-youtube-shorts-2026-11-30",
-   "medido-instagram-publicacoes-2026-12-01",
-   "medido-bluesky-seguidores-2026-12-01",
-   "medido-youtube-inscritos-2026-12-01",
-   "medido-youtube-shorts-2026-12-01",
-   "medido-instagram-publicacoes-2026-12-03",
-   "medido-bluesky-seguidores-2026-12-03",
-   "medido-youtube-inscritos-2026-12-03",
-   "medido-youtube-shorts-2026-12-03",
-   "medido-instagram-publicacoes-2026-12-04",
-   "medido-views-lvc90miwqs0-2026-12-04",
-   "medido-bluesky-seguidores-2026-12-04",
-   "medido-youtube-inscritos-2026-12-04",
-   "medido-youtube-shorts-2026-12-04",
-   "medido-views-rksikwr1qfy-2026-12-04",
-   "medido-instagram-publicacoes-2026-12-05",
-   "medido-views-rksikwr1qfy-2026-12-05",
-   "medido-bluesky-seguidores-2026-12-05",
-   "medido-youtube-inscritos-2026-12-05",
-   "medido-youtube-shorts-2026-12-05"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-acessibilidade",
+   "prancheta-guia",
+   "prancheta-som"
   ],
-  "abertura": "13 shorts",
-  "tipo_abertura": "frase",
+  "abertura": "prancheta: navegador",
+  "tipo_abertura": "rotulo",
   "esqueleto": [
+   "rotulo",
    "frase",
-   "frase",
+   "rotulo",
    "frase"
   ],
-  "hashtags": 1,
+  "hashtags": 0,
   "nota": 0.692,
-  "texto": "13 shorts no YouTube, medidos pela própria casa em 30/11. Ceifalume também passa por lá. #gamedevbr"
+  "texto": "Prancheta: navegador trava áudio até o primeiro toque. Ajustando isso agora. Limite: jogo começa mudo até você clicar. Sem trilha contínua por enquanto."
  },
  "publicacoes": [
   {
@@ -3315,6 +3325,17 @@
    "fatos": [],
    "texto": "13 shorts no YouTube, medidos pela própria casa em 30/11. Ceifalume também passa por lá. #gamedevbr",
    "titulo": "13 shorts no YouTube, medidos pela própria casa em 30/11.",
+   "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-07T16:20:43Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Prancheta: navegador trava áudio até o primeiro toque. Ajustando isso agora. Limite: jogo começa mudo até você clicar. Sem trilha contínua por enquanto.",
+   "titulo": "Prancheta: navegador trava áudio até o primeiro toque.",
    "nota": 0.692,
    "tipo": "publicacao"
   }
