@@ -2177,6 +2177,48 @@
    "hashtags": 2,
    "nota": 0.846,
    "texto": "Você sabe por que o Prancheta posta devlog no Bluesky com só 30 seguidores? Porque erro cedo vira acerto rápido. #gamedevbr #godot"
+  },
+  {
+   "quando": "2026-12-07T12:02:36Z",
+   "canal": "site",
+   "angulo": "numero_medido",
+   "assunto": "casa",
+   "fatos": [
+    "medido-video",
+    "medido-instagram-publicacoes-2026-11-30",
+    "medido-bluesky-seguidores-2026-11-30",
+    "medido-youtube-inscritos-2026-11-30",
+    "medido-youtube-shorts-2026-11-30",
+    "medido-instagram-publicacoes-2026-12-01",
+    "medido-bluesky-seguidores-2026-12-01",
+    "medido-youtube-inscritos-2026-12-01",
+    "medido-youtube-shorts-2026-12-01",
+    "medido-instagram-publicacoes-2026-12-03",
+    "medido-bluesky-seguidores-2026-12-03",
+    "medido-youtube-inscritos-2026-12-03",
+    "medido-youtube-shorts-2026-12-03",
+    "medido-instagram-publicacoes-2026-12-04",
+    "medido-views-lvc90miwqs0-2026-12-04",
+    "medido-bluesky-seguidores-2026-12-04",
+    "medido-youtube-inscritos-2026-12-04",
+    "medido-youtube-shorts-2026-12-04",
+    "medido-views-rksikwr1qfy-2026-12-04",
+    "medido-instagram-publicacoes-2026-12-05",
+    "medido-views-rksikwr1qfy-2026-12-05",
+    "medido-bluesky-seguidores-2026-12-05",
+    "medido-youtube-inscritos-2026-12-05",
+    "medido-youtube-shorts-2026-12-05"
+   ],
+   "abertura": "13 shorts",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.692,
+   "texto": "13 shorts no YouTube, medidos pela própria casa em 30/11. Ceifalume também passa por lá. #gamedevbr"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2365,16 +2407,12 @@
   "medido-youtube-shorts-2026-12-05"
  ],
  "ultimo": {
-  "quando": "2026-12-06T18:41:01Z",
+  "quando": "2026-12-07T12:02:36Z",
   "canal": "site",
-  "angulo": "pergunta_que_ensina",
+  "angulo": "numero_medido",
   "assunto": "casa",
   "fatos": [
    "medido-video",
-   "medido-instagram-publicacoes-2026-11-29",
-   "medido-bluesky-seguidores-2026-11-29",
-   "medido-youtube-inscritos-2026-11-29",
-   "medido-youtube-shorts-2026-11-29",
    "medido-instagram-publicacoes-2026-11-30",
    "medido-bluesky-seguidores-2026-11-30",
    "medido-youtube-inscritos-2026-11-30",
@@ -2384,7 +2422,6 @@
    "medido-youtube-inscritos-2026-12-01",
    "medido-youtube-shorts-2026-12-01",
    "medido-instagram-publicacoes-2026-12-03",
-   "medido-views-lvc90miwqs0-2026-12-03",
    "medido-bluesky-seguidores-2026-12-03",
    "medido-youtube-inscritos-2026-12-03",
    "medido-youtube-shorts-2026-12-03",
@@ -2400,16 +2437,16 @@
    "medido-youtube-inscritos-2026-12-05",
    "medido-youtube-shorts-2026-12-05"
   ],
-  "abertura": "voce sabe",
-  "tipo_abertura": "voce",
+  "abertura": "13 shorts",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "pergunta",
+   "frase",
    "frase",
    "frase"
   ],
-  "hashtags": 2,
-  "nota": 0.846,
-  "texto": "Você sabe por que o Prancheta posta devlog no Bluesky com só 30 seguidores? Porque erro cedo vira acerto rápido. #gamedevbr #godot"
+  "hashtags": 1,
+  "nota": 0.692,
+  "texto": "13 shorts no YouTube, medidos pela própria casa em 30/11. Ceifalume também passa por lá. #gamedevbr"
  },
  "publicacoes": [
   {
@@ -3268,6 +3305,17 @@
    "texto": "Você sabe por que o Prancheta posta devlog no Bluesky com só 30 seguidores? Porque erro cedo vira acerto rápido. #gamedevbr #godot",
    "titulo": "Você sabe por que o Prancheta posta devlog no Bluesky com só 30 seguidores?",
    "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-07T12:02:36Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "13 shorts no YouTube, medidos pela própria casa em 30/11. Ceifalume também passa por lá. #gamedevbr",
+   "titulo": "13 shorts no YouTube, medidos pela própria casa em 30/11.",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]

@@ -580,3 +580,6 @@ O cronômetro marca 2 segundos: canais da casa REBOCL BRANK mostram jogos gráti
 
 ## 06/12/2026 18:41 UTC
 Você sabe por que o Prancheta posta devlog no Bluesky com só 30 seguidores? Porque erro cedo vira acerto rápido. #gamedevbr #godot
+
+## 07/12/2026 12:02 UTC
+13 shorts no YouTube, medidos pela própria casa em 30/11. Ceifalume também passa por lá. #gamedevbr
