@@ -589,3 +589,6 @@ Prancheta: navegador trava áudio até o primeiro toque. Ajustando isso agora. L
 
 ## 07/12/2026 18:42 UTC
 Marco do Prancheta: versão 0.1 lançada em 6 de outubro de 2026. Gestão de futebol no navegador e Android, feita em Godot 4.5.
+
+## 07/12/2026 22:41 UTC
+Progresso salvo sozinho, trilha e SFX na madrugada. O que a ceifa noturna vai te render ao amanhecer? #ceifalume #jogobrasileiro
