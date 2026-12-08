@@ -160,7 +160,7 @@ verifica("consultas de métrica não põem token na URL", "?fields=followers_cou
 verifica("renovação Threads não põe token na URL", "refresh_access_token?grant_type=threads_access_token&access_token=" not in fonte_postador)
 
 workflow = (RAIZ / ".github" / "workflows" / "postagem-diaria.yml").read_text(encoding="utf-8")
-verifica("política de autonomia existe", (RAIZ / "AUTONOMIA-MARKETING.md").is_file())
+verifica("política de autonomia existe", (RAIZ / "docs/AUTONOMIA-MARKETING.md").is_file())
 verifica("workflow usa checkout fixado", "actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09" in workflow)
 verifica("contenção remove agendas e exige PUBLICAR", "schedule:" not in workflow and "cron:" not in workflow and "inputs.confirmacao == 'PUBLICAR'" in workflow)
 verifica("contenção usa concorrência única e previsível", "group: postagem-diaria" in workflow and "github.event.schedule" not in workflow)
