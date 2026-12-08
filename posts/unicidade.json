@@ -1,8 +1,8 @@
 {
- "medido_em": "2026-12-07",
- "posts": 195,
+ "medido_em": "2026-12-08",
+ "posts": 198,
  "dias_com_post": 50,
- "media_por_dia": 3.9,
+ "media_por_dia": 3.96,
  "dias_com_repeticao": [
   {
    "dia": "2026-10-13",
@@ -73,7 +73,7 @@
   "repetidos": 0,
   "quase_repetidos": []
  },
- "veredito": "últimos 7 dias: 20 post(s), todos textos diferentes · média 3.9/dia · o último dia com repetição foi 2026-10-25",
+ "veredito": "últimos 7 dias: 20 post(s), todos textos diferentes · média 3.96/dia · o último dia com repetição foi 2026-10-25",
  "de": "2026-10-13",
  "ate": "2026-12-07"
 }
