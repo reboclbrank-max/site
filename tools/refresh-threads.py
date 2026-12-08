@@ -307,6 +307,19 @@ def main(argv=None):
     porta_aberta = "--porta-aberta" in argv
     ghpat = os.environ.get("GHPAT", "") or _ler_pat_local()
 
+    # Portas da trava ANTES da exigência de THREADS_TOKEN: os passos
+    # --adquirir-lock/--liberar-lock do workflow não têm (nem precisam) do
+    # token do Threads — só do GHPAT.
+    if "--adquirir-lock" in argv:
+        ok = adquirir_lock("refresh-threads", _hdr_lock(ghpat))
+        print("threads lock (adquirir):", ok)
+        return 0 if ok else 1
+
+    if "--liberar-lock" in argv:
+        ok = liberar_lock(_hdr_lock(ghpat), "refresh-threads")
+        print("threads lock (liberar):", ok)
+        return 0 if ok else 1
+
     # Recuperação da cópia local: sem env (dono rodando aqui), o token sai do
     # arquivo local — é assim que a cópia local volta a valer após o cron.
     tok = os.environ.get("THREADS_TOKEN", "")
@@ -326,16 +339,6 @@ def main(argv=None):
         # Gancho só para provar o caminho de alerta (dispatch com teste_alerta).
         print("threads teste de alerta: falha forçada")
         return 1
-
-    if "--adquirir-lock" in argv:
-        ok = adquirir_lock("refresh-threads", _hdr_lock(ghpat))
-        print("threads lock (adquirir):", ok)
-        return 0 if ok else 1
-
-    if "--liberar-lock" in argv:
-        ok = liberar_lock(_hdr_lock(ghpat), "refresh-threads")
-        print("threads lock (liberar):", ok)
-        return 0 if ok else 1
 
     if so_testar:
         ok = provar(tok)
