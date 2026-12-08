@@ -1195,9 +1195,13 @@ def main():
             time.sleep(2)
             pub = _post("https://graph.threads.net/v1.0/" + thid + "/threads_publish", {"creation_id": c.get("id"), "access_token": thtok})
             try:
-                cab = dict(UA)
-                cab["Authorization"] = "Bearer " + thtok
-                rr2 = json.loads(urllib.request.urlopen(urllib.request.Request("https://graph.threads.net/refresh_access_token?grant_type=threads_access_token", headers=cab), timeout=30).read().decode())
+                # Spec oficial (08/12): grant_type=th_refresh_token com o token na query.
+                # O grant antigo (threads_access_token) devolvia 400 e o except engolia —
+                # era o refresh que nunca renovava.
+                _q = urllib.parse.urlencode({"grant_type": "th_refresh_token",
+                                             "access_token": thtok})
+                rr2 = json.loads(urllib.request.urlopen(urllib.request.Request(
+                    "https://graph.threads.net/refresh_access_token?" + _q), timeout=30).read().decode())
                 novo = rr2.get("access_token")
                 if novo and novo != thtok:
                     cofare.setdefault("threads", {})["token"] = novo
