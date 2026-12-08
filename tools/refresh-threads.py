@@ -113,10 +113,10 @@ def _put_json(url, obj, headers, timeout=30):
         return 0, {}
 
 
-def atualizar_cofare_git(novo, uid, pat):
-    """Grava o token novo no cofre VERSIONADO (base/ferramentas/cofare.json)
-    via API — é a cópia que o git local recebe por `git pull`. Com retry no
-    conflito de sha (corrida com o postador)."""
+def atualizar_cofare_git(uid, pat):
+    """Metadados do cofre VERSIONADO — SEM token. O valor vive só nos Actions
+    secrets: versionar segredo no git é proibido (ordem de segurança 08/12).
+    Atualiza user_id/atualizado/nota; falha = run vermelho. Retry de sha."""
     import base64
     import datetime
     url = "https://api.github.com/repos/reboclbrank-max/base/contents/ferramentas/cofare.json"
@@ -129,25 +129,26 @@ def atualizar_cofare_git(novo, uid, pat):
             c = json.loads(base64.b64decode(d["content"]))
         except Exception:
             return False
-        c.setdefault("threads", {})["token"] = novo
+        th = c.setdefault("threads", {})
+        th.pop("token", None)            # nunca versionar valor
+        th.pop("refresh_token", None)    # idem
         if uid:
-            c["threads"]["user_id"] = uid
-        c["threads"]["atualizado"] = datetime.datetime.now().strftime("%d/%m/%Y")
-        c["threads"]["nota"] = "renovado pelo auto-refresh (refresh-threads.yml)"
+            th["user_id"] = uid
+        th["atualizado"] = datetime.datetime.now().strftime("%d/%m/%Y")
+        th["nota"] = "metadados; token vive nos Actions secrets (nao versionar)"
         conteudo = base64.b64encode(
             (json.dumps(c, ensure_ascii=False, indent=2) + "\n").encode()).decode()
-        st2, _r = _put_json(url, {"message": "threads: cofre atualizado pelo auto-refresh",
+        st2, _r = _put_json(url, {"message": "threads: cofre sem token (metadados do auto-refresh)",
                                   "content": conteudo, "sha": d["sha"]}, hdr)
         if st2 in (200, 201):
             return True
-        # 409/422 = corrida de sha: relê e tenta de novo
     return False
 
 
 def salvar_local(novo, uid):
     """Sincroniza as cópias LOCAIS quando existem (o runner não tem estas
     pastas — guardas falham em silêncio lá; a fonte viva continua sendo os
-    secrets). Grava .threads.json (600) e o cofre do clone local do base."""
+    secrets). Grava .threads.json (600); o cofre local fica INTocado (sem token)."""
     import datetime
     ok_arq = ok_cof = False
     pth = PTH_THREADS_LOCAL
@@ -163,17 +164,7 @@ def salvar_local(novo, uid):
         pth.write_text(json.dumps(dados, ensure_ascii=False, indent=2) + "\n")
         pth.chmod(0o600)
         ok_arq = True
-    cof = PTH_COFARE_LOCAL
-    if cof.exists():
-        try:
-            c = json.loads(cof.read_text(encoding="utf-8"))
-            c["threads"]["token"] = novo
-            c["threads"]["user_id"] = uid
-            c["threads"]["atualizado"] = datetime.datetime.now().strftime("%d/%m/%Y")
-            cof.write_text(json.dumps(c, ensure_ascii=False, indent=2) + "\n")
-            ok_cof = True
-        except Exception:
-            pass
+    # cofre local NÃO recebe token (não versionar; metadados só via API do git)
     return ok_arq, ok_cof
 
 
@@ -188,7 +179,8 @@ def publicar_secret(repo, nome, valor, ghpat):
     """Grava o valor em um secret via gh CLI (criptografia canônica do gh)."""
     try:
         r = subprocess.run(
-            ["gh", "secret", "set", nome, "-R", repo, "--body", valor],
+            ["gh", "secret", "set", nome, "-R", repo],
+            input=valor, text=True,
             env={**os.environ, "GH_TOKEN": ghpat, "GH_PROMPT_DISABLED": "1"},
             capture_output=True, timeout=60)
         return r.returncode == 0
@@ -240,7 +232,7 @@ def main(argv=None):
 
     uid = os.environ.get("THREADS_USER_ID") or ""
     loc = salvar_local(novo, uid) if uid else (False, False)
-    vault = atualizar_cofare_git(novo, uid, ghpat)
+    vault = atualizar_cofare_git(uid, ghpat)
 
     ok_prova = provar(novo)
     restante = restante_dias(novo)

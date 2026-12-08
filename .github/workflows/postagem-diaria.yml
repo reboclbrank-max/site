@@ -127,6 +127,9 @@ jobs:
           BLUESKY_APPPASS: ${{ secrets.BLUESKY_APPPASS }}
           MASTODON_URL: ${{ secrets.MASTODON_URL }}
           MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          MASTODON_CLIENT_SECRET: ${{ secrets.MASTODON_CLIENT_SECRET }}
+          GMAIL_CHAT_ADDRESS: ${{ secrets.GMAIL_CHAT_ADDRESS }}
+          GMAIL_CHAT_APPPASS: ${{ secrets.GMAIL_CHAT_APPPASS }}
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
           NOSTR_KEY: ${{ secrets.NOSTR_KEY }}
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}

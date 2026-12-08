@@ -92,7 +92,7 @@ with tempfile.TemporaryDirectory() as td:
     checar("salvar_local grava o token novo no .threads.json (600)",
            d1["token"] == "NOVOVALOR" and (pth.stat().st_mode & 0o777) == 0o600)
     checar("salvar_local preserva o refresh_token existente", d1.get("refresh_token") == "R1")
-    checar("salvar_local grava o token novo no cofre local", d2["threads"]["token"] == "NOVOVALOR")
+    checar("salvar_local NÃO escreve no cofre (token nunca vai para o git)", d2["threads"]["token"] == "VELHO")
     # inexistente = no-op (runner não tem estas pastas)
     mod.PTH_THREADS_LOCAL, mod.PTH_COFARE_LOCAL = pathlib.Path(td) / "nao-existe", pathlib.Path(td) / "tambem-nao"
     a, b = mod.salvar_local("X", "Y")
@@ -109,7 +109,8 @@ mod.renovar = lambda tok: ("NOVOTOKEN" + "y" * 20, 200)
 mod.provar = lambda tok: True
 mod.restante_dias = lambda tok: 60.0
 mod.salvar_local = lambda novo, uid: (True, True)
-mod.atualizar_cofare_git = lambda novo, uid, pat: vaults.append(novo) or True
+real_atualizar = mod.atualizar_cofare_git  # guarda a função de verdade p/ o teste real
+mod.atualizar_cofare_git = lambda uid, pat: vaults.append(uid) or True
 mod.publicar_secret = lambda repo, nome, valor, ghpat: gravados.append((repo, nome)) or True
 import os as _os
 _os.environ["THREADS_TOKEN"] = "ANTIGO"
@@ -120,15 +121,31 @@ checar("main propaga para site, chat e agente",
        gravados == [("reboclbrank-max/site", "THREADS_TOKEN"),
                     ("reboclbrank-max/chat", "THREADS_TOKEN"),
                     ("reboclbrank-max/agente", "THREADS_ACCESS_TOKEN")], gravados)
-checar("main grava o token novo no cofre versionado (git)",
-       vaults == ["NOVOTOKEN" + "y" * 20], vaults)
+checar("main chama o cofre git só para metadados (uid, sem valor)",
+       vaults == ["UID"], vaults)
 checar("main sai 0 quando tudo propaga, prova e salva", rc == 0, rc)
 
 # falha ao atualizar o cofre git: run vermelho
-mod.atualizar_cofare_git = lambda novo, uid, pat: False
+mod.atualizar_cofare_git = lambda uid, pat: False
 rcv = mod.main([])
 checar("falha no cofre git = run vermelho", rcv == 1, rcv)
-mod.atualizar_cofare_git = lambda novo, uid, pat: True
+mod.atualizar_cofare_git = lambda uid, pat: True
+
+# --- atualizar_cofare_git REAL: metadados SEM token no git ---
+import base64 as _b64, json as _j
+with tempfile.TemporaryDirectory() as td2:
+    falso = {"threads": {"token": "SEGREDO-ANTIGO", "user_id": "OLD"}}
+    payload = {"content": _b64.b64encode(_j.dumps(falso).encode()).decode(), "sha": "shax"}
+    capturado = {}
+    mod._http = lambda url, headers=None, timeout=30: (payload, 200)
+    mod._put_json = lambda url, body, hdr: (capturado.update(body) or 200, {})
+    okv = real_atualizar("UID-NOVA", "pat")
+    escrito = _j.loads(_b64.b64decode(capturado["content"]))
+    checar("cofre git real: escrita confirmada", okv is True)
+    checar("cofre git real: NENHUM token no conteúdo versionado",
+           "token" not in escrito.get("threads", {}) and "refresh_token" not in escrito.get("threads", {}))
+    checar("cofre git real: nota aponta os Actions secrets", "secrets" in escrito["threads"].get("nota", ""))
+    checar("cofre git real: user_id atualizado", escrito["threads"].get("user_id") == "UID-NOVA")
 
 # falha da Meta: run vermelho MESMO com token ainda válido (alerta obrigatório)
 mod.renovar = lambda tok: (None, 400)
@@ -180,12 +197,14 @@ del _os.environ["FORCAR_FALHA"]
 
 # --- contrato do postador: grava o valor NOVO (nunca o antigo) ---
 postador = (RAIZ / "tools" / "postador.py").read_text(encoding="utf-8")
-checar("postador grava o token renovado no secret (causa raiz do dia 60 corrigida)",
-       '"secret", "set"' in postador and "THREADS_TOKEN" in postador and "GHPAT" in postador)
-checar("postador grava o valor NOVO (não o token antigo)",
-       '"--body", novo' in postador and '"--body", thtok' not in postador)
-checar("postador mantém a gravação no cofare", "salva_cofare" in postador)
-checar("postador usa o grant oficial th_refresh_token", "th_refresh_token" in postador)
+checar("postador grava secrets via gh (mastodon) com GHPAT",
+       '"secret", "set"' in postador and "MASTODON_TOKEN" in postador and "GHPAT" in postador)
+checar("postador grava secrets por STDIN (valor fora do argv)",
+       '"--body"' not in postador and "input=" in postador)
+checar("postador NÃO grava mais no cofre (renovador único = refresh-threads)",
+       "salva_cofare" not in postador)
+checar("postador NÃO renova o Threads (renovação só no refresh-threads)",
+       "refresh_access_token" not in postador)
 
 
 # --- workflow agendado + alerta ---
