@@ -2307,6 +2307,34 @@
    "hashtags": 1,
    "nota": 0.769,
    "texto": "Sem versões diferentes para navegador e Android: o Prancheta roda nos dois, com a mesma proposta de gestão de futebol. #prancheta"
+  },
+  {
+   "quando": "2026-12-08T16:21:21Z",
+   "canal": "site",
+   "angulo": "tres_passos",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-8h",
+    "ceifalume-chuva",
+    "ceifalume-tutorial",
+    "ceifalume-apk",
+    "ceifalume-save",
+    "ceifalume-culturas",
+    "ceifalume-melhorias"
+   ],
+   "abertura": "1. abra",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "passo",
+    "frase",
+    "passo",
+    "frase",
+    "passo",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.846,
+   "texto": "1. Abra Ceifalume no navegador ou Android. 2. Explore a fazenda idle noturna. 3. Escolha entre as seis melhorias para comprar. #ceifalume"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2495,23 +2523,32 @@
   "medido-youtube-shorts-2026-12-05"
  ],
  "ultimo": {
-  "quando": "2026-12-08T12:01:10Z",
+  "quando": "2026-12-08T16:21:21Z",
   "canal": "site",
-  "angulo": "o_que_nao_tem",
-  "assunto": "prancheta",
+  "angulo": "tres_passos",
+  "assunto": "ceifalume",
   "fatos": [
-   "prancheta-ficticio",
-   "prancheta-offline"
+   "ceifalume-8h",
+   "ceifalume-chuva",
+   "ceifalume-tutorial",
+   "ceifalume-apk",
+   "ceifalume-save",
+   "ceifalume-culturas",
+   "ceifalume-melhorias"
   ],
-  "abertura": "sem versoes",
+  "abertura": "1. abra",
   "tipo_abertura": "frase",
   "esqueleto": [
+   "passo",
    "frase",
+   "passo",
+   "frase",
+   "passo",
    "frase"
   ],
   "hashtags": 1,
-  "nota": 0.769,
-  "texto": "Sem versões diferentes para navegador e Android: o Prancheta roda nos dois, com a mesma proposta de gestão de futebol. #prancheta"
+  "nota": 0.846,
+  "texto": "1. Abra Ceifalume no navegador ou Android. 2. Explore a fazenda idle noturna. 3. Escolha entre as seis melhorias para comprar. #ceifalume"
  },
  "publicacoes": [
   {
@@ -3425,6 +3462,17 @@
    "texto": "Sem versões diferentes para navegador e Android: o Prancheta roda nos dois, com a mesma proposta de gestão de futebol. #prancheta",
    "titulo": "Sem versões diferentes para navegador e Android: o Prancheta roda nos dois, com a mesma ",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-08T16:21:21Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "1. Abra Ceifalume no navegador ou Android. 2. Explore a fazenda idle noturna. 3. Escolha entre as seis melhorias para comprar. #ceifalume",
+   "titulo": "Ceifalume — 1. Abra Ceifalume no navegador ou Android. 2. Explore a fazenda idle noturna",
+   "nota": 0.846,
    "tipo": "publicacao"
   }
  ]

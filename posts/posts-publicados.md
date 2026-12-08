@@ -595,3 +595,6 @@ Progresso salvo sozinho, trilha e SFX na madrugada. O que a ceifa noturna vai te
 
 ## 08/12/2026 12:01 UTC
 Sem versões diferentes para navegador e Android: o Prancheta roda nos dois, com a mesma proposta de gestão de futebol. #prancheta
+
+## 08/12/2026 16:21 UTC
+1. Abra Ceifalume no navegador ou Android. 2. Explore a fazenda idle noturna. 3. Escolha entre as seis melhorias para comprar. #ceifalume
