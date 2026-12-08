@@ -343,6 +343,11 @@ def escolher_pautas(fatos, repertorio=None, quantas=CANDIDATOS, hoje=None, exclu
     for pauta in possiveis:
         if pauta["assunto"] in assuntos:
             continue
+        # O contrato do ciclo é "ângulos diferentes" (testes-redator): o laço deduplicava
+        # só o assunto e, com a base de fatos de 08/12, dois assuntos distintos
+        # compartilharam o ângulo `numero_medido` — o 5º pauta saiu repetida.
+        if any(p["angulo"] == pauta["angulo"] for p in escolhidas):
+            continue
         escolhidas.append(dict(pauta))
         assuntos.add(pauta["assunto"])
         if len(escolhidas) >= quantas:

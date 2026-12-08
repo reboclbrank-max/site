@@ -1203,6 +1203,21 @@ def main():
                     cofare.setdefault("threads", {})["token"] = novo
                     cofare["threads"]["atualizado"] = datetime.datetime.utcnow().strftime("%d/%m/%Y")
                     salva_cofare(cofare, cofare_sha, "robo renovou o token threads sozinho (nunca mais expira)")
+                    # O env tem prioridade sobre o cofare: sem gravar NO SECRET, o pipeline
+                    # refresca sempre com o token original até ele vencer no dia 60
+                    # (medido: expirou em 22/11/2026). Grava aqui também — o GHPAT está no env.
+                    _gh = os.environ.get("GHPAT")
+                    if _gh:
+                        try:
+                            import subprocess as _sp
+                            _sp.run(
+                                ["gh", "secret", "set", "THREADS_TOKEN",
+                                 "-R", os.environ.get("GITHUB_REPOSITORY", "reboblbrank-max/site"),
+                                 "--body", novo],
+                                env={**os.environ, "GH_TOKEN": _gh, "GH_PROMPT_DISABLED": "1"},
+                                capture_output=True, timeout=60)
+                        except Exception:
+                            pass
             except Exception:
                 pass
             return "publicado id " + str(pub.get("id"))[:12]
