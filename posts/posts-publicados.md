@@ -592,3 +592,6 @@ Marco do Prancheta: versão 0.1 lançada em 6 de outubro de 2026. Gestão de fut
 
 ## 07/12/2026 22:41 UTC
 Progresso salvo sozinho, trilha e SFX na madrugada. O que a ceifa noturna vai te render ao amanhecer? #ceifalume #jogobrasileiro
+
+## 08/12/2026 12:01 UTC
+Sem versões diferentes para navegador e Android: o Prancheta roda nos dois, com a mesma proposta de gestão de futebol. #prancheta

@@ -2288,6 +2288,25 @@
    "hashtags": 2,
    "nota": 0.769,
    "texto": "Progresso salvo sozinho, trilha e SFX na madrugada. O que a ceifa noturna vai te render ao amanhecer? #ceifalume #jogobrasileiro"
+  },
+  {
+   "quando": "2026-12-08T12:01:10Z",
+   "canal": "site",
+   "angulo": "o_que_nao_tem",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-ficticio",
+    "prancheta-offline"
+   ],
+   "abertura": "sem versoes",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "Sem versões diferentes para navegador e Android: o Prancheta roda nos dois, com a mesma proposta de gestão de futebol. #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2476,29 +2495,23 @@
   "medido-youtube-shorts-2026-12-05"
  ],
  "ultimo": {
-  "quando": "2026-12-07T22:41:21Z",
+  "quando": "2026-12-08T12:01:10Z",
   "canal": "site",
-  "angulo": "pergunta_ao_publico",
-  "assunto": "ceifalume",
+  "angulo": "o_que_nao_tem",
+  "assunto": "prancheta",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-anuncio",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias"
+   "prancheta-ficticio",
+   "prancheta-offline"
   ],
-  "abertura": "progresso salvo",
+  "abertura": "sem versoes",
   "tipo_abertura": "frase",
   "esqueleto": [
    "frase",
-   "pergunta",
    "frase"
   ],
-  "hashtags": 2,
+  "hashtags": 1,
   "nota": 0.769,
-  "texto": "Progresso salvo sozinho, trilha e SFX na madrugada. O que a ceifa noturna vai te render ao amanhecer? #ceifalume #jogobrasileiro"
+  "texto": "Sem versões diferentes para navegador e Android: o Prancheta roda nos dois, com a mesma proposta de gestão de futebol. #prancheta"
  },
  "publicacoes": [
   {
@@ -3400,6 +3413,17 @@
    "fatos": [],
    "texto": "Progresso salvo sozinho, trilha e SFX na madrugada. O que a ceifa noturna vai te render ao amanhecer? #ceifalume #jogobrasileiro",
    "titulo": "Progresso salvo sozinho, trilha e SFX na madrugada.",
+   "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-08T12:01:10Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Sem versões diferentes para navegador e Android: o Prancheta roda nos dois, com a mesma proposta de gestão de futebol. #prancheta",
+   "titulo": "Sem versões diferentes para navegador e Android: o Prancheta roda nos dois, com a mesma ",
    "nota": 0.769,
    "tipo": "publicacao"
   }
