@@ -1,5 +1,5 @@
 {
- "medido_em": "2026-12-07T14:10:05Z",
+ "medido_em": "2026-12-08T04:36:48Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
   {
@@ -86,7 +86,7 @@
    "id": "RksiKWR1QfY",
    "titulo": "Como o PRANCHETA simula uma partida a partir da prancheta",
    "publicado_em": "2026-11-17T12:22:33Z",
-   "views": 12,
+   "views": 13,
    "likes": 0,
    "comentarios": 0
   },
@@ -293,7 +293,7 @@
  ],
  "totais": {
   "videos": 36,
-  "views": 90,
+  "views": 91,
   "likes": 0,
   "comentarios": 0
  }
