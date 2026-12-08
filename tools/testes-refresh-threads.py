@@ -25,6 +25,9 @@ _adq_real, _lib_real = mod.adquirir_lock, mod.liberar_lock
 mod.adquirir_lock = lambda *a, **k: True
 mod.liberar_lock = lambda *a, **k: True
 mod._ler_pat_local = lambda: ""  # o PAT real do dono nunca entra nos testes
+# Guarda anti-obsolescência: por padrão "sem token_id no cofre" (fail-open),
+# para que os testes de fluxo não dependam de rede; casos dedicados abaixo.
+mod.ler_token_id = lambda pat: (None, None, 200)
 
 resultados = []
 
@@ -117,7 +120,7 @@ mod.provar = lambda tok: True
 mod.restante_dias = lambda tok: 60.0
 mod.salvar_local = lambda novo, uid: (True, True)
 real_atualizar = mod.atualizar_cofare_git  # guarda a função de verdade p/ o teste real
-mod.atualizar_cofare_git = lambda uid, pat: vaults.append(uid) or True
+mod.atualizar_cofare_git = lambda uid, pat, token_id=None: vaults.append(uid) or True
 mod.publicar_secret = lambda repo, nome, valor, ghpat: gravados.append((repo, nome)) or True
 import os as _os
 _os.environ["THREADS_TOKEN"] = "ANTIGO"
@@ -133,10 +136,10 @@ checar("main chama o cofre git só para metadados (uid, sem valor)",
 checar("main sai 0 quando tudo propaga, prova e salva", rc == 0, rc)
 
 # falha ao atualizar o cofre git: run vermelho
-mod.atualizar_cofare_git = lambda uid, pat: False
+mod.atualizar_cofare_git = lambda uid, pat, token_id=None: False
 rcv = mod.main([])
 checar("falha no cofre git = run vermelho", rcv == 1, rcv)
-mod.atualizar_cofare_git = lambda uid, pat: True
+mod.atualizar_cofare_git = lambda uid, pat, token_id=None: True
 
 # --- atualizar_cofare_git REAL: metadados SEM token no git ---
 import base64 as _b64, json as _j
@@ -213,6 +216,69 @@ checar("postador NÃO grava mais no cofre (renovador único = refresh-threads)",
 checar("postador NÃO renova o Threads (renovação só no refresh-threads)",
        "refresh_access_token" not in postador)
 
+
+# --- Guarda anti-obsolescência (experimento08/12: secrets do job resolvem
+# no INÍCIO do job — o env pode estar defasado se um escritor manual gravou
+# durante a espera da trava) ---
+import hashlib as _hlg, os
+checar("hash_token: prefixo16 hex, determinístico e distinto",
+       len(mod.hash_token("abc")) == 16
+       and mod.hash_token("abc") == mod.hash_token("abc")
+       and mod.hash_token("abc") != mod.hash_token("abd"))
+
+_chamadas = {"renovou": False}
+mod.renovar = lambda tok: _chamadas.__setitem__("renovou", True) or ("NOVO", 200)
+mod.idade_ok = lambda tok: True
+mod.provar = lambda tok: True
+mod.restante_dias = lambda tok: 60.0
+mod.publicar_secret = lambda repo, nome, valor, ghpat: True
+mod.salvar_local = lambda novo, uid: (True, True)
+mod.atualizar_cofare_git = lambda uid, pat, token_id=None: True
+os.environ["THREADS_TOKEN"] = "token-ANTIGO-do-env"
+
+_tid_cofre = mod.hash_token("token-MAIS-NOVO-que-o-env")
+mod.ler_token_id = lambda pat: (_tid_cofre, 1.0, 200)
+rcg = mod.main([])
+checar("guarda: env defasado + cofre recente (<6h) → adiada rc0", rcg == 0, rcg)
+checar("guarda: NÃO chamou renovar (nada sobrescrito)", _chamadas["renovou"] is False)
+
+_chamadas["renovou"] = False
+mod.ler_token_id = lambda pat: (_tid_cofre, 10.0, 200)
+rcg = mod.main([])
+checar("guarda: cofre DESATUALIZADO (>6h) → renova (falha de escrita manual não trava o cron)",
+       rcg == 0 and _chamadas["renovou"] is True, rcg)
+
+_chamadas["renovou"] = False
+mod.ler_token_id = lambda pat: (mod.hash_token("token-ANTIGO-do-env"), 1.0, 200)
+rcg = mod.main([])
+checar("guarda: token_id confere com o env → renova", rcg == 0 and _chamadas["renovou"] is True, rcg)
+
+_chamadas["renovou"] = False
+mod.ler_token_id = lambda pat: (None, None, 200)
+rcg = mod.main([])
+checar("guarda: sem token_id no cofre → fail-open e renova", rcg == 0 and _chamadas["renovou"] is True, rcg)
+
+# atualizar_cofare_git grava o token_id (compromisso; nunca o valor)
+with tempfile.TemporaryDirectory() as tdg:
+    import base64 as _b64g, json as _jg
+    falso = {"threads": {"user_id": "OLD"}}
+    payload = {"content": _b64g.b64encode(_jg.dumps(falso).encode()).decode(),
+               "sha": "shaxg"}
+    capturado = {}
+    _http_g, _put_g = mod._http, mod._put_json
+    mod._http = lambda url, headers=None, timeout=30: (payload, 200)
+    mod._put_json = lambda url, body, hdr: (capturado.update(body) or 200, {})
+    okv = real_atualizar("UID-G", "pat", token_id="compromisso16hex")
+    escrito = _jg.loads(_b64g.b64decode(capturado["content"]))
+    mod._http, mod._put_json = _http_g, _put_g
+    checar("cofre: token_id gravado quando informado",
+           okv is True and escrito["threads"].get("token_id") == "compromisso16hex")
+    checar("cofre: nenhum valor de token versionado (só o compromisso)",
+           "token" not in escrito["threads"] and "refresh_token" not in escrito["threads"])
+
+# restaura o stub padrão do fluxo
+mod.ler_token_id = lambda pat: (None, None, 200)
+os.environ["THREADS_TOKEN"] = "ANTIGO"
 
 # --- Trava de renovação: concorrência manual × automático (fakes de API) ---
 import base64 as _b64l, json, os, time as _timel
@@ -313,7 +379,7 @@ mod.provar = lambda tok: True
 mod.restante_dias = lambda tok: 60.0
 mod.salvar_local = lambda novo, uid: _visto.__setitem__("uid", uid) or (True, True)
 mod.publicar_secret = lambda repo, nome, valor, ghpat: True
-mod.atualizar_cofare_git = lambda uid, pat: True
+mod.atualizar_cofare_git = lambda uid, pat, token_id=None: True
 rc = mod.main([])
 checar("recuperacao local: renovou a partir do ARQUIVO local (sem env)",
        _visto.get("renovar") == "t-local-fake", _visto)

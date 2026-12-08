@@ -28,6 +28,7 @@ a trava não promete exclusividade contra não-cooperadores.
 
 Nenhum valor é impresso: só booleanos e códigos de status.
 """
+import hashlib
 import json
 import os
 import pathlib
@@ -143,10 +144,39 @@ def _put_json(url, obj, headers, timeout=30):
         return 0, {}
 
 
-def atualizar_cofare_git(uid, pat):
+def ler_token_id(pat):
+    """(token_id|None, horas_desde_atualizado|None, http) do cofre metadata.
+    token_id = prefixo do SHA256 do token vigente (compromisso, não o valor).
+    None/None = ilegível → quem chama decide (fail-open documentado)."""
+    import base64
+    import datetime
+    url = ("https://api.github.com/repos/reboclbrank-max/base/"
+           "contents/ferramentas/cofare.json")
+    hdr = {"Authorization": f"Bearer {pat}", "Accept": "application/vnd.github+json"}
+    d, st = _http(url, headers=hdr)
+    if st != 200 or not d.get("content"):
+        return None, None, st
+    try:
+        c = json.loads(base64.b64decode(d["content"]))
+        th = c.get("threads", {})
+        tid = th.get("token_id")
+        quando = datetime.datetime.strptime(th["atualizado"], "%d/%m/%Y")
+    except Exception:
+        return None, None, st
+    horas = (datetime.datetime.now() - quando).total_seconds() / 3600.0
+    return tid, horas, st
+
+
+def hash_token(tok):
+    """Prefixo16 hex do SHA256 do token — compromisso comparável, não o valor."""
+    return hashlib.sha256(tok.encode()).hexdigest()[:16]
+
+
+def atualizar_cofare_git(uid, pat, token_id=None):
     """Metadados do cofre VERSIONADO — SEM token. O valor vive só nos Actions
     secrets: versionar segredo no git é proibido (ordem de segurança 08/12).
-    Atualiza user_id/atualizado/nota; falha = run vermelho. Retry de sha."""
+    Atualiza user_id/atualizado/nota (+ token_id quando informado);
+    falha = run vermelho. Retry de sha."""
     import base64
     import datetime
     url = "https://api.github.com/repos/reboclbrank-max/base/contents/ferramentas/cofare.json"
@@ -164,6 +194,8 @@ def atualizar_cofare_git(uid, pat):
         th.pop("refresh_token", None)    # idem
         if uid:
             th["user_id"] = uid
+        if token_id:
+            th["token_id"] = token_id    # compromisso do token vigente (não o valor)
         th["atualizado"] = datetime.datetime.now().strftime("%d/%m/%Y")
         th["nota"] = "metadados; token vive nos Actions secrets (nao versionar)"
         conteudo = base64.b64encode(
@@ -364,6 +396,20 @@ def main(argv=None):
         return 1
 
     try:
+        # Guarda anti-obsolescência (experimento08/12 FALSIFICOU o env fresco:
+        # os secrets do job resolvem no INÍCIO do job, então o env pode estar
+        # defasado se um escritor manual gravou durante a espera da trava).
+        # Se o cofre tem token_id diferente E foi atualizado nas últimas6h →
+        # NÃO renova nem grava: o token mais novo já está nos secrets.
+        # Fail-open: sem token_id no cofre ou ilegível → segue (primeira vez).
+        tid_env = hash_token(tok)
+        tid_cofre, horas, _stc = ler_token_id(ghpat)
+        if (tid_cofre and tid_env != tid_cofre
+                and horas is not None and horas < 6):
+            print("threads renovacao: adiada — cofre já tem token mais novo "
+                  "que o env (sem sobrescrever)")
+            return 0
+
         novo, st = renovar(tok)
         if not novo:
             # Falha da Meta: run vermelho (alerta) mesmo que o token ainda valha —
@@ -377,7 +423,7 @@ def main(argv=None):
             resultados[f"{repo.split('/')[-1]}/{nome}"] = publicar_secret(repo, nome, novo, ghpat)
 
         loc = salvar_local(novo, uid) if uid else (False, False)
-        vault = atualizar_cofare_git(uid, ghpat)
+        vault = atualizar_cofare_git(uid, ghpat, token_id=hash_token(novo))
     finally:
         if not porta_aberta:
             liberar_lock(_hdr_lock(ghpat), "refresh-threads")
