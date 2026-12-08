@@ -3,6 +3,12 @@ on:
   schedule:
     - cron: '17 4 */3 * *'
   workflow_dispatch:
+    inputs:
+      teste_alerta:
+        description: 'Prova o caminho de alerta (força falha e publica no ntfy)'
+        required: false
+        default: false
+        type: boolean
 permissions:
   contents: read
 concurrency:
@@ -18,9 +24,28 @@ jobs:
         with:
           python-version: '3.12'
       - name: Renova antes do vencimento e propaga para os três secrets
-        # O token dura60 dias; sem posts ele vence (medido: 22/11/2026). Este passo
-        # renova com refresh_access_token e grava o valor novo em site/chat/agente.
+        # O token dura60 dias; sem renovação ele vence (medido: 22/11/2026).
+        # O script renova (th_refresh_token), grava em site/chat/agente, prova /me
+        # e sincroniza as cópias locais quando existem. Falha = run vermelho.
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
           GHPAT: ${{ secrets.GHPAT }}
+          FORCAR_FALHA: ${{ inputs.teste_alerta && 'true' || 'false' }}
         run: python3 tools/refresh-threads.py
+      - name: Alerta ntfy em caso de falha ou vencimento proximo
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then
+            echo "ntfy: sem topico configurado (alerta local = run vermelho)"
+            exit 0
+          fi
+          codigo=$(curl -s -o /dev/null -w '%{http_code}' \
+            -H 'Title: site refresh-threads FALHOU' \
+            -d "run $RUN_ID — renovação do token do Threads falhou ou vencimento próximo" \
+            "https://ntfy.sh/$NTFY_TOPIC")
+          echo "ntfy publicou: HTTP $codigo"
+          [ "$codigo" = "200" ] || [ "$codigo" = "201" ]
