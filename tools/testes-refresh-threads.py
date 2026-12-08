@@ -37,9 +37,10 @@ def _http_falso(url, headers=None, timeout=30):
 
 mod._http = _http_falso
 novo, st = mod.renovar("ANTIGO")
-checar("renovar chama refresh_access_token com grant_type=threads_access_token",
-       "refresh_access_token" in chamadas["url"] and "grant_type=threads_access_token" in chamadas["url"])
-checar("renovar envia o token atual como Bearer", chamadas["auth"] == "Bearer ANTIGO")
+checar("renovar chama refresh_access_token com grant_type=th_refresh_token (spec oficial)",
+       "refresh_access_token" in chamadas["url"] and "grant_type=th_refresh_token" in chamadas["url"])
+checar("renovar leva o token atual na query (access_token=)",
+       "access_token=ANTIGO" in chamadas["url"])
 checar("renovar devolve o token novo", novo == "NOVO" + "x" * 20 and st == 200)
 
 mod._http = lambda url, headers=None, timeout=30: ({}, 401)
@@ -56,6 +57,7 @@ checar("provar recusa /me 400", mod.provar("qualquer") is False)
 
 # --- main: propagação para os três destinos ---
 gravados = []
+mod.idade_ok = lambda tok: True          # sem rede no teste
 mod.renovar = lambda tok: ("NOVOTOKEN" + "y" * 20, 200)
 mod.provar = lambda tok: True
 mod.publicar_secret = lambda repo, nome, valor, ghpat: gravados.append((repo, nome)) or True
@@ -81,6 +83,14 @@ mod.renovar = lambda tok: chamadas.__setitem__("renovou", True) or ("X", 200)
 mod.provar = lambda tok: True
 rc2 = mod.main(["--so-testar"])
 checar("--so-testar só prova (não renova)", "renovou" not in chamadas and rc2 == 0, rc2)
+
+# token novo (<24h): renovação adiada, run verde, sem chamar o refresh
+mod.idade_ok = lambda tok: False
+mod.renovar = lambda tok: chamadas.__setitem__("renovou", True) or ("X", 200)
+rc3 = mod.main([])
+checar("token novo <24h adia a renovação e sai verde",
+       "renovou" not in chamadas and rc3 == 0, (rc3, chamadas))
+mod.idade_ok = lambda tok: True
 
 # --- contrato do postador: passou a gravar o secret também ---
 postador = (RAIZ / "tools" / "postador.py").read_text(encoding="utf-8")
