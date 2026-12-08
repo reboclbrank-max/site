@@ -96,6 +96,54 @@ PTH_THREADS_LOCAL = pathlib.Path("/home/user/tools/.threads.json")
 PTH_COFARE_LOCAL = pathlib.Path("/home/user/.baset/ferramentas/cofare.json")
 
 
+def _put_json(url, obj, headers, timeout=30):
+    body = json.dumps(obj).encode()
+    h = {"Content-Type": "application/json", "User-Agent": "refresh-threads"}
+    h.update(headers or {})
+    req = urllib.request.Request(url, data=body, headers=h, method="PUT")
+    try:
+        r = urllib.request.urlopen(req, timeout=timeout)
+        return r.status, json.loads(r.read().decode() or "{}")
+    except urllib.error.HTTPError as e:
+        try:
+            return e.code, json.loads(e.read().decode() or "{}")
+        except Exception:
+            return e.code, {}
+    except Exception:
+        return 0, {}
+
+
+def atualizar_cofare_git(novo, uid, pat):
+    """Grava o token novo no cofre VERSIONADO (base/ferramentas/cofare.json)
+    via API — é a cópia que o git local recebe por `git pull`. Com retry no
+    conflito de sha (corrida com o postador)."""
+    import base64
+    import datetime
+    url = "https://api.github.com/repos/reboclbrank-max/base/contents/ferramentas/cofare.json"
+    hdr = {"Authorization": f"Bearer {pat}", "Accept": "application/vnd.github+json"}
+    for _ in range(2):
+        d, st = _http(url, headers=hdr)
+        if st != 200 or "content" not in d:
+            return False
+        try:
+            c = json.loads(base64.b64decode(d["content"]))
+        except Exception:
+            return False
+        c.setdefault("threads", {})["token"] = novo
+        if uid:
+            c["threads"]["user_id"] = uid
+        c["threads"]["atualizado"] = datetime.datetime.now().strftime("%d/%m/%Y")
+        c["threads"]["nota"] = "renovado pelo auto-refresh (refresh-threads.yml)"
+        conteudo = base64.b64encode(
+            (json.dumps(c, ensure_ascii=False, indent=2) + "\n").encode()).decode()
+        st2, _r = _put_json(url, {"message": "threads: cofre atualizado pelo auto-refresh",
+                                  "content": conteudo, "sha": d["sha"]}, hdr)
+        if st2 in (200, 201):
+            return True
+        # 409/422 = corrida de sha: relê e tenta de novo
+    return False
+
+
 def salvar_local(novo, uid):
     """Sincroniza as cópias LOCAIS quando existem (o runner não tem estas
     pastas — guardas falham em silêncio lá; a fonte viva continua sendo os
@@ -192,6 +240,7 @@ def main(argv=None):
 
     uid = os.environ.get("THREADS_USER_ID") or ""
     loc = salvar_local(novo, uid) if uid else (False, False)
+    vault = atualizar_cofare_git(novo, uid, ghpat)
 
     ok_prova = provar(novo)
     restante = restante_dias(novo)
@@ -199,13 +248,14 @@ def main(argv=None):
     for k, v in resultados.items():
         print(f"threads secret {k}:", v)
     print("threads copia local (arquivo, cofre):", loc[0], loc[1])
+    print("threads cofre git (base):", vault)
     print("threads prova do novo:", ok_prova)
     if restante is not None:
         print("threads restante_dias:", round(restante, 1))
         if restante < 20:
             print("threads ALERTA: vencimento proximo (<20d) apos renovacao")
             return 1
-    return 0 if (ok_prova and all(resultados.values())) else 1
+    return 0 if (ok_prova and all(resultados.values()) and vault) else 1
 
 
 if __name__ == "__main__":
