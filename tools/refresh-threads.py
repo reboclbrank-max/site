@@ -8,8 +8,23 @@ o secret THREADS_TOKEN (que o env prioriza) ficava parado até o token original 
 chama refresh_access_token e grava o valor NOVO em site, chat e agente.
 
 Uso:
-  python3 tools/refresh-threads.py              # renova + propaga + prova
+  python3 tools/refresh-threads.py              # renova + propaga + prova (adquire e libera a trava)
   python3 tools/refresh-threads.py --so-testar  # só prova o token atual (sem renovar)
+  python3 tools/refresh-threads.py --adquirir-lock   # só a trava: espera outro escritor liberar (passo do workflow)
+  python3 tools/refresh-threads.py --liberar-lock    # libera a trava (passo if: always())
+  python3 tools/refresh-threads.py --porta-aberta    # trava já adquirida pelo passo anterior
+
+Recuperação da cópia local (08/12): se THREADS_TOKEN/GHPAT não vierem do env,
+o script lê /home/user/tools/.threads.json e /home/user/tools/.token-github
+(locais,600) — no runner esses caminhos não existem e nada muda. Assim o dono
+recupera a cópia local renovando a partir dela mesma: python3 tools/refresh-threads.py.
+
+Trava (08/12): escritores cooperativos (este script e threads-trocar.py) disputam
+ferramentas/renovacao.lock no base com TTL — serializa manual×automático. O workflow
+adquire a trava num passo ANTES do passo de renovação para que o env THREADS_TOKEN
+seja resolvido depois da espera (nunca com valor obsoleto capturado no início do job).
+Quem não coopera (processo de origem não comprovada) continua fora do protocolo —
+a trava não promete exclusividade contra não-cooperadores.
 
 Nenhum valor é impresso: só booleanos e códigos de status.
 """
@@ -27,6 +42,21 @@ DESTINOS = (
     ("reboclbrank-max/chat", "THREADS_TOKEN"),
     ("reboclbrank-max/agente", "THREADS_ACCESS_TOKEN"),
 )
+
+# Trava de renovação (arquivo no base; TTL cobre o timeout-minutes:5 do workflow)
+LOCK_URL = "https://api.github.com/repos/reboclbrank-max/base/contents/ferramentas/renovacao.lock"
+LOCK_TTL_S = 600
+PTH_GHPAT_LOCAL = pathlib.Path("/home/user/tools/.token-github")
+
+
+def _ler_pat_local():
+    """PAT local (600) como fallback fora do runner; nunca é impresso."""
+    try:
+        if PTH_GHPAT_LOCAL.exists():
+            return PTH_GHPAT_LOCAL.read_text(encoding="utf-8").strip()
+    except Exception:
+        pass
+    return ""
 
 
 def _http(url, headers=None, timeout=30):
@@ -188,18 +218,124 @@ def publicar_secret(repo, nome, valor, ghpat):
         return False
 
 
+def _hdr_lock(ghpat):
+    return {"Authorization": f"Bearer {ghpat}",
+            "Accept": "application/vnd.github+json"}
+
+
+def _lock_ler(hdr):
+    """(conteudo_dict_ou_None, sha_ou_None) — nunca imprime o corpo."""
+    d, st = _http(LOCK_URL, headers=hdr)
+    if st == 200 and isinstance(d, dict) and d.get("content") is not None:
+        try:
+            import base64
+            txt = base64.b64decode(d["content"]).decode()
+            return json.loads(txt), d.get("sha")
+        except Exception:
+            # Corrompido: trata como expirado (toma) em vez de travar o caminho
+            return {"quem": "?", "expira_em": 0}, d.get("sha")
+    return None, None
+
+
+def adquirir_lock(quem, hdr, espera_s=180):
+    """Trava cooperativa no base (renovacao.lock, TTL=LOCK_TTL_S): espera o
+    escritor atual liberar/expirar. True = trava na mão. Não promete
+    exclusividade contra processos que não cooperam com o protocolo."""
+    import base64
+    import datetime
+    import time
+    espera = float(os.environ.get("LOCK_ESPERA_S", espera_s))
+    fim = time.time() + espera
+    while True:
+        atual, sha = _lock_ler(hdr)
+        agora = time.time()
+        expira = float((atual or {}).get("expira_em", 0) or 0)
+        if expira > agora:
+            if agora >= fim:
+                return False
+            time.sleep(10)
+            continue
+        conteudo = {
+            "quem": quem,
+            "desde": datetime.datetime.now(datetime.timezone.utc)
+            .isoformat(timespec="seconds"),
+            "expira_em": int(agora + LOCK_TTL_S),
+        }
+        corpo = {
+            "message": f"renovacao: lock ({quem})",
+            "content": base64.b64encode(json.dumps(conteudo).encode()).decode(),
+        }
+        if sha:
+            corpo["sha"] = sha
+        st, _r = _put_json(LOCK_URL, corpo, hdr)
+        if st in (200, 201):
+            return True
+        if st in (401, 403, 0) or agora >= fim:
+            return False  # sem permissão/rede, ou perdeu a corrida até o limite
+        time.sleep(5)
+
+
+def liberar_lock(hdr, quem):
+    """Libera só o lock de QUEM é o dono atual (DELETE com sha)."""
+    import json as _j
+    atual, sha = _lock_ler(hdr)
+    if not atual:
+        return True  # nada a liberar
+    if atual.get("quem") != quem:
+        return False  # não apagamos a trava dos outros
+    if not sha:
+        return False
+    corpo = _j.dumps({"message": f"renovacao: unlock ({quem})", "sha": sha})
+    req = urllib.request.Request(
+        LOCK_URL, data=corpo.encode(),
+        headers={"Authorization": hdr.get("Authorization", ""),
+                 "Accept": "application/vnd.github+json",
+                 "Content-Type": "application/json"},
+        method="DELETE")
+    try:
+        urllib.request.urlopen(req, timeout=30).read()
+        return True
+    except urllib.error.HTTPError as e:
+        return e.code in (200, 204, 404)
+    except Exception:
+        return False
+
+
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
     so_testar = "--so-testar" in argv
+    porta_aberta = "--porta-aberta" in argv
+    ghpat = os.environ.get("GHPAT", "") or _ler_pat_local()
+
+    # Recuperação da cópia local: sem env (dono rodando aqui), o token sai do
+    # arquivo local — é assim que a cópia local volta a valer após o cron.
     tok = os.environ.get("THREADS_TOKEN", "")
+    uid = os.environ.get("THREADS_USER_ID") or ""
+    if not tok and PTH_THREADS_LOCAL.exists():
+        try:
+            loc = json.loads(PTH_THREADS_LOCAL.read_text(encoding="utf-8"))
+            tok = loc.get("token") or loc.get("access_token") or ""
+            uid = uid or loc.get("user_id") or ""
+        except Exception:
+            tok = ""
     if not tok:
-        print("threads: False | motivo: THREADS_TOKEN ausente no env")
+        print("threads: False | motivo: THREADS_TOKEN ausente no env e sem cópia local")
         return 1
 
     if os.environ.get("FORCAR_FALHA") == "true":
         # Gancho só para provar o caminho de alerta (dispatch com teste_alerta).
         print("threads teste de alerta: falha forçada")
         return 1
+
+    if "--adquirir-lock" in argv:
+        ok = adquirir_lock("refresh-threads", _hdr_lock(ghpat))
+        print("threads lock (adquirir):", ok)
+        return 0 if ok else 1
+
+    if "--liberar-lock" in argv:
+        ok = liberar_lock(_hdr_lock(ghpat), "refresh-threads")
+        print("threads lock (liberar):", ok)
+        return 0 if ok else 1
 
     if so_testar:
         ok = provar(tok)
@@ -213,26 +349,35 @@ def main(argv=None):
         print("threads renovacao: adiada (estado raro) | prova:", ok)
         return 0 if ok else 1
 
-    novo, st = renovar(tok)
-    if not novo:
-        # Falha da Meta: run vermelho (alerta) mesmo que o token ainda valha —
-        # renovação quebrada tem de aparecer, não ser engolida.
-        vivo = provar(tok)
-        print(f"threads renovacao: False | http={st} | token ainda vale: {vivo}")
-        return 1
-
-    ghpat = os.environ.get("GHPAT", "")
     if not ghpat:
-        print("threads propagacao: False | motivo: GHPAT ausente no env")
+        print("threads propagacao: False | motivo: GHPAT ausente no env e sem cópia local")
         return 1
 
-    resultados = {}
-    for repo, nome in DESTINOS:
-        resultados[f"{repo.split('/')[-1]}/{nome}"] = publicar_secret(repo, nome, novo, ghpat)
+    # Trava ANTES de renovar/gravar: serializa este escritor com o
+    # threads-trocar.py e, no workflow, garante que o env THREADS_TOKEN do
+    # passo de renovação seja lido DEPOIS da espera (nunca obsoleto).
+    if not porta_aberta and not adquirir_lock("refresh-threads", _hdr_lock(ghpat)):
+        print("threads lock: False — outro escritor ativo (espera esgotada)")
+        return 1
 
-    uid = os.environ.get("THREADS_USER_ID") or ""
-    loc = salvar_local(novo, uid) if uid else (False, False)
-    vault = atualizar_cofare_git(uid, ghpat)
+    try:
+        novo, st = renovar(tok)
+        if not novo:
+            # Falha da Meta: run vermelho (alerta) mesmo que o token ainda valha —
+            # renovação quebrada tem de aparecer, não ser engolida.
+            vivo = provar(tok)
+            print(f"threads renovacao: False | http={st} | token ainda vale: {vivo}")
+            return 1
+
+        resultados = {}
+        for repo, nome in DESTINOS:
+            resultados[f"{repo.split('/')[-1]}/{nome}"] = publicar_secret(repo, nome, novo, ghpat)
+
+        loc = salvar_local(novo, uid) if uid else (False, False)
+        vault = atualizar_cofare_git(uid, ghpat)
+    finally:
+        if not porta_aberta:
+            liberar_lock(_hdr_lock(ghpat), "refresh-threads")
 
     ok_prova = provar(novo)
     restante = restante_dias(novo)
