@@ -5,15 +5,8 @@
  "ultima_medicao": "2026-12-08T12:40:23Z",
  "ultima_pesquisa": "2026-12-08T06:00:14Z",
  "ultima_aprendizagem": "2026-12-08T07:00:29Z",
- "pulsos": 1377,
+ "pulsos": 1378,
  "historico": [
-  {
-   "quando": "2026-12-07T15:00:19Z",
-   "acao": "dormir",
-   "motivo": "publicou há 60 min (mínimo 2h)",
-   "codigo": 0,
-   "saida": "nada a fazer (dormir)"
-  },
   {
    "quando": "2026-12-07T15:20:24Z",
    "acao": "dormir",
@@ -284,6 +277,13 @@
    "quando": "2026-12-08T15:40:16Z",
    "acao": "dormir",
    "motivo": "publicou há 100 min (mínimo 2h)",
+   "codigo": 0,
+   "saida": "nada a fazer (dormir)"
+  },
+  {
+   "quando": "2026-12-08T16:00:16Z",
+   "acao": "dormir",
+   "motivo": "publicou há 120 min (mínimo 2h)",
    "codigo": 0,
    "saida": "nada a fazer (dormir)"
   }
