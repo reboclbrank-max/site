@@ -21,22 +21,6 @@ def le_cofare():
     except Exception:
         return {}, None
 
-def salva_cofare(cofare, sha, msg):
-    pat = os.environ.get("GHPAT")
-    if not pat or not cofare:
-        return
-    body = {"message": msg, "content": base64.b64encode(json.dumps(cofare, ensure_ascii=False, indent=1).encode()).decode("ascii"), "branch": "main", "sha": sha}
-    for tent in range(2):
-        try:
-            urllib.request.urlopen(urllib.request.Request(COFARE_URL.replace("?ref=main", ""), data=json.dumps(body).encode(), method="PUT", headers={"Authorization": "token " + pat, "Content-Type": "application/json", "User-Agent": "rebocl/2"}), timeout=30)
-            return
-        except Exception:
-            try:
-                req = urllib.request.Request(COFARE_URL, headers={"Authorization": "token " + pat, "User-Agent": "rebocl/2", "Accept": "application/vnd.github+json"})
-                body["sha"] = json.loads(urllib.request.urlopen(req, timeout=30).read().decode())["sha"]
-            except Exception:
-                return
-
 # Destinos públicos, factuais e estáveis do funil editorial. O texto nunca escolhe
 # URL livre: a rota é resolvida somente nesta lista, sem rastreador, encurtador ou
 # parâmetro de atribuição. As páginas do produto mantêm os links para os canais
@@ -1194,36 +1178,9 @@ def main():
             c = _post("https://graph.threads.net/v1.0/" + thid + "/threads", {"media_type": "TEXT", "text": mensagem[:480], "access_token": thtok})
             time.sleep(2)
             pub = _post("https://graph.threads.net/v1.0/" + thid + "/threads_publish", {"creation_id": c.get("id"), "access_token": thtok})
-            try:
-                # Spec oficial (08/12): grant_type=th_refresh_token com o token na query.
-                # O grant antigo (threads_access_token) devolvia 400 e o except engolia —
-                # era o refresh que nunca renovava.
-                _q = urllib.parse.urlencode({"grant_type": "th_refresh_token",
-                                             "access_token": thtok})
-                rr2 = json.loads(urllib.request.urlopen(urllib.request.Request(
-                    "https://graph.threads.net/refresh_access_token?" + _q), timeout=30).read().decode())
-                novo = rr2.get("access_token")
-                if novo and novo != thtok:
-                    cofare.setdefault("threads", {})["token"] = novo
-                    cofare["threads"]["atualizado"] = datetime.datetime.utcnow().strftime("%d/%m/%Y")
-                    salva_cofare(cofare, cofare_sha, "robo renovou o token threads sozinho (nunca mais expira)")
-                    # O env tem prioridade sobre o cofare: sem gravar NO SECRET, o pipeline
-                    # refresca sempre com o token original até ele vencer no dia 60
-                    # (medido: expirou em 22/11/2026). Grava aqui também — o GHPAT está no env.
-                    _gh = os.environ.get("GHPAT")
-                    if _gh:
-                        try:
-                            import subprocess as _sp
-                            _sp.run(
-                                ["gh", "secret", "set", "THREADS_TOKEN",
-                                 "-R", os.environ.get("GITHUB_REPOSITORY", "reboblbrank-max/site"),
-                                 "--body", novo],
-                                env={**os.environ, "GH_TOKEN": _gh, "GH_PROMPT_DISABLED": "1"},
-                                capture_output=True, timeout=60)
-                        except Exception:
-                            pass
-            except Exception:
-                pass
+            # Renovação NÃO é aqui: renovador único = refresh-threads.yml
+            # (ordem de segurança 08/12 — nada grava token no git; a publicação
+            # usa o env THREADS_TOKEN, que só o workflow renova).
             return "publicado id " + str(pub.get("id"))[:12]
         canal("threads", _th)
     else:
@@ -1490,7 +1447,8 @@ def main():
     if modo != "teste":
         def _vigia():
             gc = cofare.get("gmail_chat", {}) or {}
-            endereco, apppass = gc.get("endereco"), gc.get("senha_de_app")
+            endereco = os.environ.get("GMAIL_CHAT_ADDRESS") or gc.get("endereco")
+            apppass = os.environ.get("GMAIL_CHAT_APPPASS") or gc.get("senha_de_app")
             if not (endereco and apppass):
                 return "cofare sem gmail"
             import imaplib
@@ -1526,25 +1484,34 @@ def main():
             tk = ree.search(r'name="authenticity_token"\s+value="([^"]+)"', pag)
             if not tk:
                 return "link sem formulario esperado"
+            # client ANTES de trocar a senha: sem client não há oauth — nada é
+            # alterado (nem senha, nem git). Fonte: env (Actions) ou cofre.
+            ma = cofare.get("mastodon", {}) or {}
+            cid = os.environ.get("MASTODON_CLIENT_ID") or ma.get("client_id")
+            csec = os.environ.get("MASTODON_CLIENT_SECRET") or ma.get("client_secret")
+            if not (cid and csec):
+                return "mastodon sem client (env MASTODON_CLIENT_ID/SECRET) — link intocado, nada no git"
             form = urllib.parse.urlencode({"authenticity_token": tk.group(1), "user[password]": nova_senha, "user[password_confirmation]": nova_senha}).encode()
             opn.open(urllib.request.Request(link, data=form), timeout=30)
-            ma = cofare.get("mastodon", {}) or {}
-            cid, csec = ma.get("client_id"), ma.get("client_secret")
-            if not (cid and csec):
-                cofare.setdefault("mastodon", {})["senha_atual"] = nova_senha
-                salva_cofare(cofare, cofare_sha, "robo redefiniu a senha do mastodon sozinho (token no proximo passo)")
-                return "senha do mastodon redefinida pelo robo (token: proximo ciclo)"
             ot = json.loads(urllib.request.urlopen(urllib.request.Request(ma.get("url", "https://mastodon.social") + "/oauth/token",
                 data=urllib.parse.urlencode({"client_id": cid, "client_secret": csec, "grant_type": "password", "scope": "read write", "username": endereco, "password": nova_senha}).encode(),
                 headers={"Content-Type": "application/x-www-form-urlencoded", "User-Agent": "rebocl/2"}), timeout=30).read().decode())
             tok = ot.get("access_token")
             if not tok:
-                return "oauth sem token: " + str(ot)[:60]
-            cofare.setdefault("mastodon", {})["token"] = tok
-            cofare["mastodon"]["senha_atual"] = nova_senha
-            cofare["mastodon"]["usuario"] = "ativado-pelo-robo"
-            salva_cofare(cofare, cofare_sha, "MASTODON RECUPERADO PELO ROBO: 5o canal liga no proximo ciclo")
-            return "mastodon recuperado pelo robo — canal 5 no ar no proximo ciclo"
+                return "oauth sem token (senha ja trocada; recuperar web por e-mail) — nada no git"
+            # token NOVO -> Actions secret (stdin); senha NUNCA é persistida
+            _gh2 = os.environ.get("GHPAT")
+            if _gh2:
+                try:
+                    import subprocess as _sp
+                    _sp.run(["gh", "secret", "set", "MASTODON_TOKEN",
+                             "-R", os.environ.get("GITHUB_REPOSITORY") or "reboclbrank-max/site"],
+                            input=tok, text=True,
+                            env={**os.environ, "GH_TOKEN": _gh2, "GH_PROMPT_DISABLED": "1"},
+                            capture_output=True, timeout=60)
+                except Exception:
+                    pass
+            return "mastodon recuperado pelo robo — token no secret MASTODON_TOKEN (fora do git)"
         canal("vigia da caixa (auto-recovery)", _vigia)
 
     def _regua():
