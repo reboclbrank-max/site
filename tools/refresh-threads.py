@@ -47,12 +47,34 @@ def _http(url, headers=None, timeout=30):
 
 
 def renovar(tok):
-    """refresh_access_token com o token atual (grant_type=threads_access_token)."""
-    url = ("https://graph.threads.net/refresh_access_token"
-           "?grant_type=threads_access_token")
-    d, st = _http(url, headers={"Authorization": "Bearer " + tok})
+    """refresh_access_token — spec oficial: grant_type=th_refresh_token, token na query.
+
+    (08/12/2026: `threads_access_token` devolvia 400 e o postador engolia o erro.)
+    Só funciona com token longo ≥24h — ver `idade_ok` antes de cobrar renovação.
+    """
+    url = ("https://graph.threads.net/refresh_access_token?"
+           + urllib.parse.urlencode({"grant_type": "th_refresh_token",
+                                     "access_token": tok}))
+    d, st = _http(url)
     novo = d.get("access_token")
     return (novo, st) if (novo and st == 200) else (None, st)
+
+
+def idade_ok(tok, minimo_s=24 * 3600):
+    """True se o token longo já tem ≥24h (condição da Meta para refresh) ou se a
+    vida restante é folgada (>40 dias). Consulta debug_token — sem imprimir nada."""
+    q = urllib.parse.urlencode({"input_token": tok, "access_token": tok})
+    d, st = _http("https://graph.threads.net/debug_token?" + q)
+    if st != 200:
+        return True  # sem debug: deixa o refresh tentar e o run dizer
+    dados = d.get("data") or {}
+    agora = __import__("time").time()
+    emitido, expira = dados.get("issued_at"), dados.get("expires_at")
+    if emitido and (agora - emitido) >= minimo_s:
+        return True
+    if expira and (expira - agora) > 40 * 86400:
+        return True  # recém-emitido com vida folgada: nada a fazer hoje
+    return bool(expira and (expira - agora) > 45 * 86400)
 
 
 def provar(tok):
@@ -85,6 +107,12 @@ def main(argv=None):
     if so_testar:
         ok = provar(tok)
         print("threads prova:", ok)
+        return 0 if ok else 1
+
+    if not idade_ok(tok):
+        # Recém-emitido (Meta exige ≥24h para refresh): prova e sai verde.
+        ok = provar(tok)
+        print("threads renovacao: adiada (token novo <24h) | prova:", ok)
         return 0 if ok else 1
 
     novo, st = renovar(tok)
