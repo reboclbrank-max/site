@@ -2,14 +2,17 @@
 # -*- coding: utf-8 -*-
 """Contratos do refresh de segurança do token do Threads.
 
-O que se prova (sem tocar na Meta nem nos secrets): o endpoint certo é chamado com o token do
-env; o valor NOVO vai para os TRÊS destinations (site/chat/agente); sem GHPAT nada é gravado;
---so-testar só prova; o postador passou a gravar o secret também (a causa raiz da expiração do
-dia 60); e o workflow agendado existe com timeout, concurrency e SHA fixo.
+O que se prova (sem tocar na Meta nem nos secrets de verdade): endpoint e grant
+oficiais; propagação para os TRÊS destinos; falha da Meta = run vermelho; falha em
+um secret = run vermelho; token novo é renovado (comportamento provado no run
+47979805360); vencimento próximo (<20d) = run vermelho; adiar não conta como
+renovação; cópias locais sincronizam quando existem; o postador grava o valor NOVO
+no secret; e o workflow tem alerta ntfy em `if: failure()`.
 """
 import importlib.util
 import pathlib
 import sys
+import tempfile
 
 RAIZ = pathlib.Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("refresh_threads", RAIZ / "tools" / "refresh-threads.py")
@@ -31,7 +34,6 @@ chamadas = {}
 
 def _http_falso(url, headers=None, timeout=30):
     chamadas["url"] = url
-    chamadas["auth"] = (headers or {}).get("Authorization", "")
     return {"access_token": "NOVO" + "x" * 20}, 200
 
 
@@ -48,6 +50,28 @@ novo401, st401 = mod.renovar("MORTO")
 checar("renovar devolve None em erro do servidor", novo401 is None and st401 == 401)
 
 
+# --- idade_ok: token novo com vida folgada é renovado (prova do run 47979805360) ---
+import time as _time
+_agora = _time.time()
+mod._http = lambda url, headers=None, timeout=30: (
+    {"data": {"issued_at": _agora - 120, "expires_at": _agora + 60 * 86400, "is_valid": True}}, 200)
+checar("token de2 minutos com60d de vida pode ser renovado (como no run real)",
+       mod.idade_ok("qualquer") is True)
+mod._http = lambda url, headers=None, timeout=30: (
+    {"data": {"issued_at": _agora - 10 * 86400, "expires_at": _agora + 5 * 86400, "is_valid": True}}, 200)
+checar("token com vida curta (5d) e idade suficiente pode renovar", mod.idade_ok("qualquer") is True)
+mod._http = lambda url, headers=None, timeout=30: ({}, 0)
+checar("sem debug: deixa o refresh tentar (idade_ok True)", mod.idade_ok("qualquer") is True)
+
+
+# --- restante_dias ---
+mod._http = lambda url, headers=None, timeout=30: (
+    {"data": {"expires_at": _agora + 30 * 86400}}, 200)
+checar("restante_dias devolve ~30 com30d de vida", abs(mod.restante_dias("x") - 30) < 0.1)
+mod._http = lambda url, headers=None, timeout=30: ({}, 400)
+checar("restante_dias devolve None sem debug", mod.restante_dias("x") is None)
+
+
 # --- provar ---
 mod._http = lambda url, headers=None, timeout=30: ({"id": "28974190178853073"}, 200)
 checar("provar aceita /me 200 com id", mod.provar("qualquer") is True)
@@ -55,51 +79,106 @@ mod._http = lambda url, headers=None, timeout=30: ({"error": True}, 400)
 checar("provar recusa /me 400", mod.provar("qualquer") is False)
 
 
+# --- salvar_local: sincroniza cópias quando existem (paths injetados) ---
+with tempfile.TemporaryDirectory() as td:
+    pth = pathlib.Path(td) / ".threads.json"
+    cof = pathlib.Path(td) / "cofare.json"
+    pth.write_text('{"token": "VELHO", "refresh_token": "R1", "user_id": "U"}')
+    cof.write_text('{"threads": {"token": "VELHO"}}')
+    mod.PTH_THREADS_LOCAL, mod.PTH_COFARE_LOCAL = pth, cof
+    import json as _json
+    mod.salvar_local("NOVOVALOR", "UID1")
+    d1, d2 = _json.loads(pth.read_text()), _json.loads(cof.read_text())
+    checar("salvar_local grava o token novo no .threads.json (600)",
+           d1["token"] == "NOVOVALOR" and (pth.stat().st_mode & 0o777) == 0o600)
+    checar("salvar_local preserva o refresh_token existente", d1.get("refresh_token") == "R1")
+    checar("salvar_local grava o token novo no cofre local", d2["threads"]["token"] == "NOVOVALOR")
+    # inexistente = no-op (runner não tem estas pastas)
+    mod.PTH_THREADS_LOCAL, mod.PTH_COFARE_LOCAL = pathlib.Path(td) / "nao-existe", pathlib.Path(td) / "tambem-nao"
+    a, b = mod.salvar_local("X", "Y")
+    checar("sem cópias locais (runner) salvar_local é no-op", a is False and b is False)
+mod.PTH_THREADS_LOCAL = pathlib.Path("/home/user/tools/.threads.json")
+mod.PTH_COFARE_LOCAL = pathlib.Path("/home/user/.baset/ferramentas/cofare.json")
+
+
 # --- main: propagação para os três destinos ---
 gravados = []
-mod.idade_ok = lambda tok: True          # sem rede no teste
+mod.idade_ok = lambda tok: True
 mod.renovar = lambda tok: ("NOVOTOKEN" + "y" * 20, 200)
 mod.provar = lambda tok: True
+mod.restante_dias = lambda tok: 60.0
+mod.salvar_local = lambda novo, uid: (True, True)
 mod.publicar_secret = lambda repo, nome, valor, ghpat: gravados.append((repo, nome)) or True
-os_env = dict(**__import__("os").environ)
-__import__("os").environ["THREADS_TOKEN"] = "ANTIGO"
-__import__("os").environ["GHPAT"] = "ghp_falso"
+import os as _os
+_os.environ["THREADS_TOKEN"] = "ANTIGO"
+_os.environ["THREADS_USER_ID"] = "UID"
+_os.environ["GHPAT"] = "ghp_falso"
 rc = mod.main([])
 checar("main propaga para site, chat e agente",
        gravados == [("reboclbrank-max/site", "THREADS_TOKEN"),
                     ("reboclbrank-max/chat", "THREADS_TOKEN"),
                     ("reboclbrank-max/agente", "THREADS_ACCESS_TOKEN")], gravados)
-checar("main sai 0 quando tudo propaga e prova", rc == 0, rc)
+checar("main sai 0 quando tudo propaga, prova e salva local", rc == 0, rc)
 
-# sem GHPAT: nada é gravado
-gravados.clear()
-del __import__("os").environ["GHPAT"]
+# falha da Meta: run vermelho MESMO com token ainda válido (alerta obrigatório)
+mod.renovar = lambda tok: (None, 400)
+mod.provar = lambda tok: True   # token ainda vale
 rc1 = mod.main([])
-checar("sem GHPAT nada é gravado e o run falha", gravados == [] and rc1 == 1, (gravados, rc1))
+checar("falha da Meta = run vermelho (mesmo com token vigente)", rc1 == 1, rc1)
+
+# falha em UM secret: run vermelho
+mod.renovar = lambda tok: ("NOVOTOKEN" + "y" * 20, 200)
+mod.publicar_secret = lambda repo, nome, valor, ghpat: repo.endswith("chat") is False
+rc2 = mod.main([])
+checar("falha em um secret = run vermelho", rc2 == 1, rc2)
+
+# vencimento próximo mesmo após renovação: run vermelho
+mod.publicar_secret = lambda repo, nome, valor, ghpat: True
+mod.restante_dias = lambda tok: 12.0
+rc3 = mod.main([])
+checar("vencimento próximo (<20d) = run vermelho", rc3 == 1, rc3)
+mod.restante_dias = lambda tok: 60.0
+
+# sem GHPAT: nada gravado e run vermelho
+gravados.clear()
+del _os.environ["GHPAT"]
+rc4 = mod.main([])
+checar("sem GHPAT nada é gravado e o run falha", gravados == [] and rc4 == 1, (gravados, rc4))
+_os.environ["GHPAT"] = "ghp_falso"
 
 # --so-testar: nem renova nem grava
 chamadas.clear()
 mod.renovar = lambda tok: chamadas.__setitem__("renovou", True) or ("X", 200)
 mod.provar = lambda tok: True
-rc2 = mod.main(["--so-testar"])
-checar("--so-testar só prova (não renova)", "renovou" not in chamadas and rc2 == 0, rc2)
+rc5 = mod.main(["--so-testar"])
+checar("--so-testar só prova (não renova)", "renovou" not in chamadas and rc5 == 0, rc5)
 
-# token novo (<24h): renovação adiada, run verde, sem chamar o refresh
+# adiar (estado raro) NÃO conta como renovação: não chama renovar, mas prova
 mod.idade_ok = lambda tok: False
-mod.renovar = lambda tok: chamadas.__setitem__("renovou", True) or ("X", 200)
-rc3 = mod.main([])
-checar("token novo <24h adia a renovação e sai verde",
-       "renovou" not in chamadas and rc3 == 0, (rc3, chamadas))
+chamadas.clear()
+rc6 = mod.main([])
+checar("adiar não chama o refresh e prova o token (não é renovação)",
+       "renovou" not in chamadas and rc6 == 0, (rc6, chamadas))
 mod.idade_ok = lambda tok: True
 
-# --- contrato do postador: passou a gravar o secret também ---
+# gancho do alerta
+_os.environ["FORCAR_FALHA"] = "true"
+rc7 = mod.main([])
+checar("teste_alerta força falha (caminho do alerta)", rc7 == 1, rc7)
+del _os.environ["FORCAR_FALHA"]
+
+
+# --- contrato do postador: grava o valor NOVO (nunca o antigo) ---
 postador = (RAIZ / "tools" / "postador.py").read_text(encoding="utf-8")
 checar("postador grava o token renovado no secret (causa raiz do dia 60 corrigida)",
-       '"secret", "set"' in postador and "THREADS_TOKEN" in postador
-       and "GHPAT" in postador)
+       '"secret", "set"' in postador and "THREADS_TOKEN" in postador and "GHPAT" in postador)
+checar("postador grava o valor NOVO (não o token antigo)",
+       '"--body", novo' in postador and '"--body", thtok' not in postador)
 checar("postador mantém a gravação no cofare", "salva_cofare" in postador)
+checar("postador usa o grant oficial th_refresh_token", "th_refresh_token" in postador)
 
-# --- workflow agendado ---
+
+# --- workflow agendado + alerta ---
 wf = (RAIZ / ".github" / "workflows" / "refresh-threads.yml")
 checar("workflow refresh-threads.yml existe", wf.exists())
 if wf.exists():
@@ -108,9 +187,13 @@ if wf.exists():
     checar("workflow tem concurrency com grupo", "concurrency:" in t and "group: refresh-threads" in t)
     checar("workflow agenda de3 em3 dias e aceita dispatch",
            "cron:" in t and "workflow_dispatch" in t)
-    checar("workflow usa actions com SHA fixo", "uses: actions/" in t and "@fbc6f399" in t or "@a26af69" in t)
+    checar("workflow usa actions com SHA fixo", "@fbc6f399" in t and "@a26af69" in t)
     checar("workflow não tem segredo em texto claro",
-           "THREADS_TOKEN:" in t and "${{ secrets.THREADS_TOKEN }}" in t)
+           "${{ secrets.THREADS_TOKEN }}" in t and "NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}" in t)
+    checar("workflow publica alerta ntfy em if: failure()", "if: failure()" in t and "ntfy.sh" in t)
+    checar("input de teste vai por env, não no shell",
+           "FORCAR_FALHA: ${{" in t and "inputs.teste_alerta" in t)
+    checar("cron na sintaxe */3 (dia do mês)", "cron: '17 4 */3 * *'" in t)
 
 # --- registro na barreira de PR ---
 barreira = (RAIZ / ".github" / "workflows" / "barreira-offline.yml").read_text(encoding="utf-8")
