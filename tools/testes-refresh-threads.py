@@ -19,6 +19,13 @@ spec = importlib.util.spec_from_file_location("refresh_threads", RAIZ / "tools" 
 mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(mod)
 
+# Trava: nos testes de fluxo do main ela é stubada (sem rede, sem esperas);
+# os testes de lock próprios (seção "Trava de renovação") restauram a real.
+_adq_real, _lib_real = mod.adquirir_lock, mod.liberar_lock
+mod.adquirir_lock = lambda *a, **k: True
+mod.liberar_lock = lambda *a, **k: True
+mod._ler_pat_local = lambda: ""  # o PAT real do dono nunca entra nos testes
+
 resultados = []
 
 
@@ -207,6 +214,122 @@ checar("postador NÃO renova o Threads (renovação só no refresh-threads)",
        "refresh_access_token" not in postador)
 
 
+# --- Trava de renovação: concorrência manual × automático (fakes de API) ---
+import base64 as _b64l, json, os, time as _timel
+
+mod.adquirir_lock, mod.liberar_lock = _adq_real, _lib_real
+_lock_estado = {"lock": None, "puts": [], "deletes": []}
+_http_real, _put_real = mod._http, mod._put_json
+_urlopen_real = mod.urllib.request.urlopen
+
+
+def _fake_http_lock(url, headers=None, timeout=30):
+    if url == mod.LOCK_URL:
+        if _lock_estado["lock"] is None:
+            return {}, 404
+        conteudo = _b64l.b64encode(
+            json.dumps(_lock_estado["lock"]).encode()).decode()
+        return {"content": conteudo, "sha": "sha-lock-1"}, 200
+    return {}, 0
+
+
+def _fake_put_lock(url, obj, headers, timeout=30):
+    if url == mod.LOCK_URL:
+        # content chega base64 (formato contents API) — decodifica igual ao real
+        corpo = json.loads(_b64l.b64decode(obj["content"]).decode())
+        _lock_estado["puts"].append(corpo)
+        _lock_estado["lock"] = corpo
+        return 201, {}
+    return 0, {}
+
+
+def _fake_urlopen_lock(req, timeout=30):
+    class _R:
+        status = 204
+        def read(self):
+            return b""
+    if req.get_method() == "DELETE" and req.full_url == mod.LOCK_URL:
+        _lock_estado["deletes"].append(True)
+        _lock_estado["lock"] = None
+        return _R()
+    raise AssertionError("rede inesperada no teste de lock")
+
+
+mod._http = _fake_http_lock
+mod._put_json = _fake_put_lock
+mod.urllib.request.urlopen = _fake_urlopen_lock
+os.environ["LOCK_ESPERA_S"] = "0"   # nenhum teste espera de verdade
+_hdr = mod._hdr_lock("ghpat-fake")
+
+ok = mod.adquirir_lock("refresh-threads", _hdr)
+checar("lock: adquire quando livre", ok is True)
+checar("lock: registrado o dono", _lock_estado["lock"]["quem"] == "refresh-threads")
+checar("lock: expira_em ~600s no futuro (TTL cobre o timeout do job)",
+       540 <= _lock_estado["lock"]["expira_em"] - _timel.time() <= 620)
+
+_lock_estado["lock"] = {"quem": "outro-escritor",
+                        "expira_em": int(_timel.time() + 300)}
+_lock_estado["puts"] = []
+ok = mod.adquirir_lock("threads-trocar", _hdr)
+checar("lock: não adquire trava alheia vigente", ok is False)
+checar("lock: não sobrescreveu a trava dos outros", _lock_estado["puts"] == [])
+
+_lock_estado["lock"] = {"quem": "outro-escritor",
+                        "expira_em": int(_timel.time() - 1)}
+_lock_estado["puts"] = []
+ok = mod.adquirir_lock("refresh-threads", _hdr)
+checar("lock: toma trava expirada", ok is True)
+checar("lock: nova trava é nossa", _lock_estado["lock"]["quem"] == "refresh-threads")
+
+_lock_estado["deletes"] = []
+ok = mod.liberar_lock(_hdr, "nao-sou-eu")
+checar("lock: não libera a trava dos outros", ok is False)
+checar("lock: sem DELETE quando não é dono", _lock_estado["deletes"] == [])
+ok = mod.liberar_lock(_hdr, "refresh-threads")
+checar("lock: dono libera", ok is True and _lock_estado["deletes"] == [True])
+checar("lock: liberada (livre de novo)", _lock_estado["lock"] is None)
+
+# portas usadas pelos passos do workflow
+checar("lock: --adquirir-lock só adquire (rc0)",
+       mod.main(["--adquirir-lock"]) == 0 and _lock_estado["lock"] is not None)
+checar("lock: --liberar-lock libera",
+       mod.main(["--liberar-lock"]) == 0 and _lock_estado["lock"] is None)
+
+# --- recuperação da cópia local: sem env, token vem do arquivo local ---
+mod.adquirir_lock = lambda *a, **k: True   # fluxo do main sem rede real
+mod.liberar_lock = lambda *a, **k: True
+_td = tempfile.mkdtemp()
+_pth_local = pathlib.Path(_td) / ".threads.json"
+_pth_local.write_text(json.dumps(
+    {"token": "t-local-fake", "user_id": "777"}), encoding="utf-8")
+mod.PTH_THREADS_LOCAL = _pth_local
+os.environ.pop("THREADS_TOKEN", None)
+os.environ.pop("THREADS_USER_ID", None)
+os.environ["GHPAT"] = "ghp_falso"
+_visto = {}
+mod.idade_ok = lambda tok: True
+mod.renovar = lambda tok: _visto.__setitem__("renovar", tok) or ("t-novo", 200)
+mod.provar = lambda tok: True
+mod.restante_dias = lambda tok: 60.0
+mod.salvar_local = lambda novo, uid: _visto.__setitem__("uid", uid) or (True, True)
+mod.publicar_secret = lambda repo, nome, valor, ghpat: True
+mod.atualizar_cofare_git = lambda uid, pat: True
+rc = mod.main([])
+checar("recuperacao local: renovou a partir do ARQUIVO local (sem env)",
+       _visto.get("renovar") == "t-local-fake", _visto)
+checar("recuperacao local: user_id do arquivo usado na cópia",
+       _visto.get("uid") == "777", _visto)
+checar("recuperacao local: main completo rc0", rc == 0, rc)
+# restaura o que os testes anteriores usavam
+mod.PTH_THREADS_LOCAL = pathlib.Path("/home/user/tools/.threads.json")
+os.environ["THREADS_TOKEN"] = "ANTIGO"
+os.environ["THREADS_USER_ID"] = "UID"
+os.environ["GHPAT"] = "ghp_falso"
+mod._http, mod._put_json = _http_real, _put_real
+mod.urllib.request.urlopen = _urlopen_real
+mod.adquirir_lock, mod.liberar_lock = _adq_real, _lib_real
+os.environ.pop("LOCK_ESPERA_S", None)
+
 # --- workflow agendado + alerta ---
 wf = (RAIZ / ".github" / "workflows" / "refresh-threads.yml")
 checar("workflow refresh-threads.yml existe", wf.exists())
@@ -220,6 +343,13 @@ if wf.exists():
     checar("workflow não tem segredo em texto claro",
            "${{ secrets.THREADS_TOKEN }}" in t and "NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}" in t)
     checar("workflow publica alerta ntfy em if: failure()", "if: failure()" in t and "ntfy.sh" in t)
+    checar("workflow adquire a trava num passo ANTES de renovar",
+           t.find("--adquirir-lock") < t.find("refresh-threads.py --porta-aberta")
+           and "--adquirir-lock" in t)
+    checar("workflow renova com --porta-aberta (trava já adquirida)",
+           "refresh-threads.py --porta-aberta" in t)
+    checar("workflow libera a trava em if: always() (mesmo com falha no meio)",
+           "--liberar-lock" in t and t.count("if: always()") >= 1)
     checar("input de teste vai por env, não no shell",
            "FORCAR_FALHA: ${{" in t and "inputs.teste_alerta" in t)
     checar("cron na sintaxe */3 (dia do mês)", "cron: '17 4 */3 * *'" in t)

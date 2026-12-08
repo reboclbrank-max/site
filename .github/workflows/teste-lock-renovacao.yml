@@ -1,0 +1,40 @@
+name: Teste de sobreposição do lock de renovação
+# Prova viva do protocolo (08/12): enquanto o DONO MANUAL segura a trava no
+# base, este job espera; o marcador é atualizado DURANTE a espera; o passo de
+# leitura mostra o hash — se for o valor NOVO, o env do passo foi resolvido
+# depois da espera (sem valor obsoleto no escritor automático).
+# Disparo manual apenas; nunca agendado.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: teste-lock-renovacao
+  cancel-in-progress: false
+
+jobs:
+  teste:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Espera a trava manual liberar (sobreposição real)
+        env:
+          GHPAT: ${{ secrets.GHPAT }}
+        run: python3 tools/refresh-threads.py --adquirir-lock
+      - name: Lê o marcador DEPOIS da espera (env resolvido neste passo)
+        env:
+          MARCADOR: ${{ secrets.MARCADOR }}
+        run: |
+          echo "marcador_sha=$(printf '%s' "$MARCADOR" | sha256sum | cut -d' ' -f1)"
+          echo "marcador_tamanho=${#MARCADOR}"
+      - name: Libera a trava
+        if: always()
+        env:
+          GHPAT: ${{ secrets.GHPAT }}
+        run: python3 tools/refresh-threads.py --liberar-lock
