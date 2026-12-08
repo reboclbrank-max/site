@@ -6,10 +6,11 @@
    "workflow": "administrar-itch",
    "cron": "17 6 * * *",
    "esperado_por_dia": 1,
-   "medido_por_dia": 0.86,
-   "entrega_pct": 86.0,
-   "frase": "o agendador entrega 86.0% do cron",
+   "medido_por_dia": 1.0,
+   "entrega_pct": 100.0,
+   "frase": "o agendador entrega o que o cron pede",
    "por_dia": {
+    "2026-12-08": 1,
     "2026-12-07": 1,
     "2026-12-06": 1,
     "2026-12-05": 1,
@@ -18,10 +19,10 @@
     "2026-12-02": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 48,
+   "runs_lidos": 49,
    "dias_no_ar": 44,
    "por_evento": {
-    "schedule": 6
+    "schedule": 7
    },
    "manuais": 0
   },
@@ -29,10 +30,11 @@
    "workflow": "administrar-youtube",
    "cron": "43 6 * * *",
    "esperado_por_dia": 1,
-   "medido_por_dia": 0.86,
-   "entrega_pct": 86.0,
-   "frase": "o agendador entrega 86.0% do cron",
+   "medido_por_dia": 1.0,
+   "entrega_pct": 100.0,
+   "frase": "o agendador entrega o que o cron pede",
    "por_dia": {
+    "2026-12-08": 1,
     "2026-12-07": 1,
     "2026-12-06": 1,
     "2026-12-05": 1,
@@ -41,10 +43,10 @@
     "2026-12-02": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 48,
+   "runs_lidos": 49,
    "dias_no_ar": 44,
    "por_evento": {
-    "schedule": 6
+    "schedule": 7
    },
    "manuais": 0
   },
@@ -52,11 +54,11 @@
    "workflow": "alertas-proativos",
    "cron": "5 0,12-23 * * *",
    "esperado_por_dia": 13,
-   "medido_por_dia": 1.43,
-   "entrega_pct": 11.0,
-   "frase": "o agendador entrega 11.0% do cron: o número do papel não é o número da vida",
+   "medido_por_dia": 1.57,
+   "entrega_pct": 12.1,
+   "frase": "o agendador entrega 12.1% do cron: o número do papel não é o número da vida",
    "por_dia": {
-    "2026-12-08": 1,
+    "2026-12-08": 2,
     "2026-12-07": 1,
     "2026-12-06": 2,
     "2026-12-05": 2,
@@ -65,13 +67,13 @@
     "2026-12-02": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 76,
+   "runs_lidos": 78,
    "dias_no_ar": 23,
    "por_evento": {
-    "schedule": 10,
-    "workflow_dispatch": 8
+    "schedule": 11,
+    "workflow_dispatch": 9
    },
-   "manuais": 8
+   "manuais": 9
   },
   {
    "workflow": "chamar-video",
@@ -89,13 +91,13 @@
     "2026-12-02": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 59,
+   "runs_lidos": 60,
    "dias_no_ar": 33,
    "por_evento": {
-    "schedule": 7,
-    "workflow_dispatch": 5
+    "workflow_dispatch": 6,
+    "schedule": 7
    },
-   "manuais": 5
+   "manuais": 6
   },
   {
    "workflow": "corrente",
@@ -105,22 +107,21 @@
    "entrega_pct": null,
    "frase": "cron não é diário: não há esperado para comparar",
    "por_dia": {
-    "2026-12-08": 1,
+    "2026-12-08": 2,
     "2026-12-07": 2,
     "2026-12-06": 3,
     "2026-12-05": 3,
     "2026-12-04": 3,
-    "2026-12-03": 1,
-    "2026-12-02": 1
+    "2026-12-03": 1
    },
    "amostra_cobre": true,
    "runs_lidos": 300,
    "dias_no_ar": 32,
    "por_evento": {
-    "workflow_dispatch": 272,
+    "workflow_dispatch": 286,
     "schedule": 14
    },
-   "manuais": 272
+   "manuais": 286
   },
   {
    "workflow": "gravar-gameplay",
@@ -141,10 +142,10 @@
    "runs_lidos": 100,
    "dias_no_ar": 43,
    "por_evento": {
-    "schedule": 7,
-    "workflow_dispatch": 4
+    "workflow_dispatch": 5,
+    "schedule": 7
    },
-   "manuais": 4
+   "manuais": 5
   },
   {
    "workflow": "gravar-prancheta",
@@ -165,19 +166,20 @@
    "runs_lidos": 100,
    "dias_no_ar": 43,
    "por_evento": {
-    "schedule": 7,
-    "workflow_dispatch": 5
+    "workflow_dispatch": 6,
+    "schedule": 7
    },
-   "manuais": 5
+   "manuais": 6
   },
   {
    "workflow": "health-check",
    "cron": "10 6 * * *",
    "esperado_por_dia": 1,
-   "medido_por_dia": 0.86,
-   "entrega_pct": 86.0,
-   "frase": "o agendador entrega 86.0% do cron",
+   "medido_por_dia": 1.0,
+   "entrega_pct": 100.0,
+   "frase": "o agendador entrega o que o cron pede",
    "por_dia": {
+    "2026-12-08": 1,
     "2026-12-07": 1,
     "2026-12-06": 1,
     "2026-12-05": 1,
@@ -186,10 +188,10 @@
     "2026-12-02": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 39,
+   "runs_lidos": 40,
    "dias_no_ar": 23,
    "por_evento": {
-    "schedule": 6,
+    "schedule": 7,
     "workflow_dispatch": 4
    },
    "manuais": 4
@@ -222,23 +224,23 @@
    "workflow": "marketing-24h",
    "cron": "*/20 0,6,7,12-23 * * *",
    "esperado_por_dia": 45,
-   "medido_por_dia": 40.43,
-   "entrega_pct": 89.8,
-   "frase": "o agendador entrega 89.8% do cron",
+   "medido_por_dia": 42.86,
+   "entrega_pct": 95.2,
+   "frase": "o agendador entrega o que o cron pede",
    "por_dia": {
-    "2026-12-08": 12,
+    "2026-12-08": 46,
     "2026-12-07": 38,
     "2026-12-06": 48,
     "2026-12-05": 48,
     "2026-12-04": 47,
     "2026-12-03": 46,
-    "2026-12-02": 44
+    "2026-12-02": 27
    },
    "amostra_cobre": true,
    "runs_lidos": 300,
    "dias_no_ar": 44,
    "por_evento": {
-    "repository_dispatch": 270,
+    "repository_dispatch": 287,
     "schedule": 13
    },
    "manuais": 0
@@ -259,23 +261,23 @@
     "2026-12-02": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 71,
+   "runs_lidos": 72,
    "dias_no_ar": 44,
    "por_evento": {
-    "schedule": 6,
-    "workflow_dispatch": 5
+    "workflow_dispatch": 6,
+    "schedule": 6
    },
-   "manuais": 5
+   "manuais": 6
   },
   {
    "workflow": "metricas-youtube",
    "cron": "40 3,9,15,21 * * *",
    "esperado_por_dia": 4,
-   "medido_por_dia": 1.57,
-   "entrega_pct": 39.2,
-   "frase": "o agendador entrega 39.2% do cron: o número do papel não é o número da vida",
+   "medido_por_dia": 1.71,
+   "entrega_pct": 42.8,
+   "frase": "o agendador entrega 42.8% do cron: o número do papel não é o número da vida",
    "por_dia": {
-    "2026-12-08": 1,
+    "2026-12-08": 2,
     "2026-12-07": 1,
     "2026-12-06": 2,
     "2026-12-05": 3,
@@ -287,7 +289,7 @@
    "runs_lidos": 100,
    "dias_no_ar": 43,
    "por_evento": {
-    "schedule": 11
+    "schedule": 12
    },
    "manuais": 0
   },
@@ -295,11 +297,11 @@
    "workflow": "pendencias-do-dono",
    "cron": "20 12 * * *",
    "esperado_por_dia": 1,
-   "medido_por_dia": 0.86,
-   "entrega_pct": 86.0,
-   "frase": "o agendador entrega 86.0% do cron",
+   "medido_por_dia": 1.0,
+   "entrega_pct": 100.0,
+   "frase": "o agendador entrega o que o cron pede",
    "por_dia": {
-    "2026-12-08": 1,
+    "2026-12-08": 2,
     "2026-12-06": 1,
     "2026-12-05": 1,
     "2026-12-04": 1,
@@ -307,11 +309,11 @@
     "2026-12-02": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 79,
+   "runs_lidos": 80,
    "dias_no_ar": 40,
    "por_evento": {
-    "workflow_dispatch": 8,
-    "schedule": 6
+    "schedule": 7,
+    "workflow_dispatch": 8
    },
    "manuais": 8
   },
@@ -319,11 +321,11 @@
    "workflow": "publicar-instagram",
    "cron": "*/30 0,12-23 * * *",
    "esperado_por_dia": 26,
-   "medido_por_dia": 5.86,
-   "entrega_pct": 22.5,
-   "frase": "o agendador entrega 22.5% do cron: o número do papel não é o número da vida",
+   "medido_por_dia": 6.57,
+   "entrega_pct": 25.3,
+   "frase": "o agendador entrega 25.3% do cron: o número do papel não é o número da vida",
    "por_dia": {
-    "2026-12-08": 2,
+    "2026-12-08": 7,
     "2026-12-07": 6,
     "2026-12-06": 7,
     "2026-12-05": 7,
@@ -335,8 +337,8 @@
    "runs_lidos": 100,
    "dias_no_ar": 27,
    "por_evento": {
-    "repository_dispatch": 31,
-    "schedule": 10
+    "schedule": 11,
+    "repository_dispatch": 35
    },
    "manuais": 0
   },
@@ -357,23 +359,23 @@
     "2026-12-02": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 65,
+   "runs_lidos": 66,
    "dias_no_ar": 23,
    "por_evento": {
-    "schedule": 10,
-    "workflow_dispatch": 5
+    "workflow_dispatch": 6,
+    "schedule": 10
    },
-   "manuais": 5
+   "manuais": 6
   },
   {
    "workflow": "vigia-sessao-itch",
    "cron": "0 12 * * *",
    "esperado_por_dia": 1,
-   "medido_por_dia": 0.86,
-   "entrega_pct": 86.0,
-   "frase": "o agendador entrega 86.0% do cron",
+   "medido_por_dia": 1.0,
+   "entrega_pct": 100.0,
+   "frase": "o agendador entrega o que o cron pede",
    "por_dia": {
-    "2026-12-08": 1,
+    "2026-12-08": 2,
     "2026-12-06": 1,
     "2026-12-05": 1,
     "2026-12-04": 1,
@@ -381,32 +383,26 @@
     "2026-12-02": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 73,
+   "runs_lidos": 74,
    "dias_no_ar": 44,
    "por_evento": {
-    "workflow_dispatch": 6,
-    "schedule": 6
+    "schedule": 7,
+    "workflow_dispatch": 6
    },
    "manuais": 6
   }
  ],
  "erros": [],
  "total_esperado_por_dia": 105,
- "total_medido_por_dia": 61.74,
+ "total_medido_por_dia": 65.86,
  "corrente": {
-  "agora": "2026-12-08T12:21:02.102689+00:00",
-  "ultimo_pulso": "2026-12-08T12:20:03+00:00",
-  "idade_min": 1.0,
-  "slot_devido": "2026-12-08T12:20:00+00:00",
-  "atraso_min": 1.0,
+  "agora": "2026-12-08T23:37:28.054017+00:00",
+  "ultimo_pulso": "2026-12-08T23:20:02+00:00",
+  "idade_min": 17.4,
+  "slot_devido": "2026-12-08T23:20:00+00:00",
+  "atraso_min": 17.5,
   "pulsos_perdidos": 0,
-  "veredito": "em dia (último pulso 08/12 09:20, há 1 min)",
-  "buracos": [
-   {
-    "desde": "2026-12-07T19:23:41+00:00",
-    "ate": "2026-12-07T22:40:04+00:00",
-    "pulsos_perdidos": 9
-   }
-  ]
+  "veredito": "em dia (último pulso 08/12 20:20, há 17 min)",
+  "buracos": []
  }
 }
