@@ -1,0 +1,41 @@
+name: Vigia da ausência de renovação do Threads
+# Detecta AUSÊNCIA prolongada (não só falha de um run que começou): idades do
+# último run success do refresh e do threads.atualizado no cofre (08/12).
+# Disparo diário + dispatch manual (o input simular_ausencia prova o alerta
+# sem esperar dias). Falha = run vermelho + ntfy publicado pelo próprio script.
+on:
+  schedule:
+    - cron: '47 6 * * *'
+  workflow_dispatch:
+    inputs:
+      simular_ausencia:
+        description: 'Força o caminho de ausência (publica no ntfy e sai1)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  actions: read
+  contents: read
+
+concurrency:
+  group: vigia-renovacao
+  cancel-in-progress: false
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Calcula as idades e alerta se ausência prolongada
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GHPAT: ${{ secrets.GHPAT }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_ID: ${{ github.run_id }}
+          SIMULAR_AUSENCIA: ${{ inputs.simular_ausencia && 'true' || 'false' }}
+        run: python3 tools/vigia-renovacao.py
