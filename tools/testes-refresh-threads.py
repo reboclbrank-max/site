@@ -103,11 +103,13 @@ mod.PTH_COFARE_LOCAL = pathlib.Path("/home/user/.baset/ferramentas/cofare.json")
 
 # --- main: propagação para os três destinos ---
 gravados = []
+vaults = []
 mod.idade_ok = lambda tok: True
 mod.renovar = lambda tok: ("NOVOTOKEN" + "y" * 20, 200)
 mod.provar = lambda tok: True
 mod.restante_dias = lambda tok: 60.0
 mod.salvar_local = lambda novo, uid: (True, True)
+mod.atualizar_cofare_git = lambda novo, uid, pat: vaults.append(novo) or True
 mod.publicar_secret = lambda repo, nome, valor, ghpat: gravados.append((repo, nome)) or True
 import os as _os
 _os.environ["THREADS_TOKEN"] = "ANTIGO"
@@ -118,7 +120,15 @@ checar("main propaga para site, chat e agente",
        gravados == [("reboclbrank-max/site", "THREADS_TOKEN"),
                     ("reboclbrank-max/chat", "THREADS_TOKEN"),
                     ("reboclbrank-max/agente", "THREADS_ACCESS_TOKEN")], gravados)
-checar("main sai 0 quando tudo propaga, prova e salva local", rc == 0, rc)
+checar("main grava o token novo no cofre versionado (git)",
+       vaults == ["NOVOTOKEN" + "y" * 20], vaults)
+checar("main sai 0 quando tudo propaga, prova e salva", rc == 0, rc)
+
+# falha ao atualizar o cofre git: run vermelho
+mod.atualizar_cofare_git = lambda novo, uid, pat: False
+rcv = mod.main([])
+checar("falha no cofre git = run vermelho", rcv == 1, rcv)
+mod.atualizar_cofare_git = lambda novo, uid, pat: True
 
 # falha da Meta: run vermelho MESMO com token ainda válido (alerta obrigatório)
 mod.renovar = lambda tok: (None, 400)
