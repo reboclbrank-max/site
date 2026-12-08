@@ -2335,6 +2335,27 @@
    "hashtags": 1,
    "nota": 0.846,
    "texto": "1. Abra Ceifalume no navegador ou Android. 2. Explore a fazenda idle noturna. 3. Escolha entre as seis melhorias para comprar. #ceifalume"
+  },
+  {
+   "quando": "2026-12-08T20:41:08Z",
+   "canal": "site",
+   "angulo": "ponte_de_canal",
+   "assunto": "oficio",
+   "fatos": [
+    "oficio-devlog",
+    "oficio-discord"
+   ],
+   "abertura": "fazer ceifalume",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "pergunta",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 2,
+   "nota": 0.769,
+   "texto": "Fazer Ceifalume sozinho é trocar solidão por código. Quer testar, dar pitaco ou só ver o caos? Entra no Discord da casa. #gamedevbr #godot"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2523,32 +2544,25 @@
   "medido-youtube-shorts-2026-12-05"
  ],
  "ultimo": {
-  "quando": "2026-12-08T16:21:21Z",
+  "quando": "2026-12-08T20:41:08Z",
   "canal": "site",
-  "angulo": "tres_passos",
-  "assunto": "ceifalume",
+  "angulo": "ponte_de_canal",
+  "assunto": "oficio",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-apk",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias"
+   "oficio-devlog",
+   "oficio-discord"
   ],
-  "abertura": "1. abra",
+  "abertura": "fazer ceifalume",
   "tipo_abertura": "frase",
   "esqueleto": [
-   "passo",
    "frase",
-   "passo",
+   "pergunta",
    "frase",
-   "passo",
    "frase"
   ],
-  "hashtags": 1,
-  "nota": 0.846,
-  "texto": "1. Abra Ceifalume no navegador ou Android. 2. Explore a fazenda idle noturna. 3. Escolha entre as seis melhorias para comprar. #ceifalume"
+  "hashtags": 2,
+  "nota": 0.769,
+  "texto": "Fazer Ceifalume sozinho é trocar solidão por código. Quer testar, dar pitaco ou só ver o caos? Entra no Discord da casa. #gamedevbr #godot"
  },
  "publicacoes": [
   {
@@ -3473,6 +3487,17 @@
    "texto": "1. Abra Ceifalume no navegador ou Android. 2. Explore a fazenda idle noturna. 3. Escolha entre as seis melhorias para comprar. #ceifalume",
    "titulo": "Ceifalume — 1. Abra Ceifalume no navegador ou Android. 2. Explore a fazenda idle noturna",
    "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-08T20:41:08Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Fazer Ceifalume sozinho é trocar solidão por código. Quer testar, dar pitaco ou só ver o caos? Entra no Discord da casa. #gamedevbr #godot",
+   "titulo": "Fazer Ceifalume sozinho é trocar solidão por código.",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]

@@ -598,3 +598,6 @@ Sem versões diferentes para navegador e Android: o Prancheta roda nos dois, com
 
 ## 08/12/2026 16:21 UTC
 1. Abra Ceifalume no navegador ou Android. 2. Explore a fazenda idle noturna. 3. Escolha entre as seis melhorias para comprar. #ceifalume
+
+## 08/12/2026 20:41 UTC
+Fazer Ceifalume sozinho é trocar solidão por código. Quer testar, dar pitaco ou só ver o caos? Entra no Discord da casa. #gamedevbr #godot
