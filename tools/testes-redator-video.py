@@ -8,11 +8,15 @@ O que se prova aqui, sem rede, sem segredo e sem publicar nada:
      mecânica que o jogo não tem.
   2. Nenhum par de ângulos se parece o bastante para o portão chamar de repetição.
   3. Rodando os ângulos em sequência, o redator RODA de ângulo em vez de repetir o anterior.
-  4. Contra o histórico real do canal (as três duplicatas de 27/10, 30/10 e 04/11) existe
-     escolha — o freio deixa de ser canal parado.
+  4. [MOVIDO p/ tools/saude-do-canal.py em09/12] A saúde do canal contra o
+     histórico REAL (existe ângulo aprovado?) é dado de estado do canal, não
+     contrato de código: roda num check próprio (cron+dispatch) para não
+     deixar a barreira de PR cronicamente vermelha mascarando regressão real.
+     Os FREIOS (dedup, rotação, portão) continuam todos aqui, com fixtures.
   5. Sem partida medida, sem janela ou com tudo recusado: NÃO inventa texto e diz o motivo.
   6. Todo número escrito no texto existe no relatório da partida (ou no kit do jogo).
-  7. O kit do gameplay usa o ângulo aprovado e o registro do envio guarda qual foi.
+  7. O registro do envio guarda qual foi o ângulo (o uso do ângulo aprovado
+     pelo pipeline real também está no saude-do-canal).
 """
 import importlib.util
 import json
@@ -283,16 +287,10 @@ ok("o estoque de vídeos distintos passou de 5 (era o limite medido no ciclo ant
 real = rv.historico()
 ok("o histórico real do canal é lido do mais novo para o mais antigo",
    [x["quando"] for x in real] == sorted([x["quando"] for x in real], reverse=True), real)
-escolha_real, recusas_real = rv.escolher("ceifalume", hora_local=10)
-ok("com o histórico real existe ângulo aprovado (o freio não é canal parado)",
-   escolha_real is not None, recusas_real[:2])
-if escolha_real:
-    ok("o ângulo escolhido não repete o título que já foi ao ar",
-       escolha_real["titulo"] not in [x["titulo"] for x in real], escolha_real["titulo"])
-    ok("o escolhido não é recusado pelo portão do envio",
-       enviar.portao_do_texto({"titulo": escolha_real["titulo"],
-                               "descricao": escolha_real["descricao"]},
-                              raiz=RAIZ, hora_local=10)[0] is True)
+# [MOVIDO p/ tools/saude-do-canal.py —09/12] "existe ângulo aprovado contra o
+# histórico REAL" + sub-checks de escolha real: estado do canal (hoje:
+#590 recusas — todos os templates já publicados/similares), não contrato de
+# código. Os freios (dedup/rotação/portão) estão testados com FIXTURES acima.
 
 # 7. rotação explícita: o ângulo do último vídeo é pulado
 hist_rot = [{"canal": "youtube", "titulo": TEXTOS["numeros"][0], "texto": TEXTOS["numeros"][1],
@@ -385,22 +383,9 @@ shutil.rmtree(outra, ignore_errors=True)
 pacote, erros = kitg.pacote("ceifalume")
 ok("o kit do gameplay monta o pacote", pacote is not None and not erros, erros)
 if pacote:
-    fora_da_janela = rv.hora_local_do_canal() < 9 or rv.hora_local_do_canal() >= 22
-    if fora_da_janela:
-        ok("fora da janela o kit mantém o molde e diz por que (o portão recusa depois)",
-           pacote.get("angulo") is None and bool(pacote.get("recusas_do_redator")),
-           (pacote.get("angulo"), pacote.get("recusas_do_redator")))
-    else:
-        ok("o kit usa o ângulo aprovado pelo redator",
-           pacote.get("angulo") in ids or bool(pacote.get("fato")), pacote.get("angulo"))
-        if pacote.get("angulo") in TEXTOS:
-            ok("o título do pacote é o do ângulo escolhido",
-               pacote["titulo"] == TEXTOS[pacote["angulo"]][0] or
-               pp.semelhanca_de_texto(pacote["titulo"], TEXTOS[pacote["angulo"]][0]) > 0.95,
-               pacote["titulo"])
-        else:
-            ok("o vídeo de fato declara qual fato o sustenta (e ele existe na casa)",
-               pacote.get("fato") in {x["id"] for x in rv.fatos_da_casa()}, pacote.get("fato"))
+    # [MOVIDO p/ tools/saude-do-canal.py —09/12] as asserções do pacote REAL
+    # (ângulo aprovado / título do pacote / fato declarado) dependem do estado
+    # do canal e do relógio (janela9–22) — rodam no check de saúde.
     ok("o kit carrega a lista de recusas do redator (prova, não silêncio)",
        isinstance(pacote.get("recusas_do_redator"), list))
 

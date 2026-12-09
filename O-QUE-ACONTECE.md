@@ -1,6 +1,6 @@
 # O que acontece quando você mexe em algo
 
-Gerado por `tools/o-que-acontece.py` a partir dos **55** arquivos de `.github/workflows/` — cada linha vem do próprio workflow, não da minha memória. O `conferir-tudo` falha se este documento deixar de bater com eles.
+Gerado por `tools/o-que-acontece.py` a partir dos **56** arquivos de `.github/workflows/` — cada linha vem do próprio workflow, não da minha memória. O `conferir-tudo` falha se este documento deixar de bater com eles.
 
 ## 1. Você deu push no `main`
 
@@ -25,23 +25,23 @@ Uma ressalva medida (07/11/2026, run 42340117439): o deploy do Pages pode travar
 
 **105 disparos automáticos por dia**, em 15 workflows com agenda — esse é o que o cron PEDE. O que o GitHub entrega é outra conta (abaixo).
 
-**Entrega medida do agendador** (janela de 7 dia(s), medido em 2026-12-08): **61.74/dia** de 105 pedidos. O pior caso é `alertas-proativos`. O cron do GitHub é melhor esforço: para um pulso de 20 em 20 minutos ele entrega uma fração, e é por isso que a casa precisa de corrente, não de agenda.
+**Entrega medida do agendador** (janela de 7 dia(s), medido em 2026-12-08): **65.86/dia** de 105 pedidos. O pior caso é `alertas-proativos`. O cron do GitHub é melhor esforço: para um pulso de 20 em 20 minutos ele entrega uma fração, e é por isso que a casa precisa de corrente, não de agenda.
 
 | hora (Brasília) | workflow | o que faz |
 | --- | --- | --- |
 | 00h, 03h, 06h, 09h, 12h, 15h, 18h, 21h | `corrente` | A CORRENTE DE PULSOS (07/11/2026). ⚠️ fora da janela: 00h, 03h, 06h |
-| 00h, 06h, 12h, 18h | `metricas-youtube` | Mede o que os vídeos publicados fizeram (views, likes, comentários). — **entregou 1.57/dia** de 4 pedidos (39.2%) ⚠️ fora da janela: 00h, 06h |
-| 03h | `administrar-itch` | Administração automática do itch.io: o robô olha o estado, decide e (se for o caso) sobe o build — sem clique do dono. — **entregou 0.86/dia** de 1 pedidos (86.0%) ⚠️ fora da janela: 03h |
-| 03h | `administrar-youtube` | Administração automática do YouTube: organiza e corrige o que já está publicado (título, descrição, tags) sem clique do dono. — **entregou 0.86/dia** de 1 pedidos (86.0%) ⚠️ fora da janela: 03h |
-| 03h | `health-check` | HEALTH CHECK DAS CAMADAS DO SITE — audita em produção, todos os dias, sem clique. — **entregou 0.86/dia** de 1 pedidos (86.0%) ⚠️ fora da janela: 03h |
-| 03h, 04h, 09h–21h | `marketing-24h` | Motor da casa: um pulso a cada 20 minutos decide UMA ação e executa. — **entregou 40.43/dia** de 45 pedidos (89.8%) ⚠️ fora da janela: 03h, 04h |
-| 09h–21h | `alertas-proativos` | ALERTAS PROATIVOS — vigia as métricas e avisa ANTES de a casa parar. — **entregou 1.43/dia** de 13 pedidos (11.0%) |
+| 00h, 06h, 12h, 18h | `metricas-youtube` | Mede o que os vídeos publicados fizeram (views, likes, comentários). — **entregou 1.71/dia** de 4 pedidos (42.8%) ⚠️ fora da janela: 00h, 06h |
+| 03h | `administrar-itch` | Administração automática do itch.io: o robô olha o estado, decide e (se for o caso) sobe o build — sem clique do dono. — **entregou 1.0/dia** de 1 pedidos (100.0%) ⚠️ fora da janela: 03h |
+| 03h | `administrar-youtube` | Administração automática do YouTube: organiza e corrige o que já está publicado (título, descrição, tags) sem clique do dono. — **entregou 1.0/dia** de 1 pedidos (100.0%) ⚠️ fora da janela: 03h |
+| 03h | `health-check` | HEALTH CHECK DAS CAMADAS DO SITE — audita em produção, todos os dias, sem clique. — **entregou 1.0/dia** de 1 pedidos (100.0%) ⚠️ fora da janela: 03h |
+| 03h, 04h, 09h–21h | `marketing-24h` | Motor da casa: um pulso a cada 20 minutos decide UMA ação e executa. — **entregou 42.86/dia** de 45 pedidos (95.2%) ⚠️ fora da janela: 03h, 04h |
+| 09h–21h | `alertas-proativos` | ALERTAS PROATIVOS — vigia as métricas e avisa ANTES de a casa parar. — **entregou 1.57/dia** de 13 pedidos (12.1%) |
 | 09h, 16h | `gravar-gameplay` | Grava o jogo rodando de verdade e transforma em arquivo de vídeo. — **entregou 1.0/dia** de 2 pedidos (50.0%) |
 | 09h, 13h, 16h | `gravar-prancheta` | Grava o PRANCHETA rodando (o segundo jogo da casa). — **entregou 1.0/dia** de 3 pedidos (33.3%) |
 | 09h | `ler-comentarios` | Lê comentários públicos só com a API key (sem OAuth, sem consentimento novo). — **entregou 0.86/dia** de 1 pedidos (86.0%) |
-| 09h | `pendencias-do-dono` | Fecha o ciclo do único passo que sobra para o dono (publicar no painel do itch). — **entregou 0.86/dia** de 1 pedidos (86.0%) |
-| 09h–21h | `publicar-instagram` | Publicação autônoma no Instagram: cria container de mídia, aguarda o processamento ficar FINISHED e chama media_publish para colocar o post no ar. — **entregou 5.86/dia** de 26 pedidos (22.5%) |
-| 09h | `vigia-sessao-itch` | A sessão do itch (segredo ITCH_COOKIE) é o único caminho para escrever na página. — **entregou 0.86/dia** de 1 pedidos (86.0%) |
+| 09h | `pendencias-do-dono` | Fecha o ciclo do único passo que sobra para o dono (publicar no painel do itch). — **entregou 1.0/dia** de 1 pedidos (100.0%) |
+| 09h–21h | `publicar-instagram` | Publicação autônoma no Instagram: cria container de mídia, aguarda o processamento ficar FINISHED e chama media_publish para colocar o post no ar. — **entregou 6.57/dia** de 26 pedidos (25.3%) |
+| 09h | `vigia-sessao-itch` | A sessão do itch (segredo ITCH_COOKIE) é o único caminho para escrever na página. — **entregou 1.0/dia** de 1 pedidos (100.0%) |
 | 10h, 14h | `chamar-video` | Leva quem já segue a casa até o vídeo que acabou de sair. — **entregou 1.0/dia** de 2 pedidos (50.0%) |
 | 10h | `medir-itch` | Placar do itch pela API (que nao passa pela Cloudflare): downloads, visitas, publicacao. — **entregou 0.86/dia** de 1 pedidos (86.0%) |
 | 10h, 15h, 21h | `status-total` | STATUS TOTAL — o relatório integrado do marketing, gerado em produção. — **entregou 1.43/dia** de 3 pedidos (47.7%) |

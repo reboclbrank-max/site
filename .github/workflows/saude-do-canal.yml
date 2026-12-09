@@ -1,0 +1,46 @@
+name: Saúde do canal (ângulo publicável)
+# Check de SAÚDE movido do gate de PR em09/12: depende do estado real do
+# canal (templates × histórico) e do relógio — não de código. Rodar em toda
+# PR deixava a barreira cronicamente vermelha. Os freios continuam no
+# testes-redator-video.py (fixtures). Falha = alerta ntfy + run vermelho.
+on:
+  schedule:
+    - cron: '33 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: saude-do-canal
+  cancel-in-progress: false
+
+jobs:
+  saude:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Instala dependências da mesma barreira de produção
+        run: python3 -m pip install --disable-pip-version-check Pillow==12.0.0 PyYAML==6.0.2
+      - name: Checa se existe ângulo aprovado contra o histórico real
+        run: python3 tools/saude-do-canal.py
+      - name: Alerta ntfy quando o canal está sem escolha publicável
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then
+            echo "ntfy: sem topico configurado (alerta local = run vermelho)"
+            exit 0
+          fi
+          codigo=$(curl -s -o /dev/null -w '%{http_code}' \
+            -H 'Title: site saude-do-canal: canal sem angulo novo' \
+            -d "run $RUN_ID — nenhum angulo aprovado contra o historico real (freios intactos; ver log)" \
+            "https://ntfy.sh/$NTFY_TOPIC")
+          echo "ntfy aceitou (envio): HTTP $codigo — recebimento no dispositivo nao e comprovavel"
+          [ "$codigo" = "200" ] || [ "$codigo" = "201" ]
