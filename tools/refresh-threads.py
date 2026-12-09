@@ -454,9 +454,26 @@ def main(argv=None):
                   "renovação (escrita tardia bloqueada; nada foi gravado)")
             return 1
 
+        abortada = False
         resultados = {}
         for repo, nome in DESTINOS:
-            resultados[f"{repo.split('/')[-1]}/{nome}"] = publicar_secret(repo, nome, novo, ghpat)
+            chave_r = f"{repo.split('/')[-1]}/{nome}"
+            # Checagem POR ESCRITA (não só antes do laco): a trava pode vencer
+            # no meio do laco. A API de secrets não tem condição atômica
+            # (sem If-Match): resta reduzir a janela — checar antes de CADA
+            # PUT e declarar o limite (PUT em voo não pode ser cancelado).
+            if not abortada and not minha_trava(_hdr_lock(ghpat), "refresh-threads"):
+                print(f"threads secret {chave_r}: bloqueado — trava vencida "
+                      "durante a escrita (escrita tardia)")
+                abortada = True
+            if abortada:
+                resultados[chave_r] = False
+            else:
+                resultados[chave_r] = publicar_secret(repo, nome, novo, ghpat)
+        if abortada:
+            print("threads: escrita abortada no meio (trava vencida) — "
+                  "cofre NÃO marcado; reparo na próxima execução")
+            return 1
 
         loc = salvar_local(novo, uid) if uid else (False, False)
         # token_id/atualizado NO cofre só quando TODOS os secrets receberam:
