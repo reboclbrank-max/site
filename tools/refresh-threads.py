@@ -323,16 +323,38 @@ def adquirir_lock(quem, hdr, espera_s=180):
 
 
 def minha_trava(hdr, quem):
-    """True só se a trava atual é MINHA e ainda não expirou. Chamado
-    IMEDIATAMENTE antes de cada escrita crítica: se a trava venceu (ou
-    outro escritor assumiu) DURANTE a renovação lenta, este processo está
-    vencido e NÃO pode mais gravar — escrita tardia é bloqueada aqui."""
+    """True só se a trava atual é MINHA e ainda não expirou."""
     atual, _sha = _lock_ler(hdr)
     if not atual:
         return False
     import time as _t
     return (atual.get("quem") == quem
             and float(atual.get("expira_em") or 0) > _t.time())
+
+
+def estender_trava(hdr, quem):
+    """Heartbeat antes de CADA escrita: se a trava ainda é minha, estende o
+    TTL para +LOCK_TTL_S (600s) e devolve True. Assim a janela entre a
+    checagem e o PUT é limitada à duração do próprio PUT (timeout ≤30–60s),
+    muito menor que o TTL renovado — outro escritor cooperativo não toma a
+    trava durante o PUT. Se a trava não é minha/expirou OU a extensão falha
+    (rede/409), devolve False e NÃO se escreve. Limite residual declarado:
+    escritor NÃO-cooperativo (ignora o protocolo) não é impedível aqui."""
+    import base64 as _b64
+    import time as _t
+    atual, sha = _lock_ler(hdr)
+    if not atual or atual.get("quem") != quem or not sha:
+        return False
+    if float(atual.get("expira_em") or 0) <= _t.time():
+        return False  # vencida: pode já ser de outro; não escreve
+    conteudo = dict(atual, expira_em=int(_t.time() + LOCK_TTL_S))
+    corpo = {
+        "message": f"renovacao: lock ({quem})",
+        "content": _b64.b64encode(json.dumps(conteudo).encode()).decode(),
+        "sha": sha,
+    }
+    st, _r = _put_json(LOCK_URL, corpo, hdr)
+    return st in (200, 201)
 
 
 def liberar_lock(hdr, quem):
@@ -458,11 +480,12 @@ def main(argv=None):
         resultados = {}
         for repo, nome in DESTINOS:
             chave_r = f"{repo.split('/')[-1]}/{nome}"
-            # Checagem POR ESCRITA (não só antes do laco): a trava pode vencer
-            # no meio do laco. A API de secrets não tem condição atômica
-            # (sem If-Match): resta reduzir a janela — checar antes de CADA
-            # PUT e declarar o limite (PUT em voo não pode ser cancelado).
-            if not abortada and not minha_trava(_hdr_lock(ghpat), "refresh-threads"):
+            # Heartbeat POR ESCRITA: estende o TTL (+600s) imediatamente
+            # antes de CADA PUT — a janela vira a duração do próprio PUT
+            # (timeout ≤30–60s), não a da renovação inteira. Se a trava não
+            # é mais nossa ou a extensão falha, NÃO escreve. API de secrets
+            # não aceita condição (sem If-Match): limite declarado.
+            if not abortada and not estender_trava(_hdr_lock(ghpat), "refresh-threads"):
                 print(f"threads secret {chave_r}: bloqueado — trava vencida "
                       "durante a escrita (escrita tardia)")
                 abortada = True
@@ -479,7 +502,7 @@ def main(argv=None):
         # token_id/atualizado NO cofre só quando TODOS os secrets receberam:
         # com falha parcial, marcar o cofre como "novo" faria a guarda adiar a
         # próxima tentativa de reparo (env novo × token_id antigo recente).
-        if not minha_trava(_hdr_lock(ghpat), "refresh-threads"):
+        if not estender_trava(_hdr_lock(ghpat), "refresh-threads"):
             print("threads cofre: abortado — trava perdida/expirada entre "
                   "secrets e cofre (escrita tardia de metadados bloqueada)")
             return 1
