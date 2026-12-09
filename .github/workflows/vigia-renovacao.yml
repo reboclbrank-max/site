@@ -47,6 +47,10 @@ jobs:
       # pings pararem); aceite do servidor ≠ recebimento no painel.
       - name: Heartbeat do monitor independente (se configurado)
         if: success()
+        # Só roda se as verificações exigidas passaram (passo vigia rc0).
+        # Prazo/tolerância coerentes com o cron (06:47 UTC diário, timeout 5min):
+        # period=1d e grace>=1h no healthchecks — absorve atraso do runner e a
+        # execução; ausência de ping após grace = alarme redundante para o dono.
         env:
           PING_URL: ${{ secrets.HEALTHCHECKS_PING_URL }}
         run: |
