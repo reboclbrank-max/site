@@ -567,6 +567,77 @@ def fatos_da_casa(raiz=RAIZ):
     return saida
 
 
+# --- Ângulos novos validados em12/12 (propostas aprovadas na bateria) ---
+# Cada afirmação foi conferida na fonte antes de entrar aqui:
+#  79 MB, "17/09/2026"/"2026-09-17", "Progresso salvo sozinho, com música e
+#  efeitos sonoros originais", "vídeo opcional com recompensa", "três
+#  primeiros dias", "Newsletter", "t.me/ceifalume", devlogs/itch.io,
+#  "Canais oficiais" (canais.html) e as seis melhorias (id "carroca" no
+#  json de decisões + posts/fatos.json). NÃO publicar sem autorização.
+ANGULOS_NOVOS_12_12 = [
+    {"id": "novo-apk", "fato": "ceifalume-apk",
+     "hashtags": ("#ceifalume", "#android"),
+     "titulo": "APK do CEIFALUME tem79 MB e instala fora da Play Store",
+     "corpo": ["O instalador do Ceifalume pesa79 MB e roda direto no Android "
+               "sem passar pela loja. Não há cadastro nem login: o jogo "
+               "começa assim que o arquivo abre."]},
+    {"id": "novo-anuncio", "fato": "ceifalume-anuncio",
+     "hashtags": ("#ceifalume", "#indie"),
+     "titulo": "O anúncio do CEIFALUME só aparece se você pedir",
+     "corpo": ["Existe um único anúncio no Ceifalume: um vídeo opcional que "
+               "devolve recompensa. Se o jogador não quiser, nada aparece "
+               "na tela — nem banner, nem interrupção."]},
+    {"id": "novo-save", "fato": "ceifalume-save",
+     "hashtags": ("#ceifalume", "#godot"),
+     "titulo": "CEIFALUME salva sozinho e traz som próprio",
+     "corpo": ["O progresso do Ceifalume é gravado automaticamente a cada "
+               "ação. A trilha e os efeitos sonoros são originais do jogo, "
+               "sem trilha de banco de imagens."]},
+    {"id": "novo-melhorias", "fato": "ceifalume-melhorias",
+     "hashtags": ("#ceifalume", "#gameplay"),
+     "titulo": "As seis melhorias à venda no Ceifalume",
+     "corpo": ["O Ceifalume oferece seis compras fixas: celeiro, poço, "
+               "lanterna, ajudante, composteira e carroça. Cada uma entra "
+               "na fazenda com moeda do próprio jogo."]},
+    {"id": "novo-versao", "fato": "ceifalume-versao",
+     "hashtags": ("#ceifalume", "#godot"),
+     "titulo": "CEIFALUME0.1 saiu em17 de setembro feito no Godot4",
+     "corpo": ["A primeira versão pública do Ceifalume foi lançada em17 de "
+               "setembro de2026, escrita no motor Godot4. O número da "
+               "versão e o motor constam na página do jogo."]},
+    {"id": "novo-tutorial", "fato": "ceifalume-tutorial",
+     "hashtags": ("#ceifalume", "#tutorial"),
+     "titulo": "Os três primeiros dias do Ceifalume são o tutorial",
+     "corpo": ["Em vez de janelas de explicação, o Ceifalume usa os três "
+               "primeiros dias de jogo como tutorial: plantar, esperar a "
+               "noite, colher e vender. A mecânica se explica pelo uso."]},
+    {"id": "novo-newsletter", "fato": "casa-newsletter",
+     "hashtags": ("#ceifalume", "#canal"),
+     "titulo": "A newsletter do Ceifalume avisa só quando muda a versão",
+     "corpo": ["A lista de e-mails da casa só manda mensagem quando uma "
+               "versão nova do Ceifalume é publicada. Não há boletim "
+               "semanal nem aviso de rotina."]},
+    {"id": "novo-telegram", "fato": "casa-telegram",
+     "hashtags": ("#ceifalume", "#canal"),
+     "titulo": "Os avisos de versão do Ceifalume ficam no Telegram",
+     "corpo": ["O canal t.me/ceifalume é o lugar onde os avisos de versão "
+               "do jogo são publicados. Quem prefere Telegram acompanha "
+               "por ali sem depender de e-mail."]},
+    {"id": "novo-devlog", "fato": "oficio-devlog",
+     "hashtags": ("#ceifalume", "#devlog"),
+     "titulo": "Os devlogs do Ceifalume ficam abertos no itch.io",
+     "corpo": ["O desenvolvimento do Ceifalume tem devlogs públicos no "
+               "itch.io, com comentários de quem acompanha. O feedback "
+               "fica visível na própria página do jogo."]},
+    {"id": "novo-canais", "fato": "casa-canais",
+     "hashtags": ("#ceifalume", "#canal"),
+     "titulo": "Só existe uma página com os links oficiais da casa",
+     "corpo": ["A casa mantém uma página única reunindo todos os canais "
+               "oficiais. É ali que os endereços válidos estão listados; "
+               "qualquer outro link circulando não é oficial."]},
+]
+
+
 def angulos_de_fato(fatos_usados, fatos=None, raiz=RAIZ):
     """Pergunta do leitor × fato ainda não usado. Um ângulo por par, na ordem declarada."""
     usados = set(fatos_usados or ())
@@ -584,6 +655,24 @@ def angulos_de_fato(fatos_usados, fatos=None, raiz=RAIZ):
                 "corpo": (lambda fa, f, _p=pergunta: _p["corpo"](fa, f)),
                 "_fato": fato,
             })
+    # Ângulos novos12/12 — afirmações conferidas uma a uma nas fontes
+    # (jogos/ceifalume/index.html, canais.html, media/gameplay/... json,
+    # posts/fatos.json) e validados na bateria offline (título <0,85,
+    # texto <0,62, sem proibições, portão público=True). NADA publicado
+    # sem autorização do dono. Respeitam fatos_usados como os demais.
+    por_id = {x.get("id"): x for x in (fatos if fatos is not None
+                                       else fatos_da_casa(raiz))}
+    for novo in ANGULOS_NOVOS_12_12:
+        fato = por_id.get(novo["fato"])
+        if not fato or fato.get("id") in usados:
+            continue
+        angulos.append({
+            "id": novo["id"], "precisa": (), "hashtags": novo["hashtags"],
+            "fato": fato["id"],
+            "titulo": (lambda fa, f, _n=novo: _n["titulo"]),
+            "corpo": (lambda fa, f, _n=novo: list(_n["corpo"])),
+            "_fato": fato,
+        })
     return angulos
 
 FECHAMENTO = "Canal de dev solo: bastidores, versões e o que quebrou no caminho."

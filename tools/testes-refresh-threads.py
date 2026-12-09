@@ -28,6 +28,7 @@ mod.adquirir_lock = lambda *a, **k: True
 mod.liberar_lock = lambda *a, **k: True
 mod.minha_trava = lambda *a, **k: True  # sem trava no fluxo stubado
 mod.estender_trava = lambda *a, **k: True
+_ler_pat_real = mod._ler_pat_local  # guardado p/ teste de auto-reparo
 mod._ler_pat_local = lambda: ""  # o PAT real do dono nunca entra nos testes
 # Guarda anti-obsolescência: por padrão "sem token_id no cofre" (fail-open),
 # para que os testes de fluxo não dependam de rede; casos dedicados abaixo.
@@ -655,6 +656,65 @@ if wf.exists():
 # --- registro na barreira de PR ---
 barreira = (RAIZ / ".github" / "workflows" / "barreira-offline.yml").read_text(encoding="utf-8")
 checar("teste registrado na barreira de PR", "testes-refresh-threads.py" in barreira)
+
+
+# --- C9: escritor SUSPENSO além do TTL acorda e NÃO escreve (13/12) ---
+_lock_estado["lock"] = None
+os.environ["GHPAT"] = "ghp_falso"
+_idade_r9, _ren_r9, _prov_r9 = mod.idade_ok, mod.renovar, mod.provar
+_sal_r9, _pub_r9, _cof_r9 = (mod.salvar_local, mod.publicar_secret,
+                             mod.atualizar_cofare_git)
+mod.idade_ok = lambda t: True
+
+
+def _ren_c9(t):
+    # a suspensão dura mais que o TTL: ao acordar, a trava EXPIRA (nossa)
+    _lock_estado["lock"] = {"quem": "refresh-threads",
+                            "expira_em": int(_timel.time()) - 5}
+    return "t-novo", 200
+
+
+mod.renovar = _ren_c9
+mod.provar = lambda t: True
+mod.restante_dias = lambda t: 60.0
+_v9 = {"secrets": [], "cofare": 0, "local": 0}
+mod.salvar_local = (lambda n, u: _v9.__setitem__("local", _v9["local"] + 1)
+                    or (True, True))
+mod.publicar_secret = (lambda r, n, v, g: _v9["secrets"].append(f"{r}/{n}")
+                       or True)
+mod.atualizar_cofare_git = (lambda u, p_, token_id=None: _v9.__setitem__(
+    "cofare", _v9["cofare"] + 1) or True)
+rc9 = mod.main([])
+checar("C9: suspenso além do TTL → rc1 ao acordar", rc9 == 1, rc9)
+checar("C9: sem escrita de secrets/cofre/local após acordar",
+       _v9["secrets"] == [] and _v9["cofare"] == 0 and _v9["local"] == 0, _v9)
+mod.idade_ok, mod.renovar, mod.provar = _idade_r9, _ren_r9, _prov_r9
+mod.salvar_local, mod.publicar_secret, mod.atualizar_cofare_git = (
+    _sal_r9, _pub_r9, _cof_r9)
+
+# --- auto-reparo do644 (mecanismo: snapshot recria os arquivos) ---
+import tempfile as _tfp
+_p = pathlib.Path(_tfp.mkdtemp()) / ".token-github"
+_p.write_text("pat-de-teste")
+_p.chmod(0o644)
+_pth_real9 = mod.PTH_GHPAT_LOCAL
+mod.PTH_GHPAT_LOCAL = _p
+mod._ler_pat_local = _ler_pat_real  # restaura a real só neste teste
+mod._ler_pat_local()
+mod._ler_pat_local = lambda: ""
+checar("auto-reparo: ler_pat devolve .token-github para600",
+       (_p.stat().st_mode & 0o777) == 0o600, oct(_p.stat().st_mode & 0o777))
+mod.PTH_GHPAT_LOCAL = _pth_real9
+
+# --- timeouts são limites efetivos da operação inteira (contrato) ---
+_src9 = (pathlib.Path(RAIZ) / "tools" / "refresh-threads.py").read_text(
+    encoding="utf-8")
+checar("publicar_secret usa subprocess COM timeout (limite efetivo)",
+       "timeout=60" in _src9 and "subprocess.run" in _src9)
+checar("_http e _put_json têm timeout de rede (resposta da API limitada)",
+       _src9.count("timeout=30") >= 2)
+checar("TTL600 cobre com folga o pior caso de uma operação (60s)",
+       mod.LOCK_TTL_S >= 600 and mod.LOCK_TTL_S > 60)
 
 falhas = [n for n, ok in resultados if not ok]
 print(f"\n{len(resultados) - len(falhas)}/{len(resultados)} checks passaram")

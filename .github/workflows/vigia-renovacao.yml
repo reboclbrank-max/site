@@ -40,6 +40,25 @@ jobs:
           RUN_ID: ${{ github.run_id }}
           SIMULAR_AUSENCIA: ${{ inputs.simular_ausencia && 'true' || 'false' }}
         run: python3 tools/vigia-renovacao.py
+      # Heartbeat p/ monitor INDEPENDENTE do GitHub (Healthchecks.io): a URL
+      # de ping é SECRET do repo — nunca no repo nem no chat. Sem o secret
+      # configurado (pendência do dono), o passo apenas avisa e sai0.
+      # Falha de ping NÃO derruba o run (o monitor alerta sozinho se os
+      # pings pararem); aceite do servidor ≠ recebimento no painel.
+      - name: Heartbeat do monitor independente (se configurado)
+        if: success()
+        env:
+          PING_URL: ${{ secrets.HEALTHCHECKS_PING_URL }}
+        run: |
+          if [ -z "$PING_URL" ]; then
+            echo "sem HEALTHCHECKS_PING_URL — pendencia do dono (conta healthchecks.io); run segue"
+            exit 0
+          fi
+          if curl -fsS --max-time 15 "$PING_URL" >/dev/null 2>&1; then
+            echo "heartbeat enviado (aceite do servidor do monitor; painel nao comprovavel daqui)"
+          else
+            echo "heartbeat FALHOU — aviso, nao derruba o run do vigia"
+          fi
       # Envelope: cobre falhas ANTES/depois do script em si (checkout, setup,
       # timeout) — mas SÓ se o script ainda não publicou (flag publicou=true),
       # para não duplicar. Este aviso NÃO confirma ausência nem recebimento.
