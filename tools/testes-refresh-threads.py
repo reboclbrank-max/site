@@ -23,9 +23,11 @@ spec.loader.exec_module(mod)
 # os testes de lock próprios (seção "Trava de renovação") restauram a real.
 _adq_real, _lib_real = mod.adquirir_lock, mod.liberar_lock
 _mt_real = mod.minha_trava
+_est_real = mod.estender_trava
 mod.adquirir_lock = lambda *a, **k: True
 mod.liberar_lock = lambda *a, **k: True
 mod.minha_trava = lambda *a, **k: True  # sem trava no fluxo stubado
+mod.estender_trava = lambda *a, **k: True
 mod._ler_pat_local = lambda: ""  # o PAT real do dono nunca entra nos testes
 # Guarda anti-obsolescência: por padrão "sem token_id no cofre" (fail-open),
 # para que os testes de fluxo não dependam de rede; casos dedicados abaixo.
@@ -402,6 +404,7 @@ import base64 as _b64l, json, os, time as _timel
 
 mod.adquirir_lock, mod.liberar_lock = _adq_real, _lib_real
 mod.minha_trava = _mt_real  # seção de trava: checagem real com os fakes abaixo
+mod.estender_trava = _est_real
 _lock_estado = {"lock": None, "puts": [], "deletes": []}
 _http_real, _put_real = mod._http, mod._put_json
 _urlopen_real = mod.urllib.request.urlopen
@@ -562,6 +565,24 @@ checar("C5b: cofre bloqueado quando a trava vence no meio dos secrets",
 checar("C5b: checagem POR escrita — só o PUT em voo completa; os demais "
        "secrets são bloqueados (limite: API não aceita condição)",
        len(_vistos5b["secrets"]) == 1, _vistos5b)
+# C8: heartbeat — a extensão RENOVA o TTL antes da escrita (janela = PUT)
+_lock_estado["lock"] = {"quem": "refresh-threads",
+                        "expira_em": int(_timel.time()) + 30}  # perto de vencer
+_antes = _lock_estado["lock"]["expira_em"]
+ok_ext = mod.estender_trava(_hdr, "refresh-threads")
+_depois = _lock_estado["lock"]["expira_em"]
+checar("C8: extensão renova o TTL (+600s) quando a trava é nossa",
+       ok_ext is True and _depois - _antes >= 540, (ok_ext, _antes, _depois))
+_lock_estado["lock"] = {"quem": "escritor-B",
+                        "expira_em": int(_timel.time()) + 300}
+checar("C8: extensão recusa trava alheia (sem escrever)",
+       mod.estender_trava(_hdr, "refresh-threads") is False
+       and _lock_estado["lock"]["quem"] == "escritor-B")
+_lock_estado["lock"] = {"quem": "refresh-threads",
+                        "expira_em": int(_timel.time()) - 1}
+checar("C8: extensão recusa trava EXPIRADA (não reescreve estado vencido)",
+       mod.estender_trava(_hdr, "refresh-threads") is False)
+
 # restaura: trava e funções (a seção seguinte re-patcha o que precisa)
 mod.liberar_lock(_hdr, "escritor-B")
 _lock_estado["lock"] = None
@@ -572,6 +593,7 @@ mod.salvar_local, mod.publicar_secret, mod.atualizar_cofare_git = _sal_r, _pub_r
 mod.adquirir_lock = lambda *a, **k: True   # fluxo do main sem rede real
 mod.liberar_lock = lambda *a, **k: True
 mod.minha_trava = lambda *a, **k: True
+mod.estender_trava = lambda *a, **k: True
 _td = tempfile.mkdtemp()
 _pth_local = pathlib.Path(_td) / ".threads.json"
 _pth_local.write_text(json.dumps(
@@ -603,6 +625,7 @@ mod._http, mod._put_json = _http_real, _put_real
 mod.urllib.request.urlopen = _urlopen_real
 mod.adquirir_lock, mod.liberar_lock = _adq_real, _lib_real
 mod.minha_trava = _mt_real
+mod.estender_trava = _est_real
 os.environ.pop("LOCK_ESPERA_S", None)
 
 # --- workflow agendado + alerta ---
