@@ -544,7 +544,9 @@ _vistos5b = {"secrets": [], "cofare": 0}
 
 def _pub_c5b(r, n, v, g):
     _vistos5b["secrets"].append(f"{r}/{n}")
-    # a trava vence logo após o primeiro secret
+    # a trava vence DURANTE o PUT do primeiro secret (em voo: o PUT já foi
+    # feito — limite declarado da API, que não aceita condição) — os
+    # próximos têm de ser bloqueados pela checagem POR escrita
     _lock_estado["lock"] = {"quem": "escritor-B",
                             "expira_em": int(_timel.time()) + 300}
     return True
@@ -555,10 +557,11 @@ mod.publicar_secret = _pub_c5b
 mod.atualizar_cofare_git = (lambda u, p, token_id=None: _vistos5b.__setitem__(
     "cofare", 1) or True)
 rc5b = mod.main([])
-checar("C5b: cofre bloqueado quando a trava vence entre secrets e cofre",
+checar("C5b: cofre bloqueado quando a trava vence no meio dos secrets",
        rc5b == 1 and _vistos5b["cofare"] == 0, (rc5b, _vistos5b))
-checar("C5b: os3 secrets já escritos ficam registrados (reparo vem depois)",
-       len(_vistos5b["secrets"]) == len(mod.DESTINOS) == 3, _vistos5b)
+checar("C5b: checagem POR escrita — só o PUT em voo completa; os demais "
+       "secrets são bloqueados (limite: API não aceita condição)",
+       len(_vistos5b["secrets"]) == 1, _vistos5b)
 # restaura: trava e funções (a seção seguinte re-patcha o que precisa)
 mod.liberar_lock(_hdr, "escritor-B")
 _lock_estado["lock"] = None
