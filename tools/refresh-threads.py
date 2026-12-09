@@ -160,10 +160,22 @@ def ler_token_id(pat):
         c = json.loads(base64.b64decode(d["content"]))
         th = c.get("threads", {})
         tid = th.get("token_id")
-        quando = datetime.datetime.strptime(th["atualizado"], "%d/%m/%Y")
+        # `atualizado_em` (ISO com hora) é a fonte desde09/12: a janela de6h
+        # precisa da HORA da escrita — `atualizado` (só data) daria meia-noite
+        # e a janela dispararia fora de hora. Fallback = data (impreciso).
+        if th.get("atualizado_em"):
+            quando = datetime.datetime.fromisoformat(th["atualizado_em"])
+            if quando.tzinfo is None:
+                quando = quando.replace(tzinfo=datetime.timezone.utc)
+            agora = datetime.datetime.now(datetime.timezone.utc)
+        else:
+            quando = datetime.datetime.strptime(
+                th["atualizado"], "%d/%m/%Y").replace(
+                tzinfo=datetime.timezone.utc)
+            agora = datetime.datetime.now(datetime.timezone.utc)
     except Exception:
         return None, None, st
-    horas = (datetime.datetime.now() - quando).total_seconds() / 3600.0
+    horas = (agora - quando).total_seconds() / 3600.0
     return tid, horas, st
 
 
@@ -197,6 +209,9 @@ def atualizar_cofare_git(uid, pat, token_id=None):
         if token_id:
             th["token_id"] = token_id    # compromisso do token vigente (não o valor)
         th["atualizado"] = datetime.datetime.now().strftime("%d/%m/%Y")
+        # hora exata da escrita: a janela anti-obsolescência usa ESTE campo
+        th["atualizado_em"] = datetime.datetime.now(
+            datetime.timezone.utc).isoformat(timespec="seconds")
         th["nota"] = "metadados; token vive nos Actions secrets (nao versionar)"
         conteudo = base64.b64encode(
             (json.dumps(c, ensure_ascii=False, indent=2) + "\n").encode()).decode()
@@ -423,7 +438,11 @@ def main(argv=None):
             resultados[f"{repo.split('/')[-1]}/{nome}"] = publicar_secret(repo, nome, novo, ghpat)
 
         loc = salvar_local(novo, uid) if uid else (False, False)
-        vault = atualizar_cofare_git(uid, ghpat, token_id=hash_token(novo))
+        # token_id/atualizado NO cofre só quando TODOS os secrets receberam:
+        # com falha parcial, marcar o cofre como "novo" faria a guarda adiar a
+        # próxima tentativa de reparo (env novo × token_id antigo recente).
+        vault = (atualizar_cofare_git(uid, ghpat, token_id=hash_token(novo))
+                 if all(resultados.values()) else False)
     finally:
         if not porta_aberta:
             liberar_lock(_hdr_lock(ghpat), "refresh-threads")
