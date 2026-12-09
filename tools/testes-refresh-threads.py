@@ -280,6 +280,121 @@ with tempfile.TemporaryDirectory() as tdg:
 mod.ler_token_id = lambda pat: (None, None, 200)
 os.environ["THREADS_TOKEN"] = "ANTIGO"
 
+# ============ Cenários explícitos da ordem do dono (09/12) ============
+# Tudo offline (fakes): nunca se arrisca o token REAL nestes caminhos.
+import json as _jc, time as _tc
+json = _jc
+
+# --- C1: cópia local INVALIDADA depois de renovação remota ---
+# Remoto (cron/manual) já gravou T_novo (token_id no cofre, agora há pouco);
+# o env/local ainda tem T_velho. A guarda deve ADIAR sem tocar em nada.
+_td1 = tempfile.mkdtemp()
+_pth1 = pathlib.Path(_td1) / ".threads.json"
+_pth1.write_text(json.dumps({"token": "T-velho-invalidado", "user_id": "777"}),
+                 encoding="utf-8")
+mod.PTH_THREADS_LOCAL = _pth1
+antes = _pth1.read_text(encoding="utf-8")
+_grav = []
+mod.publicar_secret = lambda r, n, v, g: _grav.append((r, n)) or True
+mod.atualizar_cofare_git = lambda u, g, token_id=None: _grav.append(("cofre",)) or True
+mod.renovar = lambda t: _grav.append(("renovou", t)) or ("T-nunca", 200)
+mod.idade_ok = lambda t: True
+mod.provar = lambda t: True
+mod.restante_dias = lambda t: 60.0
+mod.salvar_local = lambda n, u: _grav.append(("local",)) or (True, True)
+os.environ["THREADS_TOKEN"] = "T-velho-invalidado"
+os.environ["THREADS_USER_ID"] = "777"
+_tid_remoto = mod.hash_token("T-novo-remoto")
+mod.ler_token_id = lambda p: (_tid_remoto, 1.0, 200)   # remoto gravou há1h
+rc1c = mod.main([])
+checar("C1: local invalidado + remoto recente → adiada rc0", rc1c == 0, rc1c)
+checar("C1: NADA foi gravado (sem renovar/secret/local/cofre)", _grav == [], _grav)
+checar("C1: cópia local intacta (valor velho não foi sobrescrito)",
+       _pth1.read_text(encoding="utf-8") == antes)
+
+# C1b: mesmo local invalidado, mas remoto antigo (>6h) → tenta renovar e a
+# Meta REJEITA o token morto → run vermelho e, de novo, NADA é gravado.
+_grav.clear()
+mod.ler_token_id = lambda p: (_tid_remoto, 30.0, 200)
+mod.renovar = lambda t: _grav.append(("renovou", t)) or (None, 400)
+rc1b = mod.main([])
+checar("C1b: remoto antigo → tenta renovar; Meta rejeita → rc1", rc1b == 1, rc1b)
+checar("C1b: falha da Meta não grava nada (válida preservada, morta não volta)",
+       not any(isinstance(x, tuple) and x[0] in ("secret", "local", "cofre")
+               for x in _grav)
+       and _pth1.read_text(encoding="utf-8") == antes, _grav)
+# o registro ("renovou", env) é só ENTRADA da chamada; nenhuma SAÍDA (secret/
+# local/cofre) existe — o valor obsoleto jamais chega a ser gravado
+
+# --- C2: job com secret obsoleto "esperando" a trava ---
+# (a) espera real é limitada: com LOCK_ESPERA_S=0 e trava alheia, o job
+#     desiste e falha — nunca fica6h esperando para usar o secret velho.
+_grav.clear()   # só o cenário C2 conta agora
+_lock_estado = {"lock": {"quem": "outro", "expira_em": int(_tc.time() + 9999)},
+                "puts": [], "deletes": []}
+import base64 as _b64c2
+
+
+def _http_c2(url, headers=None, timeout=30):
+    if url == mod.LOCK_URL and _lock_estado["lock"]:
+        return {"content": _b64c2.b64encode(
+            json.dumps(_lock_estado["lock"]).encode()).decode(),
+            "sha": "s-c2"}, 200
+    return {}, 404
+
+
+def _put_c2(url, obj, headers, timeout=30):
+    _lock_estado["puts"].append(True)
+    return 201, {}
+
+
+_http_r, _put_r = mod._http, mod._put_json
+mod._http = _http_c2
+mod._put_json = _put_c2
+os.environ["LOCK_ESPERA_S"] = "0"
+mod.adquirir_lock, mod.liberar_lock = _adq_real, _lib_real
+rc2 = mod.main([])
+checar("C2: trava alheia + espera esgotada → rc1 (job NÃO espera6h)",
+       rc2 == 1, rc2)
+checar("C2: nada gravado no caminho de espera esgotada", _grav == [], _grav)
+mod._http, mod._put_json = _http_r, _put_r
+os.environ.pop("LOCK_ESPERA_S", None)
+
+# (b) env obsoleto com cofre DESATUALIZADO (>6h, janela off): renova — e o
+#     que sai é sempre token NOVO da Meta, nunca o valor obsoleto do env.
+_grav.clear()
+mod.ler_token_id = lambda p: (_tid_remoto, 30.0, 200)
+mod.renovar = lambda t: _grav.append(("renovou",)) or ("T-saiu-da-Meta", 200)
+rc2b = mod.main([])
+checar("C2b: janela off → renova e grava só saída nova da Meta",
+       rc2b == 0 and ("renovou",) in _grav
+       and not any(isinstance(x, tuple) and len(x) == 2 and x[1] == "T-velho-invalidado"
+                   for x in _grav), _grav)
+checar("C2b: contrato timeout5min < TTL600s (job não expira a própria trava)",
+       mod.LOCK_TTL_S == 600 and "timeout-minutes: 5" in
+       (RAIZ / ".github" / "workflows" / "refresh-threads.yml").read_text(encoding="utf-8"))
+
+# --- C3: atualização PARCIAL de secrets (site ok, chat falha) ---
+_grav.clear()
+mod.ler_token_id = lambda p: (None, None, 200)
+mod.renovar = lambda t: ("T-novo-parcial", 200)
+mod.publicar_secret = lambda r, n, v, g: _grav.append((r, n)) or (n != "THREADS_TOKEN" or r != "reboclbrank-max/chat")
+mod.atualizar_cofare_git = lambda u, g, token_id=None: _grav.append(("cofre", token_id)) or True
+rc3 = mod.main([])
+checar("C3: falha parcial → rc1 (run vermelho/alerta)", rc3 == 1, rc3)
+checar("C3: cofre NÃO recebe token_id com falha parcial (reparo não é adiado)",
+       not any(isinstance(x, tuple) and x[0] == "cofre" for x in _grav), _grav)
+checar("C3: os secrets que falharam ficam registrados para o alerta",
+       ("reboclbrank-max/chat", "THREADS_TOKEN") in _grav, _grav)
+
+# restaura fakes de fluxo
+mod.publicar_secret = lambda repo, nome, valor, ghpat: True
+mod.atualizar_cofare_git = lambda uid, pat, token_id=None: True
+mod.renovar = lambda tok: ("NOVOTOKEN" + "y" * 20, 200)
+mod.ler_token_id = lambda pat: (None, None, 200)
+os.environ["THREADS_TOKEN"] = "ANTIGO"
+mod.PTH_THREADS_LOCAL = pathlib.Path("/home/user/tools/.threads.json")
+
 # --- Trava de renovação: concorrência manual × automático (fakes de API) ---
 import base64 as _b64l, json, os, time as _timel
 
@@ -326,6 +441,25 @@ mod._put_json = _fake_put_lock
 mod.urllib.request.urlopen = _fake_urlopen_lock
 os.environ["LOCK_ESPERA_S"] = "0"   # nenhum teste espera de verdade
 _hdr = mod._hdr_lock("ghpat-fake")
+
+# --- C4: TTL da trava expira enquanto o escritor A ainda trabalha ---
+# B toma a trava vencida; A, ao terminar, NÃO consegue liberar (não é dono)
+# e a trava de B permanece intacta.
+_lock_estado["lock"] = {"quem": "escritor-A",
+                        "expira_em": int(_timel.time() - 1)}
+_lock_estado["puts"] = []
+_lock_estado["deletes"] = []
+ok_a = mod.adquirir_lock("escritor-B", _hdr)          # B toma a vencida
+ok_lib = mod.liberar_lock(_hdr, "escritor-A")         # A termina e tenta liberar
+checar("C4: TTL vencido → outro escritor toma a trava", ok_a is True
+       and _lock_estado["lock"]["quem"] == "escritor-B")
+checar("C4: escritor A (dono antigo) NÃO libera a trava de B",
+       ok_lib is False and _lock_estado["deletes"] == [])
+checar("C4: trava de B intacta após a tentativa de A",
+       _lock_estado["lock"]["quem"] == "escritor-B")
+# limpa
+mod.liberar_lock(_hdr, "escritor-B")
+checar("C4: B libera a própria trava no fim", _lock_estado["lock"] is None)
 
 ok = mod.adquirir_lock("refresh-threads", _hdr)
 checar("lock: adquire quando livre", ok is True)
