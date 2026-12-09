@@ -51,9 +51,16 @@ PTH_GHPAT_LOCAL = pathlib.Path("/home/user/tools/.token-github")
 
 
 def _ler_pat_local():
-    """PAT local (600) como fallback fora do runner; nunca é impresso."""
+    """PAT local (600) como fallback fora do runner; nunca é impresso.
+    Auto-reparo: o restore de snapshot do workspace recria arquivos com o
+    modo padrão (644 — medido em09/12, Birth=Modify=11:20); cada leitura
+    devolve o arquivo para600."""
     try:
         if PTH_GHPAT_LOCAL.exists():
+            try:
+                os.chmod(PTH_GHPAT_LOCAL, 0o600)
+            except OSError:
+                pass
             return PTH_GHPAT_LOCAL.read_text(encoding="utf-8").strip()
     except Exception:
         pass

@@ -230,6 +230,14 @@ with _ctx2.redirect_stdout(_b):
     _rc = _vdv.main()
 checar("vigia-do-vigia: sem token → rc1 (não finge saúde)", _rc == 1, _rc)
 
+# --- heartbeat do monitor independente (13/12) ---
+checar("workflow tem passo de heartbeat com a URL só em secret",
+       "secrets.HEALTHCHECKS_PING_URL" in wf and "if: success()" in wf)
+checar("sem URL de ping no repositório (nem hc.company nem http de ping)",
+       "hc.company" not in wf and "healthchecks.io/ping" not in wf)
+checar("heartbeat sem secret só avisa (não derruba o run)",
+       "pendencia do dono" in wf and "nao derruba o run" in wf)
+
 falhas = [i for i, ok in enumerate(resultados) if not ok]
 print(f"\n{len(resultados) - len(falhas)}/{len(resultados)} checks passaram")
 sys.exit(1 if falhas else 0)
