@@ -2379,6 +2379,29 @@
    "hashtags": 1,
    "nota": 0.692,
    "texto": "Você sabia que o mercado da Prancheta funciona com contratos e empréstimos? #prancheta"
+  },
+  {
+   "quando": "2026-12-09T16:21:57Z",
+   "canal": "site",
+   "angulo": "dica_de_jogador",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "perdeu o",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "frase"
+   ],
+   "hashtags": 0,
+   "nota": 0.769,
+   "texto": "Perdeu o meio-campo? Ajuste o time e faça até 5 trocas durante a partida no Prancheta, no navegador e Android."
   }
  ],
  "fatos_de_uma_vez": [
@@ -2567,9 +2590,9 @@
   "medido-youtube-shorts-2026-12-05"
  ],
  "ultimo": {
-  "quando": "2026-12-09T12:04:01Z",
+  "quando": "2026-12-09T16:21:57Z",
   "canal": "site",
-  "angulo": "pergunta_que_ensina",
+  "angulo": "dica_de_jogador",
   "assunto": "prancheta",
   "fatos": [
    "prancheta-trocas",
@@ -2579,15 +2602,15 @@
    "prancheta-acessibilidade",
    "prancheta-guia"
   ],
-  "abertura": "voce sabia",
-  "tipo_abertura": "voce",
+  "abertura": "perdeu o",
+  "tipo_abertura": "frase",
   "esqueleto": [
    "pergunta",
    "frase"
   ],
-  "hashtags": 1,
-  "nota": 0.692,
-  "texto": "Você sabia que o mercado da Prancheta funciona com contratos e empréstimos? #prancheta"
+  "hashtags": 0,
+  "nota": 0.769,
+  "texto": "Perdeu o meio-campo? Ajuste o time e faça até 5 trocas durante a partida no Prancheta, no navegador e Android."
  },
  "publicacoes": [
   {
@@ -3534,6 +3557,17 @@
    "texto": "Você sabia que o mercado da Prancheta funciona com contratos e empréstimos? #prancheta",
    "titulo": "Você sabia que o mercado da Prancheta funciona com contratos e empréstimos?",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-09T16:21:57Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Perdeu o meio-campo? Ajuste o time e faça até 5 trocas durante a partida no Prancheta, no navegador e Android.",
+   "titulo": "Perdeu o meio-campo?",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]

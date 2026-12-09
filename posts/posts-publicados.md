@@ -604,3 +604,6 @@ Fazer Ceifalume sozinho é trocar solidão por código. Quer testar, dar pitaco 
 
 ## 09/12/2026 12:04 UTC
 Você sabia que o mercado da Prancheta funciona com contratos e empréstimos? #prancheta
+
+## 09/12/2026 16:22 UTC
+Perdeu o meio-campo? Ajuste o time e faça até 5 trocas durante a partida no Prancheta, no navegador e Android.
