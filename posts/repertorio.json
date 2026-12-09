@@ -2402,6 +2402,32 @@
    "hashtags": 0,
    "nota": 0.769,
    "texto": "Perdeu o meio-campo? Ajuste o time e faça até 5 trocas durante a partida no Prancheta, no navegador e Android."
+  },
+  {
+   "quando": "2026-12-09T20:21:28Z",
+   "canal": "site",
+   "angulo": "convite_a_testar",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-offline",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "procurando testadores",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "pergunta",
+    "frase"
+   ],
+   "hashtags": 0,
+   "nota": 0.846,
+   "texto": "Procurando testadores pro Prancheta (navegador/Android). Vai checar escalas de texto (16, 18...), UI e reportar bugs. Topa ajudar a lapidar o jogo? Manda DM!"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2590,27 +2616,30 @@
   "medido-youtube-shorts-2026-12-05"
  ],
  "ultimo": {
-  "quando": "2026-12-09T16:21:57Z",
+  "quando": "2026-12-09T20:21:28Z",
   "canal": "site",
-  "angulo": "dica_de_jogador",
+  "angulo": "convite_a_testar",
   "assunto": "prancheta",
   "fatos": [
    "prancheta-trocas",
    "prancheta-narracao",
    "prancheta-divisoes",
    "prancheta-mercado",
+   "prancheta-offline",
    "prancheta-acessibilidade",
    "prancheta-guia"
   ],
-  "abertura": "perdeu o",
+  "abertura": "procurando testadores",
   "tipo_abertura": "frase",
   "esqueleto": [
+   "frase",
+   "frase",
    "pergunta",
    "frase"
   ],
   "hashtags": 0,
-  "nota": 0.769,
-  "texto": "Perdeu o meio-campo? Ajuste o time e faça até 5 trocas durante a partida no Prancheta, no navegador e Android."
+  "nota": 0.846,
+  "texto": "Procurando testadores pro Prancheta (navegador/Android). Vai checar escalas de texto (16, 18...), UI e reportar bugs. Topa ajudar a lapidar o jogo? Manda DM!"
  },
  "publicacoes": [
   {
@@ -3568,6 +3597,17 @@
    "texto": "Perdeu o meio-campo? Ajuste o time e faça até 5 trocas durante a partida no Prancheta, no navegador e Android.",
    "titulo": "Perdeu o meio-campo?",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-09T20:21:28Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Procurando testadores pro Prancheta (navegador/Android). Vai checar escalas de texto (16, 18...), UI e reportar bugs. Topa ajudar a lapidar o jogo? Manda DM!",
+   "titulo": "Procurando testadores pro Prancheta (navegador/Android).",
+   "nota": 0.846,
    "tipo": "publicacao"
   }
  ]

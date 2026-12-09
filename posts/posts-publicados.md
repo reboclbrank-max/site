@@ -607,3 +607,6 @@ Você sabia que o mercado da Prancheta funciona com contratos e empréstimos? #p
 
 ## 09/12/2026 16:22 UTC
 Perdeu o meio-campo? Ajuste o time e faça até 5 trocas durante a partida no Prancheta, no navegador e Android.
+
+## 09/12/2026 20:21 UTC
+Procurando testadores pro Prancheta (navegador/Android). Vai checar escalas de texto (16, 18...), UI e reportar bugs. Topa ajudar a lapidar o jogo? Manda DM!
