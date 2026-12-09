@@ -1,6 +1,25 @@
 {
  "publicados": [
   {
+   "id": "XT7SfGRj0Kg",
+   "url": "https://youtu.be/XT7SfGRj0Kg",
+   "slug": "ceifalume-gameplay",
+   "titulo": "APK do CEIFALUME tem79 MB e instala fora da Play Store",
+   "descricao": "O instalador do Ceifalume pesa79 MB e roda direto no Android sem passar pela loja. Não há cadastro nem login: o jogo começa assim que o arquivo abre.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.",
+   "descricao_completa": false,
+   "angulo": "novo-apk",
+   "fato": "ceifalume-apk",
+   "numeros": {
+    "plantadas": 16,
+    "colhidas": 8,
+    "toques": 934,
+    "minutos": 2,
+    "toques_por_minuto": 467
+   },
+   "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
+   "quando": "2026-12-09T18:21:51Z"
+  },
+  {
    "id": "fXaPJ-QDMt8",
    "url": "https://youtu.be/fXaPJ-QDMt8",
    "slug": "ceifalume-gameplay",

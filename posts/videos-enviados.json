@@ -2,6 +2,13 @@
  "_o_que_e": "impressão sha256 de cada vídeo já enviado ao YouTube — é isto que impede o mesmo vídeo de subir duas vezes",
  "enviados": [
   {
+   "sha256": "ea0fdfc9c81d73dca27937a64322b5ffe661afdd31fdad02fd562dbf2827124a",
+   "slug": "ceifalume-gameplay",
+   "id": "XT7SfGRj0Kg",
+   "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
+   "quando": "2026-12-09T18:21:51Z"
+  },
+  {
    "sha256": "54f33d49e0caf04948a0af7e6b9afc33ea44d1fe73fe93d7e63fcec2ab98883c",
    "slug": "ceifalume-gameplay",
    "id": "fXaPJ-QDMt8",
