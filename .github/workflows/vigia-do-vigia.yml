@@ -1,0 +1,49 @@
+name: Vigia do vigia (o cron executa?)
+# Ponto2 da ordem (10/12): o e-mail de falha do GitHub NÃO detecta um cron
+# que nunca executou (só há e-mail de run que existiu e falhou). Este
+# workflow tem cron PRÓPRIO e checa a idade da última execução COMPLETA do
+# vigia-renovacao.yml (>48h ou nunca executou → alerta ntfy + run vermelho).
+# Limitação: ambos os crons vivem no GitHub (falha de plataforma esconde
+# os dois) e aceite ntfy ≠ recebimento comprovado.
+on:
+  schedule:
+    - cron: '45 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vigia-do-vigia
+  cancel-in-progress: false
+
+jobs:
+  confere:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Confere se o vigia executou nas últimas 48h
+        id: confere
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/vigia-do-vigia.py
+      - name: Alerta ntfy se o vigia está ausente
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then
+            echo "ntfy: sem topico (so run vermelho)"
+            exit 0
+          fi
+          codigo=$(curl -s -o /dev/null -w '%{http_code}' \
+            -H 'Title: site vigia-do-vigia: cron do vigia ausente' \
+            -d "run $RUN_ID — vigia-renovacao sem execucao completa ha mais de 48h (ou nunca); aceite HTTP nao prova recebimento" \
+            "https://ntfy.sh/$NTFY_TOPIC")
+          echo "ntfy aceitou (envio): HTTP $codigo — recebimento no dispositivo nao e comprovavel"
+          [ "$codigo" = "200" ] || [ "$codigo" = "201" ]

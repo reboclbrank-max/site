@@ -211,6 +211,25 @@ checar("workflow: envelope avisa que NÃO confirma ausência nem recebimento",
 checar("workflow: envelope imprime aceite × recebimento não comprovado",
        "recebimento no dispositivo nao e comprovavel" in wf)
 
+# --- vigia-do-vigia (ponto2: cron que NUNCA executa;10/12) ---
+import importlib.util as _ilu2
+_wf2 = (RAIZ / ".github" / "workflows" / "vigia-do-vigia.yml").read_text(encoding="utf-8")
+checar("vigia-do-vigia: existe workflow próprio (cron independente)",
+       "name: Vigia do vigia" in _wf2 and "cron: '45 13 * * *'" in _wf2)
+checar("vigia-do-vigia: lê execuções COMPLETAS do vigia",
+       "status=completed" in (RAIZ / "tools" / "vigia-do-vigia.py").read_text(encoding="utf-8"))
+checar("vigia-do-vigia: alerta ntfy com redação de aceite≠recebimento",
+       "aceite HTTP nao prova recebimento" in _wf2)
+_spec2 = _ilu2.spec_from_file_location("vdv", RAIZ / "tools" / "vigia-do-vigia.py")
+_vdv = _ilu2.module_from_spec(_spec2)
+_spec2.loader.exec_module(_vdv)
+import io as _io2, contextlib as _ctx2, os as _os2
+_os2.environ.pop("GITHUB_TOKEN", None)
+_b = _io2.StringIO()
+with _ctx2.redirect_stdout(_b):
+    _rc = _vdv.main()
+checar("vigia-do-vigia: sem token → rc1 (não finge saúde)", _rc == 1, _rc)
+
 falhas = [i for i, ok in enumerate(resultados) if not ok]
 print(f"\n{len(resultados) - len(falhas)}/{len(resultados)} checks passaram")
 sys.exit(1 if falhas else 0)
