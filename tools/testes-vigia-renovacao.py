@@ -157,6 +157,40 @@ aceou, code = mod.publicar_ntfy("", "t", "m")
 checar("sem tópico → nada enviado (aceou False, HTTP0)",
        aceou is False and code == 0)
 
+# --- flag do envelope + proteção contra exceção (ponto5, ordem09/12) ---
+import os as _os_v, tempfile as _tf_v
+
+_td_v = _tf_v.mkdtemp()
+_saida_v = _os_v.path.join(_td_v, "github_output")
+_os_v.environ["GITHUB_OUTPUT"] = _saida_v
+mod._publicar_flag(True)
+mod._publicar_flag(False)
+_flag = open(_saida_v, encoding="utf-8").read()
+checar("flag publicou= escrita no GITHUB_OUTPUT (true e false)",
+       "publicou=true" in _flag and "publicou=false" in _flag, _flag)
+_os_v.environ.pop("GITHUB_OUTPUT", None)
+
+# exceção dentro do main → protegida publica "COM ERRO" e sai1 (não morre em silêncio)
+_publicar_real = mod.publicar_ntfy
+_main_real = mod.main
+_ntfy_cap = []
+mod.publicar_ntfy = lambda t, ti, m: _ntfy_cap.append(ti) or (True, 200)
+def _explode(*a, **k):
+    raise RuntimeError("falha simulada do vigia")
+mod.main = _explode
+_os_v.environ["GITHUB_OUTPUT"] = _saida_v
+open(_saida_v, "w").close()
+rcp = mod.protegida()
+checar("exceção → protegida sai1 (run vermelho)", rcp == 1, rcp)
+checar("exceção → alerta publicado com aviso de NÃO confirma ausência",
+       any("COM ERRO" in t for t in _ntfy_cap), _ntfy_cap)
+_flag2 = open(_saida_v, encoding="utf-8").read()
+checar("exceção → flag publicou=true (envelope não duplica)",
+       "publicou=true" in _flag2, _flag2)
+mod.main = _main_real
+mod.publicar_ntfy = _publicar_real
+_os_v.environ.pop("GITHUB_OUTPUT", None)
+
 # --- contrato do workflow ---
 wf = (RAIZ / ".github" / "workflows" / "vigia-renovacao.yml").read_text(encoding="utf-8")
 checar("workflow existe com cron diário", "cron: '47 6 * * *'" in wf)
@@ -164,9 +198,18 @@ checar("workflow aceita dispatch com simular_ausencia",
        "workflow_dispatch" in wf and "simular_ausencia" in wf)
 checar("workflow pede permissions actions: read", "actions: read" in wf)
 checar("workflow não tem segredo em texto claro",
-       "ntfy.sh" not in wf and "ghp_" not in wf)
+       "ghp_" not in wf and "EAA" not in wf and "THAA" not in wf
+       and "ntfy.sh/$NTFY_TOPIC" in wf)
 checar("workflow chama o script vigia", "tools/vigia-renovacao.py" in wf)
 checar("workflow registra RUN_ID (rastreio do alerta)", "RUN_ID" in wf)
+checar("workflow: passo do script tem id (vigia) para o envelope",
+       "id: vigia" in wf)
+checar("workflow: envelope if: failure() SÓ quando o script não publicou",
+       "if: failure() && steps.vigia.outputs.publicou != 'true'" in wf)
+checar("workflow: envelope avisa que NÃO confirma ausência nem recebimento",
+       "NAO confirma ausencia" in wf)
+checar("workflow: envelope imprime aceite × recebimento não comprovado",
+       "recebimento no dispositivo nao e comprovavel" in wf)
 
 falhas = [i for i, ok in enumerate(resultados) if not ok]
 print(f"\n{len(resultados) - len(falhas)}/{len(resultados)} checks passaram")

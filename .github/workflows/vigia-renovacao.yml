@@ -32,6 +32,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Calcula as idades e alerta se ausência prolongada
+        id: vigia
         env:
           GITHUB_TOKEN: ${{ github.token }}
           GHPAT: ${{ secrets.GHPAT }}
@@ -39,3 +40,22 @@ jobs:
           RUN_ID: ${{ github.run_id }}
           SIMULAR_AUSENCIA: ${{ inputs.simular_ausencia && 'true' || 'false' }}
         run: python3 tools/vigia-renovacao.py
+      # Envelope: cobre falhas ANTES/depois do script em si (checkout, setup,
+      # timeout) — mas SÓ se o script ainda não publicou (flag publicou=true),
+      # para não duplicar. Este aviso NÃO confirma ausência nem recebimento.
+      - name: Alerta ntfy se o próprio vigia não completou
+        if: failure() && steps.vigia.outputs.publicou != 'true'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then
+            echo "ntfy: sem topico (so run vermelho)"
+            exit 0
+          fi
+          codigo=$(curl -s -o /dev/null -w '%{http_code}' \
+            -H 'Title: site vigia-renovacao NAO completou' \
+            -d "run $RUN_ID — o vigia falhou antes de publicar; isto NAO confirma ausencia de renovacao nem recebimento" \
+            "https://ntfy.sh/$NTFY_TOPIC")
+          echo "ntfy aceitou (envio): HTTP $codigo — recebimento no dispositivo nao e comprovavel"
+          [ "$codigo" = "200" ] || [ "$codigo" = "201" ]

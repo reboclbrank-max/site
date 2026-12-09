@@ -96,7 +96,8 @@ def idade_horas(iso_utc):
 
 def publicar_ntfy(topico, titulo, mensagem):
     """POST no ntfy; devolve (aceou_bool, http_status).
-    Aceite != recebimento comprovado no dispositivo (limitação)."""
+    ACEITE do servidor (200/201) ≠ recebimento comprovado no dispositivo —
+    esta limitação é sempre impressa junto."""
     if not topico:
         return False, 0
     req = urllib.request.Request(
@@ -110,6 +111,18 @@ def publicar_ntfy(topico, titulo, mensagem):
         return e.code in (200, 201), e.code
     except Exception:
         return False, 0
+
+
+def _publicar_flag(aceou):
+    """Marca no GITHUB_OUTPUT que este run JÁ publicou no ntfy — o passo de
+    envelope do workflow (if: failure) usa isso para NÃO duplicar o alerta."""
+    destino = os.environ.get("GITHUB_OUTPUT")
+    if destino:
+        try:
+            with open(destino, "a", encoding="utf-8") as f:
+                f.write("publicou=%s\n" % ("true" if aceou else "false"))
+        except Exception:
+            pass
 
 
 def main():
@@ -140,6 +153,7 @@ def main():
             "os sinais (A=%s, B=%s); isto NÃO é ausência de renovação" % (st_a, st_b))
         print("vigia ntfy aceitou:", aceou, "| HTTP:", code)
         print("vigia recebimento no dispositivo: não comprovável (limitação do canal)")
+        _publicar_flag(aceou)
         return 1
 
     ausente = (simular or run_h is None or run_h > LIMITE_RUN_H
@@ -158,11 +172,32 @@ def main():
         + (" [SIMULAÇÃO de teste]" if simular else ""))
     print("vigia ntfy aceitou:", aceou, "| HTTP:", code)
     print("vigia recebimento no dispositivo: não comprovável (limitação do canal)")
+    _publicar_flag(aceou)
     if not aceou:
         print("vigia: False | motivo: envio ntfy recusado")
         return 1
     return 1  # ausência = run vermelho (alerta duplo: ntfy + run)
 
 
+def protegida():
+    """Exceção não tratada NÃO pode morrer em silêncio: publica "com ERRO"
+    (dizendo que NÃO confirma ausência) e sai1. O flag publicou= impede o
+    envelope do workflow de duplicar."""
+    try:
+        return main()
+    except Exception as e:  # noqa: BLE001 — qualquer erro vira alerta
+        print("vigia: excecao nao tratada:", type(e).__name__,
+              str(e)[:120])
+        aceou, code = publicar_ntfy(
+            os.environ.get("NTFY_TOPIC", ""),
+            "site vigia-renovacao COM ERRO",
+            "o vigia NAO completou (excecao) — isto NAO confirma ausencia "
+            "de renovacao nem recebimento de nada")
+        print("vigia ntfy aceitou:", aceou, "| HTTP:", code)
+        print("vigia recebimento no dispositivo: não comprovável (limitação do canal)")
+        _publicar_flag(aceou)
+        return 1
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(protegida())
