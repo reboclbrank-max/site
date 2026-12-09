@@ -2059,6 +2059,15 @@
    "quando": "2026-12-09",
    "validade_dias": 7,
    "repetivel": false
+  },
+  {
+   "id": "video-XT7SfGRj0Kg",
+   "assunto": "casa",
+   "classe": "canal",
+   "afirmacao": "o canal da casa publicou o vídeo \"APK do CEIFALUME tem79 MB e instala fora da Play Store\"",
+   "origem": "posts/youtube-publicados.json",
+   "quando": "2026-12-09",
+   "usa_uma_vez": true
   }
  ]
 }
