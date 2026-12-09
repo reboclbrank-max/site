@@ -3,12 +3,12 @@
   {
    "meta": "Instagram: publicações",
    "alvo": 30,
-   "observado": 345,
+   "observado": 359,
    "falta": 0,
    "status": "ATINGIDO",
    "fonte": "graph.instagram.com",
    "partida": 2,
-   "delta": 343,
+   "delta": 357,
    "por_dia": null
   },
   {
@@ -23,24 +23,19 @@
    "por_dia": null,
    "ritmo_medido": 0.0,
    "no_prazo": false,
-   "dias_sem_ritmo": 56,
-   "motivo": "56 dias sem mover um número (ritmo 0,0/dia): prazo sem ritmo é encenação — a meta continua medida, sem data para cumprir"
+   "dias_sem_ritmo": 57,
+   "motivo": "57 dias sem mover um número (ritmo 0,0/dia): prazo sem ritmo é encenação — a meta continua medida, sem data para cumprir"
   },
   {
    "meta": "Bluesky: seguidores",
    "alvo": 50,
-   "observado": 30,
-   "falta": 20,
-   "status": "RENOVADA",
+   "observado": null,
+   "falta": null,
+   "status": "SEM_LEITURA",
    "fonte": "API pública do Bluesky",
    "partida": 13,
-   "delta": 17,
-   "por_dia": null,
-   "ritmo_medido": 0.304,
-   "previsao_dias": 66,
-   "prazo_estimado": "2027-02-12",
-   "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.304/dia): prazo renovado para a data que o ritmo entrega (2027-02-12)"
+   "delta": null,
+   "por_dia": null
   },
   {
    "meta": "YouTube: inscritos",
@@ -54,9 +49,9 @@
    "por_dia": null,
    "ritmo_medido": 0.018,
    "previsao_dias": 834,
-   "prazo_estimado": "2029-03-21",
+   "prazo_estimado": "2029-03-22",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.018/dia): prazo renovado para a data que o ritmo entrega (2029-03-21)"
+   "motivo": "não fecha no prazo no ritmo medido (0.018/dia): prazo renovado para a data que o ritmo entrega (2029-03-22)"
   },
   {
    "meta": "YouTube: shorts",
@@ -79,11 +74,11 @@
    "partida": 44,
    "delta": 10,
    "por_dia": null,
-   "ritmo_medido": 0.179,
-   "previsao_dias": 257,
-   "prazo_estimado": "2027-08-22",
+   "ritmo_medido": 0.175,
+   "previsao_dias": 263,
+   "prazo_estimado": "2027-08-29",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.179/dia): prazo renovado para a data que o ritmo entrega (2027-08-22)"
+   "motivo": "não fecha no prazo no ritmo medido (0.175/dia): prazo renovado para a data que o ritmo entrega (2027-08-29)"
   },
   {
    "meta": "itch: seguidores (aposentada)",
@@ -111,11 +106,11 @@
   }
  ],
  "placar_contexto": {
-  "dias_restantes": -26,
+  "dias_restantes": -27,
   "prazo": "2026-11-12",
-  "dias_decorridos": 56,
-  "metas_com_leitura": 7,
-  "metas_sem_leitura": 0,
+  "dias_decorridos": 57,
+  "metas_com_leitura": 6,
+  "metas_sem_leitura": 1,
   "metas_aposentadas": 1
  }
 }

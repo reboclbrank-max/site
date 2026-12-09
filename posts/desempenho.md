@@ -2,6 +2,27 @@
 
 > Medição pública e automática do que a casa publica e do que volta. `NAO_OBSERVAVEL` é ausência de leitura, **não** zero. Números aqui não provam entrega, alcance, download, conversão ou satisfação — mostram só o que a API pública devolveu.
 
+## 09/12/2026
+
+> Medição pública em 2026-12-09T12:20Z · fonte: API pública do Bluesky (sem token). Descreve o que foi visto; não atribui causa e não é prova de entrega.
+
+- fonte indisponível: perfil=HTTPError feed=HTTPError
+- **bsky_seguidores=NAO_OBSERVAVEL · posts_proprios=NAO_OBSERVAVEL · eng_medio=NAO_OBSERVAVEL · interacao=NAO_OBSERVAVEL · feed=NAO_OBSERVAVEL(HTTPError)**
+
+| tipo | posts | engajamento médio | melhor | sem engajamento |
+|---|---|---|---|---|
+
+**Instagram (0 seguidores · 359 posts):** IMAGE n=30 média=0.0 zero=30
+
+**itch.io:** 54 download(s) e 238 visita(s) em 1/1 conta(s). Ceifalume: 43 · Prancheta: 11
+
+**YouTube:** 25 inscrito(s) · 199 vídeo(s) · 5635 visualizaç(ões) · shorts=13 de 100 conferido(s)
+**YouTube — o que o canal publica:** dos 100 vídeos lidos, **37 são dos jogos da casa** (412 views, média 11.1) e **63 são de outros jogos** (2226 views, média 35.3) — os da casa são 15.6% das visualizações.
+Melhores da casa: "Ceifalume: a horta acordou à noite 🌙 jog" (230) · "PRANCHETA — simulador de gestão de futeb" (35) · "Desenhe a prancheta e decida a partida —" (25)
+
+**Conversa:** NAO_OBSERVAVEL (None)
+
+
 ## 08/12/2026
 
 > Medição pública em 2026-12-08T12:20Z · fonte: API pública do Bluesky (sem token). Descreve o que foi visto; não atribui causa e não é prova de entrega.
