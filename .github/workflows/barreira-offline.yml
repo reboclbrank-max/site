@@ -31,4 +31,5 @@ jobs:
             tools/testes-medir-adesao.py \
             tools/testes-chamar-video.py \
             tools/testes-cena.py \
-            tools/testes-capa.py
+            tools/testes-capa.py \
+            tools/testes-pat-novo.py

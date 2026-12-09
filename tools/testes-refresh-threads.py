@@ -22,8 +22,10 @@ spec.loader.exec_module(mod)
 # Trava: nos testes de fluxo do main ela é stubada (sem rede, sem esperas);
 # os testes de lock próprios (seção "Trava de renovação") restauram a real.
 _adq_real, _lib_real = mod.adquirir_lock, mod.liberar_lock
+_mt_real = mod.minha_trava
 mod.adquirir_lock = lambda *a, **k: True
 mod.liberar_lock = lambda *a, **k: True
+mod.minha_trava = lambda *a, **k: True  # sem trava no fluxo stubado
 mod._ler_pat_local = lambda: ""  # o PAT real do dono nunca entra nos testes
 # Guarda anti-obsolescência: por padrão "sem token_id no cofre" (fail-open),
 # para que os testes de fluxo não dependam de rede; casos dedicados abaixo.
@@ -399,6 +401,7 @@ mod.PTH_THREADS_LOCAL = pathlib.Path("/home/user/tools/.threads.json")
 import base64 as _b64l, json, os, time as _timel
 
 mod.adquirir_lock, mod.liberar_lock = _adq_real, _lib_real
+mod.minha_trava = _mt_real  # seção de trava: checagem real com os fakes abaixo
 _lock_estado = {"lock": None, "puts": [], "deletes": []}
 _http_real, _put_real = mod._http, mod._put_json
 _urlopen_real = mod.urllib.request.urlopen
@@ -495,9 +498,77 @@ checar("lock: --adquirir-lock só adquire (rc0)",
 checar("lock: --liberar-lock libera",
        mod.main(["--liberar-lock"]) == 0 and _lock_estado["lock"] is None)
 
+# --- C5: escrita tardia — a trava vence DURANTE a renovação (ordem10/12) ---
+# Prova a proteção contra ESCRITA (secrets/metadados), não só contra
+# liberação indevida: processo vencido não grava nada.
+_lock_estado["lock"] = None   # main adquire sozinho (fluxo real)
+os.environ["GHPAT"] = "ghp_falso"
+_vistos5 = {"secrets": [], "cofare": 0, "local": 0}
+_idade_r, _ren_r, _prov_r = mod.idade_ok, mod.renovar, mod.provar
+_sal_r, _pub_r, _cof_r = (mod.salvar_local, mod.publicar_secret,
+                          mod.atualizar_cofare_git)
+mod.idade_ok = lambda t: True
+
+
+def _ren_c5(t):
+    # Meta lenta: enquanto renova, a trava expira e B assume
+    _lock_estado["lock"] = {"quem": "escritor-B",
+                            "expira_em": int(_timel.time()) + 300}
+    return "t-novo", 200
+
+
+mod.renovar = _ren_c5
+mod.provar = lambda t: True
+mod.restante_dias = lambda t: 60.0
+mod.salvar_local = (lambda n, u: _vistos5.__setitem__(
+    "local", _vistos5["local"] + 1) or (True, True))
+mod.publicar_secret = (lambda r, n, v, g: _vistos5["secrets"].append(
+    f"{r}/{n}") or True)
+mod.atualizar_cofare_git = (lambda u, p, token_id=None: _vistos5.__setitem__(
+    "cofare", _vistos5["cofare"] + 1) or True)
+rc5 = mod.main([])
+checar("C5: trava perdida durante a renovação → rc1", rc5 == 1, rc5)
+checar("C5: NENHUM secret gravado (escrita tardia bloqueada)",
+       _vistos5["secrets"] == [], _vistos5)
+checar("C5: NENHUM metadado no cofre (token_id não escrito)",
+       _vistos5["cofare"] == 0, _vistos5)
+checar("C5: cópia local também não escrita", _vistos5["local"] == 0, _vistos5)
+checar("C5: trava de B intacta (A não liberou nem sobrescreveu)",
+       bool(_lock_estado["lock"]) and _lock_estado["lock"]["quem"] == "escritor-B")
+
+# C5b: a trava vence ENTRE secrets e cofre → secrets saem, cofre NÃO
+mod.liberar_lock(_hdr, "escritor-B")
+_lock_estado["lock"] = None   # main adquire sozinho de novo
+_vistos5b = {"secrets": [], "cofare": 0}
+
+
+def _pub_c5b(r, n, v, g):
+    _vistos5b["secrets"].append(f"{r}/{n}")
+    # a trava vence logo após o primeiro secret
+    _lock_estado["lock"] = {"quem": "escritor-B",
+                            "expira_em": int(_timel.time()) + 300}
+    return True
+
+
+mod.renovar = lambda t: ("t-novo", 200)
+mod.publicar_secret = _pub_c5b
+mod.atualizar_cofare_git = (lambda u, p, token_id=None: _vistos5b.__setitem__(
+    "cofare", 1) or True)
+rc5b = mod.main([])
+checar("C5b: cofre bloqueado quando a trava vence entre secrets e cofre",
+       rc5b == 1 and _vistos5b["cofare"] == 0, (rc5b, _vistos5b))
+checar("C5b: os3 secrets já escritos ficam registrados (reparo vem depois)",
+       len(_vistos5b["secrets"]) == len(mod.DESTINOS) == 3, _vistos5b)
+# restaura: trava e funções (a seção seguinte re-patcha o que precisa)
+mod.liberar_lock(_hdr, "escritor-B")
+_lock_estado["lock"] = None
+mod.idade_ok, mod.renovar, mod.provar = _idade_r, _ren_r, _prov_r
+mod.salvar_local, mod.publicar_secret, mod.atualizar_cofare_git = _sal_r, _pub_r, _cof_r
+
 # --- recuperação da cópia local: sem env, token vem do arquivo local ---
 mod.adquirir_lock = lambda *a, **k: True   # fluxo do main sem rede real
 mod.liberar_lock = lambda *a, **k: True
+mod.minha_trava = lambda *a, **k: True
 _td = tempfile.mkdtemp()
 _pth_local = pathlib.Path(_td) / ".threads.json"
 _pth_local.write_text(json.dumps(
@@ -528,6 +599,7 @@ os.environ["GHPAT"] = "ghp_falso"
 mod._http, mod._put_json = _http_real, _put_real
 mod.urllib.request.urlopen = _urlopen_real
 mod.adquirir_lock, mod.liberar_lock = _adq_real, _lib_real
+mod.minha_trava = _mt_real
 os.environ.pop("LOCK_ESPERA_S", None)
 
 # --- workflow agendado + alerta ---

@@ -322,6 +322,19 @@ def adquirir_lock(quem, hdr, espera_s=180):
         time.sleep(5)
 
 
+def minha_trava(hdr, quem):
+    """True só se a trava atual é MINHA e ainda não expirou. Chamado
+    IMEDIATAMENTE antes de cada escrita crítica: se a trava venceu (ou
+    outro escritor assumiu) DURANTE a renovação lenta, este processo está
+    vencido e NÃO pode mais gravar — escrita tardia é bloqueada aqui."""
+    atual, _sha = _lock_ler(hdr)
+    if not atual:
+        return False
+    import time as _t
+    return (atual.get("quem") == quem
+            and float(atual.get("expira_em") or 0) > _t.time())
+
+
 def liberar_lock(hdr, quem):
     """Libera só o lock de QUEM é o dono atual (DELETE com sha)."""
     import json as _j
@@ -433,6 +446,14 @@ def main(argv=None):
             print(f"threads renovacao: False | http={st} | token ainda vale: {vivo}")
             return 1
 
+        # Escrita tardia: se a trava expirou/outro assumiu DURANTE a renovação
+        # (Meta lenta), este processo está vencido — NÃO grava secrets nem
+        # metadados; o escritor novo é quem propaga.
+        if not minha_trava(_hdr_lock(ghpat), "refresh-threads"):
+            print("threads escrita: abortada — trava perdida/expirada após "
+                  "renovação (escrita tardia bloqueada; nada foi gravado)")
+            return 1
+
         resultados = {}
         for repo, nome in DESTINOS:
             resultados[f"{repo.split('/')[-1]}/{nome}"] = publicar_secret(repo, nome, novo, ghpat)
@@ -441,6 +462,10 @@ def main(argv=None):
         # token_id/atualizado NO cofre só quando TODOS os secrets receberam:
         # com falha parcial, marcar o cofre como "novo" faria a guarda adiar a
         # próxima tentativa de reparo (env novo × token_id antigo recente).
+        if not minha_trava(_hdr_lock(ghpat), "refresh-threads"):
+            print("threads cofre: abortado — trava perdida/expirada entre "
+                  "secrets e cofre (escrita tardia de metadados bloqueada)")
+            return 1
         vault = (atualizar_cofare_git(uid, ghpat, token_id=hash_token(novo))
                  if all(resultados.values()) else False)
     finally:
