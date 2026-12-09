@@ -2039,6 +2039,26 @@
    "quando": "2026-12-09",
    "validade_dias": 7,
    "repetivel": false
+  },
+  {
+   "id": "medido-itch-downloads-2026-12-09",
+   "assunto": "ceifalume",
+   "classe": "numero",
+   "afirmacao": "itch — downloads: 54 hoje, medido pela própria casa em 09/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-09",
+   "validade_dias": 7,
+   "repetivel": false
+  },
+  {
+   "id": "medido-itch-visitas-2026-12-09",
+   "assunto": "ceifalume",
+   "classe": "numero",
+   "afirmacao": "itch — visitas: 238 hoje, medido pela própria casa em 09/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-09",
+   "validade_dias": 7,
+   "repetivel": false
   }
  ]
 }
