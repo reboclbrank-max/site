@@ -601,3 +601,6 @@ Sem versões diferentes para navegador e Android: o Prancheta roda nos dois, com
 
 ## 08/12/2026 20:41 UTC
 Fazer Ceifalume sozinho é trocar solidão por código. Quer testar, dar pitaco ou só ver o caos? Entra no Discord da casa. #gamedevbr #godot
+
+## 09/12/2026 12:04 UTC
+Você sabia que o mercado da Prancheta funciona com contratos e empréstimos? #prancheta

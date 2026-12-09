@@ -2356,6 +2356,29 @@
    "hashtags": 2,
    "nota": 0.769,
    "texto": "Fazer Ceifalume sozinho é trocar solidão por código. Quer testar, dar pitaco ou só ver o caos? Entra no Discord da casa. #gamedevbr #godot"
+  },
+  {
+   "quando": "2026-12-09T12:04:01Z",
+   "canal": "site",
+   "angulo": "pergunta_que_ensina",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "voce sabia",
+   "tipo_abertura": "voce",
+   "esqueleto": [
+    "pergunta",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.692,
+   "texto": "Você sabia que o mercado da Prancheta funciona com contratos e empréstimos? #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2544,25 +2567,27 @@
   "medido-youtube-shorts-2026-12-05"
  ],
  "ultimo": {
-  "quando": "2026-12-08T20:41:08Z",
+  "quando": "2026-12-09T12:04:01Z",
   "canal": "site",
-  "angulo": "ponte_de_canal",
-  "assunto": "oficio",
+  "angulo": "pergunta_que_ensina",
+  "assunto": "prancheta",
   "fatos": [
-   "oficio-devlog",
-   "oficio-discord"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-acessibilidade",
+   "prancheta-guia"
   ],
-  "abertura": "fazer ceifalume",
-  "tipo_abertura": "frase",
+  "abertura": "voce sabia",
+  "tipo_abertura": "voce",
   "esqueleto": [
-   "frase",
    "pergunta",
-   "frase",
    "frase"
   ],
-  "hashtags": 2,
-  "nota": 0.769,
-  "texto": "Fazer Ceifalume sozinho é trocar solidão por código. Quer testar, dar pitaco ou só ver o caos? Entra no Discord da casa. #gamedevbr #godot"
+  "hashtags": 1,
+  "nota": 0.692,
+  "texto": "Você sabia que o mercado da Prancheta funciona com contratos e empréstimos? #prancheta"
  },
  "publicacoes": [
   {
@@ -3498,6 +3523,17 @@
    "texto": "Fazer Ceifalume sozinho é trocar solidão por código. Quer testar, dar pitaco ou só ver o caos? Entra no Discord da casa. #gamedevbr #godot",
    "titulo": "Fazer Ceifalume sozinho é trocar solidão por código.",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-09T12:04:01Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Você sabia que o mercado da Prancheta funciona com contratos e empréstimos? #prancheta",
+   "titulo": "Você sabia que o mercado da Prancheta funciona com contratos e empréstimos?",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]
