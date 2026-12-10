@@ -2530,6 +2530,25 @@
    "hashtags": 0,
    "nota": 0.692,
    "texto": "53 downloads hoje no itch (05/12). Ceifalume cresce na madrugada: fazenda idle noturna no navegador e Android."
+  },
+  {
+   "quando": "2026-12-10T21:21:10Z",
+   "canal": "site",
+   "angulo": "marco_com_data",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-versao"
+   ],
+   "abertura": "ceifalume chegou",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.846,
+   "texto": "Ceifalume chegou à versão 0.1 em 17 de setembro de 2026! Fazenda idle noturna para navegador e Android, feita em Godot 4. #ceifalume"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2728,39 +2747,23 @@
   "medido-itch-visitas-2026-12-10"
  ],
  "ultimo": {
-  "quando": "2026-12-10T19:01:29Z",
+  "quando": "2026-12-10T21:21:10Z",
   "canal": "site",
-  "angulo": "numero_medido",
+  "angulo": "marco_com_data",
   "assunto": "ceifalume",
   "fatos": [
-   "medido-bicos",
-   "medido-moedas",
-   "medido-plantadas",
-   "medido-tutorial",
-   "medido-itch-downloads-2026-12-03",
-   "medido-itch-visitas-2026-12-03",
-   "medido-itch-downloads-2026-12-04",
-   "medido-itch-visitas-2026-12-04",
-   "medido-itch-downloads-2026-12-05",
-   "medido-itch-visitas-2026-12-05",
-   "medido-itch-downloads-2026-12-07",
-   "medido-itch-visitas-2026-12-07",
-   "medido-itch-downloads-2026-12-08",
-   "medido-itch-visitas-2026-12-08",
-   "medido-itch-downloads-2026-12-09",
-   "medido-itch-visitas-2026-12-09",
-   "medido-itch-downloads-2026-12-10",
-   "medido-itch-visitas-2026-12-10"
+   "ceifalume-versao"
   ],
-  "abertura": "53 downloads",
+  "abertura": "ceifalume chegou",
   "tipo_abertura": "frase",
   "esqueleto": [
    "frase",
-   "rotulo"
+   "frase",
+   "frase"
   ],
-  "hashtags": 0,
-  "nota": 0.692,
-  "texto": "53 downloads hoje no itch (05/12). Ceifalume cresce na madrugada: fazenda idle noturna no navegador e Android."
+  "hashtags": 1,
+  "nota": 0.846,
+  "texto": "Ceifalume chegou à versão 0.1 em 17 de setembro de 2026! Fazenda idle noturna para navegador e Android, feita em Godot 4. #ceifalume"
  },
  "publicacoes": [
   {
@@ -3773,6 +3776,17 @@
    "texto": "53 downloads hoje no itch (05/12). Ceifalume cresce na madrugada: fazenda idle noturna no navegador e Android.",
    "titulo": "53 downloads hoje no itch (05/12).",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-10T21:21:10Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Ceifalume chegou à versão 0.1 em 17 de setembro de 2026! Fazenda idle noturna para navegador e Android, feita em Godot 4. #ceifalume",
+   "titulo": "Ceifalume chegou à versão 0.1 em 17 de setembro de 2026!",
+   "nota": 0.846,
    "tipo": "publicacao"
   }
  ]
