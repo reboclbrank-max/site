@@ -30,7 +30,7 @@ TENTATIVAS="${TENTATIVAS:-6}"
 : "${GERAR:=}"
 
 # Só estes caminhos podem ser resolvidos automaticamente, porque são SAÍDA de gerador.
-GERADOS='^(marketing\.html|melhorias\.html|publicacoes\.html|posts/publicacoes\.json|docs/PUBLICACOES\.md)$'
+GERADOS='^(marketing\.html|melhorias\.html|publicacoes\.html|posts/publicacoes\.json|docs/PUBLICACOES\.md|O-QUE-ACONTECE\.md)$'
 DIR_SCRIPT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 log() { echo "  [$MOTIVO] $*"; }

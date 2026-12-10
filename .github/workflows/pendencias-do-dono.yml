@@ -86,6 +86,22 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
+      # O RETRATO ENVELHECIA TODO DIA (10/12/2026). `O-QUE-ACONTECE.md` é derivado de
+      # `posts/cadencia.json` e `posts/prancheta-build.json` — os dois reescritos nos passos acima —
+      # mas era regerado só à mão. Medido: o `conferir-tudo` reprovou (run 48541494158,
+      # `testes-o-que-acontece` 51/53) porque o documento dizia "medido em 2026-12-08" e o gerador
+      # já pedia "2026-12-10"; consertar dependia de alguém lembrar. Agora o gerador roda no MESMO
+      # run que mexe no dado, antes do commit: o documento não fica um dia atrás. A verificação do
+      # `conferir-tudo` continua onde está — ela existe para o que este passo NÃO cobre: workflow
+      # editado à mão sem regerar o retrato.
+      - name: Retrato do dia em dia com o que acabou de ser medido
+        run: |
+          set -o pipefail -e
+          python3 tools/o-que-acontece.py
+          # Os 53 contratos do retrato rodam DEPOIS do gerador: eles reprovam um documento errado,
+          # não um documento velho por falta de quem o regere.
+          python3 tools/rodar-contratos-isolados.py tools/testes-o-que-acontece.py
+
       - name: Mede o que falta (leitura pública, sem cookie)
         env:
           PEDIR_AVISO: "1"
@@ -97,7 +113,8 @@ jobs:
           git config user.name "reboclbrank-max"
           git config user.email "reboclbrank@gmail.com"
           git add posts/pendencias-do-dono.json posts/pendencias-do-dono.md \
-                  posts/prancheta-build.json posts/cadencia.json posts/unicidade.json
+                  posts/prancheta-build.json posts/cadencia.json posts/unicidade.json \
+                  O-QUE-ACONTECE.md
           if git diff --cached --quiet; then
             echo "relatório sem mudança"
             exit 0
@@ -107,7 +124,7 @@ jobs:
           # Quem entra no main é tools/entrar-no-main.sh: rebase quando dá, merge com o gerador
           # reescrevendo o arquivo quando os dois lados mexeram no mesmo relatório. O laço de
           # rebase antigo parava em conflito quando o ciclo regerava os mesmos arquivos.
-          GERAR="python3 tools/pendencias-do-dono.py" \
+          GERAR="python3 tools/pendencias-do-dono.py && python3 tools/o-que-acontece.py" \
             bash tools/entrar-no-main.sh "pendências do dono" || {
             echo "::error::o relatório não entrou no main"
             exit 1
