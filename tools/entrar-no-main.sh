@@ -53,6 +53,10 @@ classificar() {
   local s="$1"
   if printf '%s' "$s" | grep -qiE 'GH006|protected branch'; then
     echo "protecao-branch"
+  elif printf '%s' "$s" | grep -qiE 'GH009|PUSH PROTECTION|push cannot contain secrets|secret scanning'; then
+    # O GitHub manda GH013 também neste caso, mas a causa é OUTRA: há credencial no commit. Sem esta
+    # linha o log diria "ruleset/assinatura" e a casa procuraria no lugar errado (10/12/2026).
+    echo "protecao-segredo"
   elif printf '%s' "$s" | grep -qiE 'GH013|repository rule'; then
     echo "regra-repositorio"
   elif printf '%s' "$s" | grep -qiE 'shallow update not allowed'; then
@@ -76,6 +80,7 @@ classificar() {
 mensagem_da_causa() {
   case "$1" in
     protecao-branch)       echo "a proteção de branch do repositório recusou o push (regra do repositório, não corrida)" ;;
+    protecao-segredo)      echo "a proteção de segredo do repositório recusou o push: há credencial no commit — não é corrida, não adianta repetir; a credencial sai do commit e é trocada" ;;
     regra-repositorio)     echo "uma regra de repositório recusou o push (ruleset/assinatura, não corrida)" ;;
     clone-raso)            echo "o clone raso não tem histórico suficiente para este push" ;;
     corrida)               echo "corrida: o main andou entre o fetch e o push" ;;
