@@ -28,7 +28,9 @@ import urllib.request
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-URL_BUTLER = "https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default"
+# A mensagem de "sem butler" aponta para o instalador preso: baixar `LATEST` na mão é o que
+# deixava o binário do CI diferente a cada publicação do itch (ver tools/instalar-butler.py).
+URL_BUTLER = "tools/instalar-butler.py (versão presa, digesto conferido)"
 PALAVRA_CONFIRMACAO = "PUBLICAR"
 
 # Alvo de cada jogo no itch. O que NÃO estiver aqui não é enviado — lista fechada.

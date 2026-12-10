@@ -56,15 +56,20 @@ jobs:
       - name: Barreiras offline (nenhuma toca a rede)
         run: |
           python3 tools/rodar-contratos-isolados.py tools/testes-enviar-itch.py
+          python3 tools/rodar-contratos-isolados.py tools/testes-instalar-butler.py
           python3 tools/rodar-contratos-isolados.py tools/testes-kit-youtube.py
 
-      - name: Instala o butler (ferramenta oficial e gratuita do itch)
+      - name: Instala o butler (versão presa, digesto conferido)
+        # ANTES (medido em 10/12/2026): `curl .../LATEST/...` + `unzip` + `chmod`, sem versão
+        # presa e sem conferir o download. Duas consequências reais: o binário que roda muda
+        # sozinho quando o itch publica versão nova (run irreproduzível) e um download trocado
+        # executaria com a chave do itch no ambiente. AGORA: versão e sha256 presos no
+        # `tools/instalar-butler.py`, conferidos antes de extrair, mais `butler version` + ref.
+        # Divergência = falha fechada, nada instalado, nada executado.
         run: |
-          curl -sSL -o /tmp/butler.zip "https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default"
-          mkdir -p /tmp/butler && unzip -q /tmp/butler.zip -d /tmp/butler
-          chmod +x /tmp/butler/butler
-          /tmp/butler/butler version
-          echo "BUTLER_PATH=/tmp/butler/butler" >> "$GITHUB_ENV"
+          CAMINHO=$(python3 tools/instalar-butler.py --destino /tmp/butler)
+          echo "BUTLER_PATH=$CAMINHO" >> "$GITHUB_ENV"
+          "$CAMINHO" version
 
       # REQUISITO DO DONO: o vídeo de gameplay precisa chegar em quem joga. A página do itch não
       # pode ser editada por servidor (sem API, e o desafio da Cloudflare não passa nem com
