@@ -39,83 +39,80 @@ log() { echo "  [$MOTIVO] $*"; }
 # vezes e escondia a causa (credencial, proteção de branch, rede) — que é o mesmo falso-verde
 # que a rodada 122 caçou no `| tee`.
 #
-# DIAGNÓSTICO SEM VAZAR CREDENCIAL (10/12/2026). O que estava aqui juntava causas diferentes num
-# rótulo só: "concorrência/rejeição" disparava com qualquer stderr que casasse
-# `non-fast-forward|fetch first|rejected`, e `rejected` também aparece em recusa de proteção de
-# branch e de regra de repositório — e o "error: failed to push some refs" que o git imprime em
-# TODA recusa casava igual. Medido no run 48544471873 (10/12 12:20Z): seis recusas seguidas do
-# pulso com o main QUIETO entre 12:20:30 e 12:40 — corrida explica a primeira, não as seis — e não
-# havia como saber o que o servidor tinha respondido, porque o stderr era escondido inteiro.
+# DIAGNÓSTICO POR CATEGORIA, SEM ECO DE stderr (10/12/2026). A primeira versão deste conserto
+# (mesmo dia) classificava a causa e ainda ecoava até 3 linhas do stderr DEPOIS de passar por uma
+# função de redação por padrões. Isso não se sustenta: redação por padrão garante o formato que ela
+# conhece, não o segredo que ninguém previu — e um único caso fora do padrão põe credencial no log
+# público. Medido no run 48544471873 (10/12 12:20Z): seis recusas seguidas do pulso com o main
+# QUIETO entre 12:20:30 e 12:40, e o log dizia só "concorrência/rejeição".
 #
-# Agora: `classificar` separa as causas por evidência, `redigir` tira credencial de URL, token
-# solto e cabeçalho Authorization ANTES de qualquer eco, e o detalhe aparece já limpo e cortado.
-# Stderr bruto continua sem ir para o log.
-#
-# LIMITE DECLARADO: `redigir` reconhece FORMATO de credencial (usuário:senha em URL,
-# `ghp_`/`gho_`/`ghu_`/`ghs_`/`ghr_`, `github_pat_`, `x-access-token:`, `Authorization: ...`,
-# `Bearer ...`, `password=`, `?token=`/`&access_token=`/`api_key=`…). Um segredo colado sem marca
-# nenhuma (um blob base64 solto, por exemplo) NÃO é reconhecido — por isso o eco é limitado a 3
-# linhas de 300 caracteres, e por isso o log nunca recebe o stderr inteiro.
-redigir() {
-  sed -E \
-    -e 's#(https?://)[^/@[:space:]]+@#\1***@#g' \
-    -e 's#(x-access-token:)[^@[:space:]]+#\1***#g' \
-    -e 's#(github_pat_)[A-Za-z0-9_]{8,}#\1***#g' \
-    -e 's#(gh[pousr]_)[A-Za-z0-9]{8,}#\1***#g' \
-    -e 's#(Authorization:[[:space:]]*[A-Za-z]+[[:space:]]+)[^[:space:]]+#\1***#g' \
-    -e 's#(Bearer[[:space:]]+)[A-Za-z0-9._-]{8,}#\1***#g' \
-    -e 's#(password=)[^[:space:]&]+#\1***#g' \
-    -e 's#(^|[?&[:space:]])(access_token|token|api_key|apikey|client_secret|key)=[^&[:space:]]+#\1\2=***#g'
-}
-
-# A ordem importa: o git imprime "failed to push some refs" em toda recusa, então ele NÃO serve
-# para separar corrida de proteção. Cada causa é reconhecida pela marca própria do servidor.
+# Agora o log NUNCA recebe trecho do stderr. `classificar` devolve uma CATEGORIA fechada e
+# `mensagem_da_causa` devolve uma frase PREDEFINIDA para ela. O stderr é lido, comparado e
+# descartado — nada arbitrário sai daqui.
 classificar() {
   local s="$1"
   if printf '%s' "$s" | grep -qiE 'GH006|protected branch'; then
-    echo "proteção de branch (regra do repositório barrou o push)"
+    echo "protecao-branch"
   elif printf '%s' "$s" | grep -qiE 'GH013|repository rule'; then
-    echo "regra de repositório (assine/verifique, ou condição do ruleset)"
+    echo "regra-repositorio"
   elif printf '%s' "$s" | grep -qiE 'shallow update not allowed'; then
-    echo "clone raso (histórico insuficiente para o push)"
+    echo "clone-raso"
   elif printf '%s' "$s" | grep -qiE 'non-fast-forward|fetch first'; then
-    echo "corrida (o main andou entre o fetch e o push)"
+    echo "corrida"
   elif printf '%s' "$s" | grep -qiE 'authentication|permission|denied|403|401|could not read Username|invalid username or password'; then
-    echo "permissão/credencial (o token não pode escrever aqui)"
+    echo "permissao-credencial"
   elif printf '%s' "$s" | grep -qiE '413|pack exceeds|too large|exceeds the maximum'; then
-    echo "tamanho (o pack passou do limite do servidor)"
-  elif printf '%s' "$s" | grep -qiE 'timed out|could not resolve host|connection reset|RPC failed|early EOF|remote end hung up'; then
-    echo "rede/transporte (a conexão caiu no meio)"
+    echo "tamanho"
+  elif printf '%s' "$s" | grep -qiE 'timed out|could not resolve host|failed to connect|could not connect|connection reset|connection refused|RPC failed|early EOF|remote end hung up|network is unreachable'; then
+    echo "rede-transporte"
   elif printf '%s' "$s" | grep -qiE 'remote rejected|push declined'; then
-    echo "recusa do servidor sem marca conhecida"
+    echo "recusa-sem-marca"
   else
-    echo "não classificada"
+    echo "nao-classificada"
   fi
 }
 
-empurrar() {
-  local saida motivo detalhe
-  saida=$(git push -q origin HEAD:main 2>&1) && return 0
-  motivo=$(classificar "$saida")
-  detalhe=$(printf '%s\n' "$saida" \
-    | grep -iE 'remote:|error:|fatal:|rejected|denied' \
-    | head -3 | redigir | cut -c1-300 | tr '\n' ' ')
-  log "push recusado: $motivo"
-  [ -n "$detalhe" ] && log "detalhe (redigido): $detalhe"
-  return 1
+# Frases fechadas. Nenhuma delas é construída com pedaço do stderr: são constantes do arquivo.
+mensagem_da_causa() {
+  case "$1" in
+    protecao-branch)       echo "a proteção de branch do repositório recusou o push (regra do repositório, não corrida)" ;;
+    regra-repositorio)     echo "uma regra de repositório recusou o push (ruleset/assinatura, não corrida)" ;;
+    clone-raso)            echo "o clone raso não tem histórico suficiente para este push" ;;
+    corrida)               echo "corrida: o main andou entre o fetch e o push" ;;
+    permissao-credencial)  echo "permissão/credencial: o token desta execução não pode escrever no main" ;;
+    tamanho)               echo "tamanho: o pacote do push passou do limite do servidor" ;;
+    rede-transporte)       echo "rede/transporte: a conexão com o servidor caiu ou não foi possível" ;;
+    recusa-sem-marca)      echo "o servidor recusou o push sem marca conhecida" ;;
+    *)                     echo "recusa não classificada" ;;
+  esac
 }
 
-# Entradas de diagnóstico, usadas por tools/testes-entrar-no-main.py. Nenhuma delas empurra nada.
-case "${1:-}" in
-  --classificar) printf '%s\n' "$(classificar "${2:-}")"; exit 0 ;;
-  --redigir) printf '%s' "${2:-}" | redigir; printf '\n'; exit 0 ;;
-esac
+empurrar() {
+  local saida motivo
+  saida=$(git push -q origin HEAD:main 2>&1) && return 0
+  motivo=$(classificar "$saida")
+  # O stderr morre aqui: o log recebe categoria + frase predefinida, nunca trecho arbitrário.
+  log "push recusado: $(mensagem_da_causa "$motivo")"
+  log "categoria: $motivo"
+  return 1
+}
 
 # DEFEITO CONHECIDO DA CASA: sem user.name/user.email o `git commit` morre com "empty ident
 # name" — e aqui isso apareceria como "push recusado", escondendo a causa. Se o workflow não
 # configurou identidade, o script configura uma, em vez de falhar por motivo invisível.
+# (10/12/2026: esta guarda foi apagada sem querer numa edição do bloco de diagnóstico acima e o
+# `git rebase` passou a falhar com "empty ident name" em todo repositório sem identidade — o
+# contrato `testes-entrar-no-main` pegou. Ela mora AQUI de propósito, depois das funções e antes
+# de qualquer comando de git do laço.)
 [ -n "$(git config user.name || true)" ] || git config user.name "casa-rebocl"
 [ -n "$(git config user.email || true)" ] || git config user.email "casa@rebocl.local"
+
+# Entradas de diagnóstico, usadas por tools/testes-push-diagnostico.py. Nenhuma delas empurra nada
+# e nenhuma imprime stderr: `--classificar` devolve a categoria, `--mensagem` a frase predefinida.
+case "${1:-}" in
+  --classificar) printf '%s\n' "$(classificar "${2:-}")"; exit 0 ;;
+  --mensagem) printf '%s\n' "$(mensagem_da_causa "${2:-}")"; exit 0 ;;
+esac
 
 regerar() {
   [ -z "$GERAR" ] && return 0
@@ -154,8 +151,15 @@ resolver_conflitos() {
 
 SOBRA=""
 for n in $(seq 1 "$TENTATIVAS"); do
-  if ! git fetch -q origin main; then
-    log "fetch falhou (tentativa $n)"; sleep $((n * 3)); continue
+  # O FETCH TAMBÉM PODE VAZAR (10/12/2026, medido neste contrato): com a URL do remoto contendo
+  # credencial, o erro do `git fetch` sai no stderr do processo — e ia direto para o log do run,
+  # sem passar por classificador nenhum. Aqui ele é capturado e vira categoria + frase predefinida,
+  # como o push.
+  if ! saida_fetch=$(git fetch -q origin main 2>&1); then
+    motivo_fetch=$(classificar "$saida_fetch")
+    log "fetch falhou (tentativa $n): $(mensagem_da_causa "$motivo_fetch")"
+    log "categoria: $motivo_fetch"
+    sleep $((n * 3)); continue
   fi
 
   # 1. caminho barato: rebase sem conflito
