@@ -2470,6 +2470,31 @@
    "hashtags": 1,
    "nota": 0.846,
    "texto": "O que você gostaria de ver nos canais da casa REBOCL BRANK? Os jogos são grátis de verdade: sem cadastro, sem compra. #gamedevbr"
+  },
+  {
+   "quando": "2026-12-10T16:42:45Z",
+   "canal": "site",
+   "angulo": "comparacao_honesta",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-8h",
+    "ceifalume-chuva",
+    "ceifalume-tutorial",
+    "ceifalume-apk",
+    "ceifalume-save",
+    "ceifalume-culturas",
+    "ceifalume-melhorias"
+   ],
+   "abertura": "ceifalume no",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.846,
+   "texto": "Ceifalume no navegador: fácil abrir e jogar. No Android APK 79 MB, instala fora, mas a liberdade de jogar onde quer compensa. #ceifalume"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2658,23 +2683,29 @@
   "medido-youtube-shorts-2026-12-05"
  ],
  "ultimo": {
-  "quando": "2026-12-10T14:21:31Z",
+  "quando": "2026-12-10T16:42:45Z",
   "canal": "site",
-  "angulo": "pergunta_ao_publico",
-  "assunto": "casa",
+  "angulo": "comparacao_honesta",
+  "assunto": "ceifalume",
   "fatos": [
-   "casa-site-gratis"
+   "ceifalume-8h",
+   "ceifalume-chuva",
+   "ceifalume-tutorial",
+   "ceifalume-apk",
+   "ceifalume-save",
+   "ceifalume-culturas",
+   "ceifalume-melhorias"
   ],
-  "abertura": "o que",
-  "tipo_abertura": "frase",
+  "abertura": "ceifalume no",
+  "tipo_abertura": "rotulo",
   "esqueleto": [
-   "pergunta",
    "rotulo",
+   "frase",
    "frase"
   ],
   "hashtags": 1,
   "nota": 0.846,
-  "texto": "O que você gostaria de ver nos canais da casa REBOCL BRANK? Os jogos são grátis de verdade: sem cadastro, sem compra. #gamedevbr"
+  "texto": "Ceifalume no navegador: fácil abrir e jogar. No Android APK 79 MB, instala fora, mas a liberdade de jogar onde quer compensa. #ceifalume"
  },
  "publicacoes": [
   {
@@ -3664,6 +3695,17 @@
    "fatos": [],
    "texto": "O que você gostaria de ver nos canais da casa REBOCL BRANK? Os jogos são grátis de verdade: sem cadastro, sem compra. #gamedevbr",
    "titulo": "O que você gostaria de ver nos canais da casa REBOCL BRANK?",
+   "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-10T16:42:45Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Ceifalume no navegador: fácil abrir e jogar. No Android APK 79 MB, instala fora, mas a liberdade de jogar onde quer compensa. #ceifalume",
+   "titulo": "Ceifalume no navegador: fácil abrir e jogar.",
    "nota": 0.846,
    "tipo": "publicacao"
   }
