@@ -4470,10 +4470,12 @@
    "estado": "pendente",
    "tentativas": 0,
    "criada": "2026-12-10T14:20:28Z",
-   "executada": null,
-   "resultado": null,
+   "executada": "2026-12-10T18:40:33Z",
+   "resultado": "adiada: RESUMO: cadencia=PULADO (intervalo minimo entre ciclos) | instagram: vez pedida ao publicar-instagram.yml",
    "motivo": "decisão do relógio",
-   "chave": "publicar-2026121014"
+   "chave": "publicar-2026121014",
+   "adiamentos": 1,
+   "adiada_em": "2026-12-10T18:40:33Z"
   },
   {
    "id": "publicar-20261210T164032Z",
@@ -4486,6 +4488,18 @@
    "resultado": null,
    "motivo": "decisão do relógio",
    "chave": "publicar-2026121016"
+  },
+  {
+   "id": "medir-20261210T184033Z",
+   "tipo": "medir",
+   "prioridade": 90,
+   "estado": "feito",
+   "tentativas": 0,
+   "criada": "2026-12-10T18:40:33Z",
+   "executada": "2026-12-10T18:40:33Z",
+   "resultado": "da em 25/10/2026 — o itch não publica contagem de seguidores em API nem em página pública\"\n  },\n  {\n   \"meta\": \"itch: visitas\",\n   \"alvo\": \"—\",\n   \"observado\": 240,\n   \"falta\": null,\n   \"status\": \"ACOMPANHADA\",\n   \"fonte\": \"api.itch.io/profile/games (chave no runner)\",\n   \"partida\": null,\n   \"delta\": null,\n   \"por_dia\": null,\n   \"motivo\": \"medida no lugar de itch: seguidores, sem alvo (alvo é deci",
+   "motivo": "decisão do relógio",
+   "chave": "medir-2026121018"
   }
  ],
  "recusadas": [
