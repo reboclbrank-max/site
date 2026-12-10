@@ -2451,6 +2451,25 @@
    "hashtags": 1,
    "nota": 0.692,
    "texto": "Comece pelos 3 primeiros dias: é o tutorial do Ceifalume. #ceifalume"
+  },
+  {
+   "quando": "2026-12-10T14:21:31Z",
+   "canal": "site",
+   "angulo": "pergunta_ao_publico",
+   "assunto": "casa",
+   "fatos": [
+    "casa-site-gratis"
+   ],
+   "abertura": "o que",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "rotulo",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.846,
+   "texto": "O que você gostaria de ver nos canais da casa REBOCL BRANK? Os jogos são grátis de verdade: sem cadastro, sem compra. #gamedevbr"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2639,27 +2658,23 @@
   "medido-youtube-shorts-2026-12-05"
  ],
  "ultimo": {
-  "quando": "2026-12-10T12:02:23Z",
+  "quando": "2026-12-10T14:21:31Z",
   "canal": "site",
-  "angulo": "mecanica_por_dentro",
-  "assunto": "ceifalume",
+  "angulo": "pergunta_ao_publico",
+  "assunto": "casa",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias"
+   "casa-site-gratis"
   ],
-  "abertura": "comece pelos",
-  "tipo_abertura": "rotulo",
+  "abertura": "o que",
+  "tipo_abertura": "frase",
   "esqueleto": [
+   "pergunta",
    "rotulo",
    "frase"
   ],
   "hashtags": 1,
-  "nota": 0.692,
-  "texto": "Comece pelos 3 primeiros dias: é o tutorial do Ceifalume. #ceifalume"
+  "nota": 0.846,
+  "texto": "O que você gostaria de ver nos canais da casa REBOCL BRANK? Os jogos são grátis de verdade: sem cadastro, sem compra. #gamedevbr"
  },
  "publicacoes": [
   {
@@ -3639,6 +3654,17 @@
    "texto": "Comece pelos 3 primeiros dias: é o tutorial do Ceifalume. #ceifalume",
    "titulo": "Comece pelos 3 primeiros dias: é o tutorial do Ceifalume.",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-10T14:21:31Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "O que você gostaria de ver nos canais da casa REBOCL BRANK? Os jogos são grátis de verdade: sem cadastro, sem compra. #gamedevbr",
+   "titulo": "O que você gostaria de ver nos canais da casa REBOCL BRANK?",
+   "nota": 0.846,
    "tipo": "publicacao"
   }
  ]

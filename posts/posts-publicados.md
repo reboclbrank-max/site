@@ -613,3 +613,6 @@ Procurando testadores pro Prancheta (navegador/Android). Vai checar escalas de t
 
 ## 10/12/2026 12:02 UTC
 Comece pelos 3 primeiros dias: é o tutorial do Ceifalume. #ceifalume
+
+## 10/12/2026 14:21 UTC
+O que você gostaria de ver nos canais da casa REBOCL BRANK? Os jogos são grátis de verdade: sem cadastro, sem compra. #gamedevbr
