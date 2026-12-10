@@ -2428,6 +2428,29 @@
    "hashtags": 0,
    "nota": 0.846,
    "texto": "Procurando testadores pro Prancheta (navegador/Android). Vai checar escalas de texto (16, 18...), UI e reportar bugs. Topa ajudar a lapidar o jogo? Manda DM!"
+  },
+  {
+   "quando": "2026-12-10T12:02:23Z",
+   "canal": "site",
+   "angulo": "mecanica_por_dentro",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-8h",
+    "ceifalume-chuva",
+    "ceifalume-tutorial",
+    "ceifalume-save",
+    "ceifalume-culturas",
+    "ceifalume-melhorias"
+   ],
+   "abertura": "comece pelos",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.692,
+   "texto": "Comece pelos 3 primeiros dias: é o tutorial do Ceifalume. #ceifalume"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2616,30 +2639,27 @@
   "medido-youtube-shorts-2026-12-05"
  ],
  "ultimo": {
-  "quando": "2026-12-09T20:21:28Z",
+  "quando": "2026-12-10T12:02:23Z",
   "canal": "site",
-  "angulo": "convite_a_testar",
-  "assunto": "prancheta",
+  "angulo": "mecanica_por_dentro",
+  "assunto": "ceifalume",
   "fatos": [
-   "prancheta-trocas",
-   "prancheta-narracao",
-   "prancheta-divisoes",
-   "prancheta-mercado",
-   "prancheta-offline",
-   "prancheta-acessibilidade",
-   "prancheta-guia"
+   "ceifalume-8h",
+   "ceifalume-chuva",
+   "ceifalume-tutorial",
+   "ceifalume-save",
+   "ceifalume-culturas",
+   "ceifalume-melhorias"
   ],
-  "abertura": "procurando testadores",
-  "tipo_abertura": "frase",
+  "abertura": "comece pelos",
+  "tipo_abertura": "rotulo",
   "esqueleto": [
-   "frase",
-   "frase",
-   "pergunta",
+   "rotulo",
    "frase"
   ],
-  "hashtags": 0,
-  "nota": 0.846,
-  "texto": "Procurando testadores pro Prancheta (navegador/Android). Vai checar escalas de texto (16, 18...), UI e reportar bugs. Topa ajudar a lapidar o jogo? Manda DM!"
+  "hashtags": 1,
+  "nota": 0.692,
+  "texto": "Comece pelos 3 primeiros dias: é o tutorial do Ceifalume. #ceifalume"
  },
  "publicacoes": [
   {
@@ -3608,6 +3628,17 @@
    "texto": "Procurando testadores pro Prancheta (navegador/Android). Vai checar escalas de texto (16, 18...), UI e reportar bugs. Topa ajudar a lapidar o jogo? Manda DM!",
    "titulo": "Procurando testadores pro Prancheta (navegador/Android).",
    "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-10T12:02:23Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Comece pelos 3 primeiros dias: é o tutorial do Ceifalume. #ceifalume",
+   "titulo": "Comece pelos 3 primeiros dias: é o tutorial do Ceifalume.",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]
