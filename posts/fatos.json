@@ -2108,6 +2108,36 @@
    "quando": "2026-12-10",
    "validade_dias": 7,
    "repetivel": false
+  },
+  {
+   "id": "medido-youtube-shorts-2026-12-10",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "YouTube — shorts: 13 hoje, medido pela própria casa em 10/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-10",
+   "validade_dias": 7,
+   "repetivel": false
+  },
+  {
+   "id": "medido-itch-downloads-2026-12-10",
+   "assunto": "ceifalume",
+   "classe": "numero",
+   "afirmacao": "itch — downloads: 54 hoje, medido pela própria casa em 10/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-10",
+   "validade_dias": 7,
+   "repetivel": false
+  },
+  {
+   "id": "medido-itch-visitas-2026-12-10",
+   "assunto": "ceifalume",
+   "classe": "numero",
+   "afirmacao": "itch — visitas: 240 hoje, medido pela própria casa em 10/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-10",
+   "validade_dias": 7,
+   "repetivel": false
   }
  ]
 }
