@@ -1,22 +1,22 @@
 # Pendências do dono
 
-Medido em 2026-12-08T23:37:29Z (o devlog do itch é público: dá para conferir de fora).
+Medido em 2026-12-10T03:15:32Z (o devlog do itch é público: dá para conferir de fora).
 
 ## Estado da casa
 
-- Vídeos publicados: 38 · último: fXaPJ-QDMt8 (O que o agente comprou jogando CEIFALUME: Cavar…)
-- Capas da casa: 78 aplicada(s) · canal com 169 vídeos, 51 com capa da casa, 11 citam jogo da casa no título · nenhum da casa sem capa (medido em 2026-11-07T04:43)
+- Vídeos publicados: 39 · último: XT7SfGRj0Kg (APK do CEIFALUME tem79 MB e instala fora da…)
+- Capas da casa: 79 aplicada(s) · canal com 169 vídeos, 51 com capa da casa, 11 citam jogo da casa no título · nenhum da casa sem capa (medido em 2026-11-07T04:43)
 - PRANCHETA no itch: build 19604665 (a casa viu em 2026-11-07T05:38) · esse build não sobe por aqui: o dono publica no itch
-- Fila: 5 pendente(s) (pesquisar 3, publicar 2) · a mais velha: pesquisar-20261206T060026Z há 65.6 h · 335 feita(s)
-- Régua de metas: medida há 11.3 h · prazo 2026-11-12 · prazo vencido há 26 dia(s)
-- Pulsos: 1401 · última publicação 2026-12-08T20:40:15Z · última medição 2026-12-08T18:40:31Z
+- Fila: 4 pendente(s) (pesquisar 2, publicar 2) · a mais velha: pesquisar-20261208T060014Z há 45.3 h · 344 feita(s)
+- Régua de metas: medida há 14.9 h · prazo 2026-11-12 · prazo vencido há 27 dia(s)
+- Pulsos: 1452 · última publicação 2026-12-09T20:20:25Z · última medição 2026-12-10T00:00:22Z
 
-- Agenda: o cron pede **105** disparos/dia e o GitHub entregou **65.86/dia** (janela de 7 dia(s), medido em 2026-12-08). Pior entrega: alertas-proativos 12.1% (1.57/dia); publicar-instagram 25.3% (6.57/dia).
-- Corrente: em dia (último pulso 08/12 20:20, há 17 min) · próximo pulso 08/12 20:40
+- Agenda: o cron pede **105** disparos/dia e o GitHub entregou **60.72/dia** (janela de 7 dia(s), medido em 2026-12-10). Pior entrega: alertas-proativos 12.1% (1.57/dia); publicar-instagram 22.5% (5.86/dia).
+- Corrente: em dia (último pulso 09/12 21:40, há 156 min) · próximo pulso 10/12 03:00
 
-- Originalidade: últimos 7 dias: 23 post(s), todos textos diferentes · média 3.94/dia · o último dia com repetição foi 2026-10-25
+- Originalidade: últimos 7 dias: 18 post(s), todos textos diferentes · média 3.92/dia · o último dia com repetição foi 2026-10-25
 
-- Pauta: 13 par(es) assunto+ângulo livre(s) agora · o redator monta pauta: sim · a rotação volta a partir do 20º uso (medido: 40 escolhas seguidas sem ficar sem pauta)
+- Pauta: 12 par(es) assunto+ângulo livre(s) agora · o redator monta pauta: sim · a rotação volta a partir do 20º uso (medido: 40 escolhas seguidas sem ficar sem pauta)
 
 | item | estado | como |
 | --- | --- | --- |
