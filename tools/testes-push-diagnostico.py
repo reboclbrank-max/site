@@ -66,6 +66,10 @@ _CASOS = [
      "regra-repositorio", "ruleset"),
     ("remote: error: GH013: Repository rule violations found for refs/heads/main.",
      "regra-repositorio", "GH013"),
+    ("remote: error: GH013: Repository rule violations found for refs/heads/main.\n"
+     "remote: - GITHUB PUSH PROTECTION\nremote:     - Push cannot contain secrets",
+     "protecao-segredo", "push protection"),
+    ("remote: error: GH009: secret scanning blocked this push", "protecao-segredo", "GH009"),
     ("error: failed to push some refs\n ! [rejected] HEAD -> main (fetch first)", "corrida", "fetch first"),
     ("fatal: refusing to update checked out branch... non-fast-forward", "corrida", "non-fast-forward"),
     ("! [remote rejected] HEAD -> main (shallow update not allowed)", "clone-raso", "shallow"),
@@ -85,11 +89,11 @@ ok("o 'failed to push some refs' do git NÃO basta para chamar de corrida",
    _categoria("remote: error: GH006: Protected branch update failed\n"
               "error: failed to push some refs to 'https://github.com/o/r.git'") == "protecao-branch")
 
-_CATEGORIAS = ["protecao-branch", "regra-repositorio", "clone-raso", "corrida",
+_CATEGORIAS = ["protecao-branch", "protecao-segredo", "regra-repositorio", "clone-raso", "corrida",
                "permissao-credencial", "tamanho", "rede-transporte", "recusa-sem-marca",
                "nao-classificada"]
-ok("existem exatamente nove categorias, todas com frase predefinida e distinta", 
-   len({_mensagem(c) for c in _CATEGORIAS}) == 9,
+ok("existem exatamente dez categorias, todas com frase predefinida e distinta", 
+   len({_mensagem(c) for c in _CATEGORIAS}) == 10,
    [(_c, _mensagem(_c)) for _c in _CATEGORIAS])
 ok("a frase de cada categoria é constante do arquivo (não é montada com o stderr)",
    all(m and m in FONTE for m in (_mensagem(c) for c in _CATEGORIAS)))
