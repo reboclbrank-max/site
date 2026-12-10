@@ -5363,6 +5363,39 @@
     ],
     "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.000"
    }
+  },
+  {
+   "quando": "2026-12-10T03:28:06Z",
+   "estrategia": "nabo",
+   "assinatura": "42071985b93b",
+   "resumo": {
+    "estrategia": "nabo",
+    "plantadas": 18,
+    "colhidas": 9,
+    "bicos": 706,
+    "sementes": [],
+    "melhorias": [
+     {
+      "id": "poco",
+      "nome": "Cavar Poço",
+      "custo": 40,
+      "t": 27.2
+     },
+     {
+      "id": "composteira",
+      "nome": "Composteira",
+      "custo": 11,
+      "t": 51
+     },
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 61,
+      "t": 53.4
+     }
+    ],
+    "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.000"
+   }
   }
  ]
 }
