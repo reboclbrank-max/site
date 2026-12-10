@@ -30,23 +30,86 @@ TENTATIVAS="${TENTATIVAS:-6}"
 : "${GERAR:=}"
 
 # Só estes caminhos podem ser resolvidos automaticamente, porque são SAÍDA de gerador.
-GERADOS='^(marketing\.html|melhorias\.html|publicacoes\.html|posts/publicacoes\.json|docs/PUBLICACOES\.md)$'
+GERADOS='^(marketing\.html|melhorias\.html|publicacoes\.html|posts/publicacoes\.json|docs/PUBLICACOES\.md|O-QUE-ACONTECE\.md)$'
 DIR_SCRIPT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 log() { echo "  [$MOTIVO] $*"; }
 
 # O motivo do push recusado precisa APARECER. Sem isto o script dizia "push recusado" seis
 # vezes e escondia a causa (credencial, proteção de branch, rede) — que é o mesmo falso-verde
-# que a rodada 122 caçou no `| tee`. Não reproduzimos stderr: pode conter URL autenticada.
+# que a rodada 122 caçou no `| tee`.
+#
+# DIAGNÓSTICO SEM VAZAR CREDENCIAL (10/12/2026). O que estava aqui juntava causas diferentes num
+# rótulo só: "concorrência/rejeição" disparava com qualquer stderr que casasse
+# `non-fast-forward|fetch first|rejected`, e `rejected` também aparece em recusa de proteção de
+# branch e de regra de repositório — e o "error: failed to push some refs" que o git imprime em
+# TODA recusa casava igual. Medido no run 48544471873 (10/12 12:20Z): seis recusas seguidas do
+# pulso com o main QUIETO entre 12:20:30 e 12:40 — corrida explica a primeira, não as seis — e não
+# havia como saber o que o servidor tinha respondido, porque o stderr era escondido inteiro.
+#
+# Agora: `classificar` separa as causas por evidência, `redigir` tira credencial de URL, token
+# solto e cabeçalho Authorization ANTES de qualquer eco, e o detalhe aparece já limpo e cortado.
+# Stderr bruto continua sem ir para o log.
+#
+# LIMITE DECLARADO: `redigir` reconhece FORMATO de credencial (usuário:senha em URL,
+# `ghp_`/`gho_`/`ghu_`/`ghs_`/`ghr_`, `github_pat_`, `x-access-token:`, `Authorization: ...`,
+# `Bearer ...`, `password=`, `?token=`/`&access_token=`/`api_key=`…). Um segredo colado sem marca
+# nenhuma (um blob base64 solto, por exemplo) NÃO é reconhecido — por isso o eco é limitado a 3
+# linhas de 300 caracteres, e por isso o log nunca recebe o stderr inteiro.
+redigir() {
+  sed -E \
+    -e 's#(https?://)[^/@[:space:]]+@#\1***@#g' \
+    -e 's#(x-access-token:)[^@[:space:]]+#\1***#g' \
+    -e 's#(github_pat_)[A-Za-z0-9_]{8,}#\1***#g' \
+    -e 's#(gh[pousr]_)[A-Za-z0-9]{8,}#\1***#g' \
+    -e 's#(Authorization:[[:space:]]*[A-Za-z]+[[:space:]]+)[^[:space:]]+#\1***#g' \
+    -e 's#(Bearer[[:space:]]+)[A-Za-z0-9._-]{8,}#\1***#g' \
+    -e 's#(password=)[^[:space:]&]+#\1***#g' \
+    -e 's#(^|[?&[:space:]])(access_token|token|api_key|apikey|client_secret|key)=[^&[:space:]]+#\1\2=***#g'
+}
+
+# A ordem importa: o git imprime "failed to push some refs" em toda recusa, então ele NÃO serve
+# para separar corrida de proteção. Cada causa é reconhecida pela marca própria do servidor.
+classificar() {
+  local s="$1"
+  if printf '%s' "$s" | grep -qiE 'GH006|protected branch'; then
+    echo "proteção de branch (regra do repositório barrou o push)"
+  elif printf '%s' "$s" | grep -qiE 'GH013|repository rule'; then
+    echo "regra de repositório (assine/verifique, ou condição do ruleset)"
+  elif printf '%s' "$s" | grep -qiE 'shallow update not allowed'; then
+    echo "clone raso (histórico insuficiente para o push)"
+  elif printf '%s' "$s" | grep -qiE 'non-fast-forward|fetch first'; then
+    echo "corrida (o main andou entre o fetch e o push)"
+  elif printf '%s' "$s" | grep -qiE 'authentication|permission|denied|403|401|could not read Username|invalid username or password'; then
+    echo "permissão/credencial (o token não pode escrever aqui)"
+  elif printf '%s' "$s" | grep -qiE '413|pack exceeds|too large|exceeds the maximum'; then
+    echo "tamanho (o pack passou do limite do servidor)"
+  elif printf '%s' "$s" | grep -qiE 'timed out|could not resolve host|connection reset|RPC failed|early EOF|remote end hung up'; then
+    echo "rede/transporte (a conexão caiu no meio)"
+  elif printf '%s' "$s" | grep -qiE 'remote rejected|push declined'; then
+    echo "recusa do servidor sem marca conhecida"
+  else
+    echo "não classificada"
+  fi
+}
+
 empurrar() {
-  local saida
+  local saida motivo detalhe
   saida=$(git push -q origin HEAD:main 2>&1) && return 0
-  local motivo="transporte/servidor"
-  if printf '%s' "$saida" | grep -Eqi 'authentication|permission|denied|403|401'; then motivo="autenticação/permissão";
-  elif printf '%s' "$saida" | grep -Eqi 'non-fast-forward|fetch first|rejected'; then motivo="concorrência/rejeição"; fi
-  log "push recusado: $motivo; detalhes sensíveis omitidos"
+  motivo=$(classificar "$saida")
+  detalhe=$(printf '%s\n' "$saida" \
+    | grep -iE 'remote:|error:|fatal:|rejected|denied' \
+    | head -3 | redigir | cut -c1-300 | tr '\n' ' ')
+  log "push recusado: $motivo"
+  [ -n "$detalhe" ] && log "detalhe (redigido): $detalhe"
   return 1
 }
+
+# Entradas de diagnóstico, usadas por tools/testes-entrar-no-main.py. Nenhuma delas empurra nada.
+case "${1:-}" in
+  --classificar) printf '%s\n' "$(classificar "${2:-}")"; exit 0 ;;
+  --redigir) printf '%s' "${2:-}" | redigir; printf '\n'; exit 0 ;;
+esac
 
 # DEFEITO CONHECIDO DA CASA: sem user.name/user.email o `git commit` morre com "empty ident
 # name" — e aqui isso apareceria como "push recusado", escondendo a causa. Se o workflow não

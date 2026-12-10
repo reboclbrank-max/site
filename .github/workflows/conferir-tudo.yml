@@ -72,7 +72,10 @@ jobs:
       - name: O retrato do dia está em dia com os workflows
         run: |
           set -o pipefail -e
+          # `testes-retrato-atualiza` prova as duas pontas do conserto de 10/12: dado novo REPROVA
+          # o documento velho (a verificação continua viva) e o gerador o deixa em dia.
           python3 tools/rodar-contratos-isolados.py tools/testes-o-que-acontece.py | tee /tmp/retrato.txt
+          python3 tools/rodar-contratos-isolados.py tools/testes-retrato-atualiza.py | tee -a /tmp/retrato.txt
           python3 tools/o-que-acontece.py --conferir | tee -a /tmp/retrato.txt
           {
             echo "### Retrato do dia"
