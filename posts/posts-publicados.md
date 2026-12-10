@@ -619,3 +619,6 @@ O que você gostaria de ver nos canais da casa REBOCL BRANK? Os jogos são grát
 
 ## 10/12/2026 16:43 UTC
 Ceifalume no navegador: fácil abrir e jogar. No Android APK 79 MB, instala fora, mas a liberdade de jogar onde quer compensa. #ceifalume
+
+## 10/12/2026 19:01 UTC
+53 downloads hoje no itch (05/12). Ceifalume cresce na madrugada: fazenda idle noturna no navegador e Android.

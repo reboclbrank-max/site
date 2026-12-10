@@ -2495,6 +2495,41 @@
    "hashtags": 1,
    "nota": 0.846,
    "texto": "Ceifalume no navegador: fácil abrir e jogar. No Android APK 79 MB, instala fora, mas a liberdade de jogar onde quer compensa. #ceifalume"
+  },
+  {
+   "quando": "2026-12-10T19:01:29Z",
+   "canal": "site",
+   "angulo": "numero_medido",
+   "assunto": "ceifalume",
+   "fatos": [
+    "medido-bicos",
+    "medido-moedas",
+    "medido-plantadas",
+    "medido-tutorial",
+    "medido-itch-downloads-2026-12-03",
+    "medido-itch-visitas-2026-12-03",
+    "medido-itch-downloads-2026-12-04",
+    "medido-itch-visitas-2026-12-04",
+    "medido-itch-downloads-2026-12-05",
+    "medido-itch-visitas-2026-12-05",
+    "medido-itch-downloads-2026-12-07",
+    "medido-itch-visitas-2026-12-07",
+    "medido-itch-downloads-2026-12-08",
+    "medido-itch-visitas-2026-12-08",
+    "medido-itch-downloads-2026-12-09",
+    "medido-itch-visitas-2026-12-09",
+    "medido-itch-downloads-2026-12-10",
+    "medido-itch-visitas-2026-12-10"
+   ],
+   "abertura": "53 downloads",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "rotulo"
+   ],
+   "hashtags": 0,
+   "nota": 0.692,
+   "texto": "53 downloads hoje no itch (05/12). Ceifalume cresce na madrugada: fazenda idle noturna no navegador e Android."
   }
  ],
  "fatos_de_uma_vez": [
@@ -2680,32 +2715,52 @@
   "medido-views-rksikwr1qfy-2026-12-05",
   "medido-bluesky-seguidores-2026-12-05",
   "medido-youtube-inscritos-2026-12-05",
-  "medido-youtube-shorts-2026-12-05"
+  "medido-youtube-shorts-2026-12-05",
+  "medido-itch-downloads-2026-12-05",
+  "medido-itch-visitas-2026-12-05",
+  "medido-itch-downloads-2026-12-07",
+  "medido-itch-visitas-2026-12-07",
+  "medido-itch-downloads-2026-12-08",
+  "medido-itch-visitas-2026-12-08",
+  "medido-itch-downloads-2026-12-09",
+  "medido-itch-visitas-2026-12-09",
+  "medido-itch-downloads-2026-12-10",
+  "medido-itch-visitas-2026-12-10"
  ],
  "ultimo": {
-  "quando": "2026-12-10T16:42:45Z",
+  "quando": "2026-12-10T19:01:29Z",
   "canal": "site",
-  "angulo": "comparacao_honesta",
+  "angulo": "numero_medido",
   "assunto": "ceifalume",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-apk",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias"
+   "medido-bicos",
+   "medido-moedas",
+   "medido-plantadas",
+   "medido-tutorial",
+   "medido-itch-downloads-2026-12-03",
+   "medido-itch-visitas-2026-12-03",
+   "medido-itch-downloads-2026-12-04",
+   "medido-itch-visitas-2026-12-04",
+   "medido-itch-downloads-2026-12-05",
+   "medido-itch-visitas-2026-12-05",
+   "medido-itch-downloads-2026-12-07",
+   "medido-itch-visitas-2026-12-07",
+   "medido-itch-downloads-2026-12-08",
+   "medido-itch-visitas-2026-12-08",
+   "medido-itch-downloads-2026-12-09",
+   "medido-itch-visitas-2026-12-09",
+   "medido-itch-downloads-2026-12-10",
+   "medido-itch-visitas-2026-12-10"
   ],
-  "abertura": "ceifalume no",
-  "tipo_abertura": "rotulo",
+  "abertura": "53 downloads",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "rotulo",
    "frase",
-   "frase"
+   "rotulo"
   ],
-  "hashtags": 1,
-  "nota": 0.846,
-  "texto": "Ceifalume no navegador: fácil abrir e jogar. No Android APK 79 MB, instala fora, mas a liberdade de jogar onde quer compensa. #ceifalume"
+  "hashtags": 0,
+  "nota": 0.692,
+  "texto": "53 downloads hoje no itch (05/12). Ceifalume cresce na madrugada: fazenda idle noturna no navegador e Android."
  },
  "publicacoes": [
   {
@@ -3707,6 +3762,17 @@
    "texto": "Ceifalume no navegador: fácil abrir e jogar. No Android APK 79 MB, instala fora, mas a liberdade de jogar onde quer compensa. #ceifalume",
    "titulo": "Ceifalume no navegador: fácil abrir e jogar.",
    "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-10T19:01:29Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "53 downloads hoje no itch (05/12). Ceifalume cresce na madrugada: fazenda idle noturna no navegador e Android.",
+   "titulo": "53 downloads hoje no itch (05/12).",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]
