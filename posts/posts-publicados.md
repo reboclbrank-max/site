@@ -631,3 +631,6 @@ Quer acompanhar os canais oficiais da casa? A página com todos eles reúne a tu
 
 ## 11/12/2026 16:01 UTC
 1. Abra a Prancheta no navegador ou Android. 2. Comece sua carreira no futebol. 3. Explore as duas divisões e a copa. #prancheta
+
+## 11/12/2026 20:41 UTC
+Sem cadastro, sem compra, sem espera. Jogos grátis de verdade porque seu tempo não tem preço. Tudo centralizado no Prancheta.

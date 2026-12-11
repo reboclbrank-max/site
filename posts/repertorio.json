@@ -2601,6 +2601,25 @@
    "hashtags": 1,
    "nota": 0.846,
    "texto": "1. Abra a Prancheta no navegador ou Android. 2. Comece sua carreira no futebol. 3. Explore as duas divisões e a copa. #prancheta"
+  },
+  {
+   "quando": "2026-12-11T20:41:07Z",
+   "canal": "site",
+   "angulo": "o_que_nao_tem",
+   "assunto": "casa",
+   "fatos": [
+    "casa-site-gratis"
+   ],
+   "abertura": "sem cadastro,",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "convite",
+    "frase"
+   ],
+   "hashtags": 0,
+   "nota": 0.692,
+   "texto": "Sem cadastro, sem compra, sem espera. Jogos grátis de verdade porque seu tempo não tem preço. Tudo centralizado no Prancheta."
   }
  ],
  "fatos_de_uma_vez": [
@@ -2800,32 +2819,23 @@
   "video-XT7SfGRj0Kg"
  ],
  "ultimo": {
-  "quando": "2026-12-11T16:01:13Z",
+  "quando": "2026-12-11T20:41:07Z",
   "canal": "site",
-  "angulo": "tres_passos",
-  "assunto": "prancheta",
+  "angulo": "o_que_nao_tem",
+  "assunto": "casa",
   "fatos": [
-   "prancheta-trocas",
-   "prancheta-narracao",
-   "prancheta-divisoes",
-   "prancheta-mercado",
-   "prancheta-offline",
-   "prancheta-acessibilidade",
-   "prancheta-guia"
+   "casa-site-gratis"
   ],
-  "abertura": "1. abra",
+  "abertura": "sem cadastro,",
   "tipo_abertura": "frase",
   "esqueleto": [
-   "passo",
    "frase",
-   "passo",
-   "frase",
-   "passo",
+   "convite",
    "frase"
   ],
-  "hashtags": 1,
-  "nota": 0.846,
-  "texto": "1. Abra a Prancheta no navegador ou Android. 2. Comece sua carreira no futebol. 3. Explore as duas divisões e a copa. #prancheta"
+  "hashtags": 0,
+  "nota": 0.692,
+  "texto": "Sem cadastro, sem compra, sem espera. Jogos grátis de verdade porque seu tempo não tem preço. Tudo centralizado no Prancheta."
  },
  "publicacoes": [
   {
@@ -3871,6 +3881,17 @@
    "texto": "1. Abra a Prancheta no navegador ou Android. 2. Comece sua carreira no futebol. 3. Explore as duas divisões e a copa. #prancheta",
    "titulo": "Prancheta — 1. Abra a Prancheta no navegador ou Android. 2. Comece sua carreira no futeb",
    "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-11T20:41:07Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Sem cadastro, sem compra, sem espera. Jogos grátis de verdade porque seu tempo não tem preço. Tudo centralizado no Prancheta.",
+   "titulo": "Sem cadastro, sem compra, sem espera.",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]
