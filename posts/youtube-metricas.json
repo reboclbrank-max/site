@@ -1,5 +1,5 @@
 {
- "medido_em": "2026-12-10T18:54:02Z",
+ "medido_em": "2026-12-11T11:08:22Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
   {
@@ -78,7 +78,7 @@
    "id": "iy37eWobg7U",
    "titulo": "PRANCHETA: instrução de pressão no intervalo e velocidade rápida",
    "publicado_em": "2026-11-17T21:18:09Z",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "comentarios": 0
   },
@@ -94,7 +94,7 @@
    "id": "RksiKWR1QfY",
    "titulo": "Como o PRANCHETA simula uma partida a partir da prancheta",
    "publicado_em": "2026-11-17T12:22:33Z",
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "comentarios": 0
   },
@@ -301,7 +301,7 @@
  ],
  "totais": {
   "videos": 37,
-  "views": 99,
+  "views": 101,
   "likes": 0,
   "comentarios": 0
  }
