@@ -1,22 +1,22 @@
 # Pendências do dono
 
-Medido em 2026-12-10T03:15:32Z (o devlog do itch é público: dá para conferir de fora).
+Medido em 2026-12-11T00:47:04Z (o devlog do itch é público: dá para conferir de fora).
 
 ## Estado da casa
 
 - Vídeos publicados: 39 · último: XT7SfGRj0Kg (APK do CEIFALUME tem79 MB e instala fora da…)
 - Capas da casa: 79 aplicada(s) · canal com 169 vídeos, 51 com capa da casa, 11 citam jogo da casa no título · nenhum da casa sem capa (medido em 2026-11-07T04:43)
 - PRANCHETA no itch: build 19604665 (a casa viu em 2026-11-07T05:38) · esse build não sobe por aqui: o dono publica no itch
-- Fila: 4 pendente(s) (pesquisar 2, publicar 2) · a mais velha: pesquisar-20261208T060014Z há 45.3 h · 344 feita(s)
-- Régua de metas: medida há 14.9 h · prazo 2026-11-12 · prazo vencido há 27 dia(s)
-- Pulsos: 1452 · última publicação 2026-12-09T20:20:25Z · última medição 2026-12-10T00:00:22Z
+- Fila: 5 pendente(s) (pesquisar 3, publicar 2) · a mais velha: pesquisar-20261208T060014Z há 66.8 h · 354 feita(s)
+- Régua de metas: medida há 12.4 h · prazo 2026-11-12 · prazo vencido há 28 dia(s)
+- Pulsos: 1497 · última publicação 2026-12-10T21:20:17Z · última medição 2026-12-10T18:40:33Z
 
-- Agenda: o cron pede **105** disparos/dia e o GitHub entregou **60.72/dia** (janela de 7 dia(s), medido em 2026-12-10). Pior entrega: alertas-proativos 12.1% (1.57/dia); publicar-instagram 22.5% (5.86/dia).
-- Corrente: em dia (último pulso 09/12 21:40, há 156 min) · próximo pulso 10/12 03:00
+- Agenda: o cron pede **105** disparos/dia e o GitHub entregou **58.84/dia** (janela de 7 dia(s), medido em 2026-12-11). Pior entrega: alertas-proativos 9.9% (1.29/dia); publicar-instagram 22.0% (5.71/dia).
+- Corrente: em dia (último pulso 10/12 21:40, há 7 min) · próximo pulso 11/12 03:00 (fora da janela agora: não há pulso antes disso)
 
-- Originalidade: últimos 7 dias: 18 post(s), todos textos diferentes · média 3.92/dia · o último dia com repetição foi 2026-10-25
+- Originalidade: últimos 7 dias: 21 post(s), todos textos diferentes · média 3.94/dia · o último dia com repetição foi 2026-10-25
 
-- Pauta: 12 par(es) assunto+ângulo livre(s) agora · o redator monta pauta: sim · a rotação volta a partir do 20º uso (medido: 40 escolhas seguidas sem ficar sem pauta)
+- Pauta: 14 par(es) assunto+ângulo livre(s) agora · o redator monta pauta: sim · a rotação volta a partir do 20º uso (medido: 40 escolhas seguidas sem ficar sem pauta)
 
 | item | estado | como |
 | --- | --- | --- |
