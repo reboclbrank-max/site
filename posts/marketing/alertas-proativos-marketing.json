@@ -2,39 +2,39 @@
   "ativo": true,
   "alertas": [
     {
-      "id": "al_1796968013136_001",
+      "id": "al_1797004371411_001",
       "tipo": "engajamento_baixo",
       "mensagem": "Engajamento baixo no youtube para prancheta: 2 interações",
       "severidade": "media",
       "rede": "youtube",
-      "criadoEm": "2026-12-11T05:46:53.136Z",
+      "criadoEm": "2026-12-11T15:52:51.411Z",
       "resolvido": false
     },
     {
-      "id": "al_1796968013136_002",
+      "id": "al_1797004371412_002",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para ambos há 9h",
+      "mensagem": "Fila estagnada em instagram para ambos há 19h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-12-11T05:46:53.136Z",
+      "criadoEm": "2026-12-11T15:52:51.412Z",
       "resolvido": false
     },
     {
-      "id": "al_1796968013136_003",
+      "id": "al_1797004371412_003",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para ceifalume há 8h",
+      "mensagem": "Fila estagnada em instagram para ceifalume há 18h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-12-11T05:46:53.136Z",
+      "criadoEm": "2026-12-11T15:52:51.412Z",
       "resolvido": false
     },
     {
-      "id": "al_1796968013137_004",
+      "id": "al_1797004371413_004",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para prancheta há 8h",
+      "mensagem": "Fila estagnada em instagram para prancheta há 18h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-12-11T05:46:53.137Z",
+      "criadoEm": "2026-12-11T15:52:51.413Z",
       "resolvido": false
     }
   ],
@@ -55,7 +55,7 @@
       "ativo": true
     }
   ],
-  "ultima_execucao": "2026-12-11T05:46:53.136Z",
-  "criadoEm": "2026-12-11T05:46:53.135Z",
-  "atualizadoEm": "2026-12-11T05:46:53.137Z"
+  "ultima_execucao": "2026-12-11T15:52:51.411Z",
+  "criadoEm": "2026-12-11T15:52:51.410Z",
+  "atualizadoEm": "2026-12-11T15:52:51.413Z"
 }
