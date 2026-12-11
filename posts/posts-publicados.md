@@ -625,3 +625,6 @@ Ceifalume no navegador: fácil abrir e jogar. No Android APK 79 MB, instala fora
 
 ## 10/12/2026 21:21 UTC
 Ceifalume chegou à versão 0.1 em 17 de setembro de 2026! Fazenda idle noturna para navegador e Android, feita em Godot 4. #ceifalume
+
+## 11/12/2026 12:01 UTC
+Quer acompanhar os canais oficiais da casa? A página com todos eles reúne a turma. E a Prancheta também está por lá. #gamedevbr

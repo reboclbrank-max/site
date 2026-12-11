@@ -2549,6 +2549,30 @@
    "hashtags": 1,
    "nota": 0.846,
    "texto": "Ceifalume chegou à versão 0.1 em 17 de setembro de 2026! Fazenda idle noturna para navegador e Android, feita em Godot 4. #ceifalume"
+  },
+  {
+   "quando": "2026-12-11T12:01:06Z",
+   "canal": "site",
+   "angulo": "ponte_de_canal",
+   "assunto": "casa",
+   "fatos": [
+    "casa-canais",
+    "casa-newsletter",
+    "casa-telegram",
+    "prancheta-trailer",
+    "video-XT7SfGRj0Kg"
+   ],
+   "abertura": "quer acompanhar",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "frase",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "Quer acompanhar os canais oficiais da casa? A página com todos eles reúne a turma. E a Prancheta também está por lá. #gamedevbr"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2744,26 +2768,32 @@
   "medido-itch-downloads-2026-12-09",
   "medido-itch-visitas-2026-12-09",
   "medido-itch-downloads-2026-12-10",
-  "medido-itch-visitas-2026-12-10"
+  "medido-itch-visitas-2026-12-10",
+  "video-XT7SfGRj0Kg"
  ],
  "ultimo": {
-  "quando": "2026-12-10T21:21:10Z",
+  "quando": "2026-12-11T12:01:06Z",
   "canal": "site",
-  "angulo": "marco_com_data",
-  "assunto": "ceifalume",
+  "angulo": "ponte_de_canal",
+  "assunto": "casa",
   "fatos": [
-   "ceifalume-versao"
+   "casa-canais",
+   "casa-newsletter",
+   "casa-telegram",
+   "prancheta-trailer",
+   "video-XT7SfGRj0Kg"
   ],
-  "abertura": "ceifalume chegou",
+  "abertura": "quer acompanhar",
   "tipo_abertura": "frase",
   "esqueleto": [
+   "pergunta",
    "frase",
    "frase",
    "frase"
   ],
   "hashtags": 1,
-  "nota": 0.846,
-  "texto": "Ceifalume chegou à versão 0.1 em 17 de setembro de 2026! Fazenda idle noturna para navegador e Android, feita em Godot 4. #ceifalume"
+  "nota": 0.769,
+  "texto": "Quer acompanhar os canais oficiais da casa? A página com todos eles reúne a turma. E a Prancheta também está por lá. #gamedevbr"
  },
  "publicacoes": [
   {
@@ -3787,6 +3817,17 @@
    "texto": "Ceifalume chegou à versão 0.1 em 17 de setembro de 2026! Fazenda idle noturna para navegador e Android, feita em Godot 4. #ceifalume",
    "titulo": "Ceifalume chegou à versão 0.1 em 17 de setembro de 2026!",
    "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-11T12:01:06Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Quer acompanhar os canais oficiais da casa? A página com todos eles reúne a turma. E a Prancheta também está por lá. #gamedevbr",
+   "titulo": "Quer acompanhar os canais oficiais da casa?",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]
