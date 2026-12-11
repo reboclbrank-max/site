@@ -135,3 +135,6 @@
 
 ## 10/12/2026
 - bsky_seguidores=NAO_CONFIGURADO · ig_seguidores=0(api) · ig_posts=369(api) · itch_downloads=54(api) · itch_visitas=240(api) · youtube_inscritos=26(api) · youtube_shorts=13(api) · itch_seguidores=SEM_API · alcance=NAO_OBSERVAVEL · engajamento=NAO_OBSERVAVEL · conversao=NAO_OBSERVAVEL
+
+## 11/12/2026
+- bsky_seguidores=NAO_CONFIGURADO · ig_seguidores=0(api) · ig_posts=387(api) · itch_downloads=54(api) · itch_visitas=242(api) · youtube_inscritos=26(api) · youtube_shorts=13(api) · itch_seguidores=SEM_API · alcance=NAO_OBSERVAVEL · engajamento=NAO_OBSERVAVEL · conversao=NAO_OBSERVAVEL
