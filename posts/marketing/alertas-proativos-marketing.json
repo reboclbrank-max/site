@@ -2,39 +2,39 @@
   "ativo": true,
   "alertas": [
     {
-      "id": "al_1796950002949_001",
+      "id": "al_1796968013136_001",
       "tipo": "engajamento_baixo",
       "mensagem": "Engajamento baixo no youtube para prancheta: 2 interações",
       "severidade": "media",
       "rede": "youtube",
-      "criadoEm": "2026-12-11T00:46:42.949Z",
+      "criadoEm": "2026-12-11T05:46:53.136Z",
       "resolvido": false
     },
     {
-      "id": "al_1796950002952_002",
+      "id": "al_1796968013136_002",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para ambos há 4h",
+      "mensagem": "Fila estagnada em instagram para ambos há 9h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-12-11T00:46:42.952Z",
+      "criadoEm": "2026-12-11T05:46:53.136Z",
       "resolvido": false
     },
     {
-      "id": "al_1796950002955_003",
+      "id": "al_1796968013136_003",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para ceifalume há 3h",
+      "mensagem": "Fila estagnada em instagram para ceifalume há 8h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-12-11T00:46:42.955Z",
+      "criadoEm": "2026-12-11T05:46:53.136Z",
       "resolvido": false
     },
     {
-      "id": "al_1796950002956_004",
+      "id": "al_1796968013137_004",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para prancheta há 3h",
+      "mensagem": "Fila estagnada em instagram para prancheta há 8h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-12-11T00:46:42.956Z",
+      "criadoEm": "2026-12-11T05:46:53.137Z",
       "resolvido": false
     }
   ],
@@ -55,7 +55,7 @@
       "ativo": true
     }
   ],
-  "ultima_execucao": "2026-12-11T00:46:42.949Z",
-  "criadoEm": "2026-12-11T00:46:42.949Z",
-  "atualizadoEm": "2026-12-11T00:46:42.956Z"
+  "ultima_execucao": "2026-12-11T05:46:53.136Z",
+  "criadoEm": "2026-12-11T05:46:53.135Z",
+  "atualizadoEm": "2026-12-11T05:46:53.137Z"
 }
