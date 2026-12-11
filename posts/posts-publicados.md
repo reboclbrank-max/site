@@ -628,3 +628,6 @@ Ceifalume chegou à versão 0.1 em 17 de setembro de 2026! Fazenda idle noturna 
 
 ## 11/12/2026 12:01 UTC
 Quer acompanhar os canais oficiais da casa? A página com todos eles reúne a turma. E a Prancheta também está por lá. #gamedevbr
+
+## 11/12/2026 16:01 UTC
+1. Abra a Prancheta no navegador ou Android. 2. Comece sua carreira no futebol. 3. Explore as duas divisões e a copa. #prancheta

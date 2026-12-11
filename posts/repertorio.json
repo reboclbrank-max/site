@@ -2573,6 +2573,34 @@
    "hashtags": 1,
    "nota": 0.769,
    "texto": "Quer acompanhar os canais oficiais da casa? A página com todos eles reúne a turma. E a Prancheta também está por lá. #gamedevbr"
+  },
+  {
+   "quando": "2026-12-11T16:01:13Z",
+   "canal": "site",
+   "angulo": "tres_passos",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-offline",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "1. abra",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "passo",
+    "frase",
+    "passo",
+    "frase",
+    "passo",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.846,
+   "texto": "1. Abra a Prancheta no navegador ou Android. 2. Comece sua carreira no futebol. 3. Explore as duas divisões e a copa. #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2772,28 +2800,32 @@
   "video-XT7SfGRj0Kg"
  ],
  "ultimo": {
-  "quando": "2026-12-11T12:01:06Z",
+  "quando": "2026-12-11T16:01:13Z",
   "canal": "site",
-  "angulo": "ponte_de_canal",
-  "assunto": "casa",
+  "angulo": "tres_passos",
+  "assunto": "prancheta",
   "fatos": [
-   "casa-canais",
-   "casa-newsletter",
-   "casa-telegram",
-   "prancheta-trailer",
-   "video-XT7SfGRj0Kg"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-offline",
+   "prancheta-acessibilidade",
+   "prancheta-guia"
   ],
-  "abertura": "quer acompanhar",
+  "abertura": "1. abra",
   "tipo_abertura": "frase",
   "esqueleto": [
-   "pergunta",
+   "passo",
    "frase",
+   "passo",
    "frase",
+   "passo",
    "frase"
   ],
   "hashtags": 1,
-  "nota": 0.769,
-  "texto": "Quer acompanhar os canais oficiais da casa? A página com todos eles reúne a turma. E a Prancheta também está por lá. #gamedevbr"
+  "nota": 0.846,
+  "texto": "1. Abra a Prancheta no navegador ou Android. 2. Comece sua carreira no futebol. 3. Explore as duas divisões e a copa. #prancheta"
  },
  "publicacoes": [
   {
@@ -3828,6 +3860,17 @@
    "texto": "Quer acompanhar os canais oficiais da casa? A página com todos eles reúne a turma. E a Prancheta também está por lá. #gamedevbr",
    "titulo": "Quer acompanhar os canais oficiais da casa?",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-11T16:01:13Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "1. Abra a Prancheta no navegador ou Android. 2. Comece sua carreira no futebol. 3. Explore as duas divisões e a copa. #prancheta",
+   "titulo": "Prancheta — 1. Abra a Prancheta no navegador ou Android. 2. Comece sua carreira no futeb",
+   "nota": 0.846,
    "tipo": "publicacao"
   }
  ]
