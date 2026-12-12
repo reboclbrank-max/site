@@ -2703,6 +2703,46 @@
    "hashtags": 1,
    "nota": 0.692,
    "texto": "Ajuste o time durante a partida: o técnico pode fazer até 5 trocas. #prancheta"
+  },
+  {
+   "quando": "2026-12-12T19:01:03Z",
+   "canal": "site",
+   "angulo": "numero_medido",
+   "assunto": "casa",
+   "fatos": [
+    "medido-video",
+    "medido-instagram-publicacoes-2026-12-05",
+    "medido-bluesky-seguidores-2026-12-05",
+    "medido-youtube-inscritos-2026-12-05",
+    "medido-youtube-shorts-2026-12-05",
+    "medido-instagram-publicacoes-2026-12-07",
+    "medido-bluesky-seguidores-2026-12-07",
+    "medido-youtube-inscritos-2026-12-07",
+    "medido-youtube-shorts-2026-12-07",
+    "medido-instagram-publicacoes-2026-12-08",
+    "medido-bluesky-seguidores-2026-12-08",
+    "medido-youtube-inscritos-2026-12-08",
+    "medido-youtube-shorts-2026-12-08",
+    "medido-instagram-publicacoes-2026-12-09",
+    "medido-views-rksikwr1qfy-2026-12-09",
+    "medido-youtube-inscritos-2026-12-09",
+    "medido-youtube-shorts-2026-12-09",
+    "medido-instagram-publicacoes-2026-12-10",
+    "medido-views-rksikwr1qfy-2026-12-10",
+    "medido-bluesky-seguidores-2026-12-10",
+    "medido-youtube-inscritos-2026-12-10",
+    "medido-youtube-shorts-2026-12-10"
+   ],
+   "abertura": "30 seguidores",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 2,
+   "nota": 0.692,
+   "texto": "30 seguidores no Bluesky hoje, contados pela própria casa. Ceifalume agradece quem chegou cedo. #gamedevbr #godot"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2919,27 +2959,44 @@
   "medido-youtube-shorts-2026-12-10"
  ],
  "ultimo": {
-  "quando": "2026-12-12T16:41:19Z",
+  "quando": "2026-12-12T19:01:03Z",
   "canal": "site",
-  "angulo": "mecanica_por_dentro",
-  "assunto": "prancheta",
+  "angulo": "numero_medido",
+  "assunto": "casa",
   "fatos": [
-   "prancheta-trocas",
-   "prancheta-narracao",
-   "prancheta-divisoes",
-   "prancheta-mercado",
-   "prancheta-acessibilidade",
-   "prancheta-guia"
+   "medido-video",
+   "medido-instagram-publicacoes-2026-12-05",
+   "medido-bluesky-seguidores-2026-12-05",
+   "medido-youtube-inscritos-2026-12-05",
+   "medido-youtube-shorts-2026-12-05",
+   "medido-instagram-publicacoes-2026-12-07",
+   "medido-bluesky-seguidores-2026-12-07",
+   "medido-youtube-inscritos-2026-12-07",
+   "medido-youtube-shorts-2026-12-07",
+   "medido-instagram-publicacoes-2026-12-08",
+   "medido-bluesky-seguidores-2026-12-08",
+   "medido-youtube-inscritos-2026-12-08",
+   "medido-youtube-shorts-2026-12-08",
+   "medido-instagram-publicacoes-2026-12-09",
+   "medido-views-rksikwr1qfy-2026-12-09",
+   "medido-youtube-inscritos-2026-12-09",
+   "medido-youtube-shorts-2026-12-09",
+   "medido-instagram-publicacoes-2026-12-10",
+   "medido-views-rksikwr1qfy-2026-12-10",
+   "medido-bluesky-seguidores-2026-12-10",
+   "medido-youtube-inscritos-2026-12-10",
+   "medido-youtube-shorts-2026-12-10"
   ],
-  "abertura": "ajuste o",
-  "tipo_abertura": "rotulo",
+  "abertura": "30 seguidores",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "rotulo",
+   "frase",
+   "frase",
    "frase"
   ],
-  "hashtags": 1,
+  "hashtags": 2,
   "nota": 0.692,
-  "texto": "Ajuste o time durante a partida: o técnico pode fazer até 5 trocas. #prancheta"
+  "texto": "30 seguidores no Bluesky hoje, contados pela própria casa. Ceifalume agradece quem chegou cedo. #gamedevbr #godot"
  },
  "publicacoes": [
   {
@@ -4028,6 +4085,17 @@
    "fatos": [],
    "texto": "Ajuste o time durante a partida: o técnico pode fazer até 5 trocas. #prancheta",
    "titulo": "Ajuste o time durante a partida: o técnico pode fazer até 5 trocas.",
+   "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-12T19:01:03Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "30 seguidores no Bluesky hoje, contados pela própria casa. Ceifalume agradece quem chegou cedo. #gamedevbr #godot",
+   "titulo": "30 seguidores no Bluesky hoje, contados pela própria casa.",
    "nota": 0.692,
    "tipo": "publicacao"
   }

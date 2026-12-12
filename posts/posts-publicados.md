@@ -643,3 +643,6 @@ Você já parou pra pensar que a versão 0.1 do Prancheta é, na real, o seu di�
 
 ## 12/12/2026 16:41 UTC
 Ajuste o time durante a partida: o técnico pode fazer até 5 trocas. #prancheta
+
+## 12/12/2026 19:01 UTC
+30 seguidores no Bluesky hoje, contados pela própria casa. Ceifalume agradece quem chegou cedo. #gamedevbr #godot
