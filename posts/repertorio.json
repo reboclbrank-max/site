@@ -2620,6 +2620,46 @@
    "hashtags": 0,
    "nota": 0.692,
    "texto": "Sem cadastro, sem compra, sem espera. Jogos grátis de verdade porque seu tempo não tem preço. Tudo centralizado no Prancheta."
+  },
+  {
+   "quando": "2026-12-12T12:01:33Z",
+   "canal": "site",
+   "angulo": "dica_de_jogador",
+   "assunto": "casa",
+   "fatos": [
+    "medido-video",
+    "medido-instagram-publicacoes-2026-12-05",
+    "medido-bluesky-seguidores-2026-12-05",
+    "medido-youtube-inscritos-2026-12-05",
+    "medido-youtube-shorts-2026-12-05",
+    "medido-instagram-publicacoes-2026-12-07",
+    "medido-bluesky-seguidores-2026-12-07",
+    "medido-youtube-inscritos-2026-12-07",
+    "medido-youtube-shorts-2026-12-07",
+    "medido-instagram-publicacoes-2026-12-08",
+    "medido-bluesky-seguidores-2026-12-08",
+    "medido-youtube-inscritos-2026-12-08",
+    "medido-youtube-shorts-2026-12-08",
+    "medido-instagram-publicacoes-2026-12-09",
+    "medido-views-rksikwr1qfy-2026-12-09",
+    "medido-youtube-inscritos-2026-12-09",
+    "medido-youtube-shorts-2026-12-09",
+    "medido-instagram-publicacoes-2026-12-10",
+    "medido-views-rksikwr1qfy-2026-12-10",
+    "medido-bluesky-seguidores-2026-12-10",
+    "medido-youtube-inscritos-2026-12-10",
+    "medido-youtube-shorts-2026-12-10"
+   ],
+   "abertura": "perdeu a",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 0,
+   "nota": 0.769,
+   "texto": "Perdeu a dica do Ceifalume sobre o segredo do porão? Com só 30 no Bluesky, a casa responde direto no feed. Segue lá antes do próximo update."
   }
  ],
  "fatos_de_uma_vez": [
@@ -2816,26 +2856,64 @@
   "medido-itch-visitas-2026-12-09",
   "medido-itch-downloads-2026-12-10",
   "medido-itch-visitas-2026-12-10",
-  "video-XT7SfGRj0Kg"
+  "video-XT7SfGRj0Kg",
+  "medido-instagram-publicacoes-2026-12-07",
+  "medido-bluesky-seguidores-2026-12-07",
+  "medido-youtube-inscritos-2026-12-07",
+  "medido-youtube-shorts-2026-12-07",
+  "medido-instagram-publicacoes-2026-12-08",
+  "medido-bluesky-seguidores-2026-12-08",
+  "medido-youtube-inscritos-2026-12-08",
+  "medido-youtube-shorts-2026-12-08",
+  "medido-instagram-publicacoes-2026-12-09",
+  "medido-views-rksikwr1qfy-2026-12-09",
+  "medido-youtube-inscritos-2026-12-09",
+  "medido-youtube-shorts-2026-12-09",
+  "medido-instagram-publicacoes-2026-12-10",
+  "medido-views-rksikwr1qfy-2026-12-10",
+  "medido-bluesky-seguidores-2026-12-10",
+  "medido-youtube-inscritos-2026-12-10",
+  "medido-youtube-shorts-2026-12-10"
  ],
  "ultimo": {
-  "quando": "2026-12-11T20:41:07Z",
+  "quando": "2026-12-12T12:01:33Z",
   "canal": "site",
-  "angulo": "o_que_nao_tem",
+  "angulo": "dica_de_jogador",
   "assunto": "casa",
   "fatos": [
-   "casa-site-gratis"
+   "medido-video",
+   "medido-instagram-publicacoes-2026-12-05",
+   "medido-bluesky-seguidores-2026-12-05",
+   "medido-youtube-inscritos-2026-12-05",
+   "medido-youtube-shorts-2026-12-05",
+   "medido-instagram-publicacoes-2026-12-07",
+   "medido-bluesky-seguidores-2026-12-07",
+   "medido-youtube-inscritos-2026-12-07",
+   "medido-youtube-shorts-2026-12-07",
+   "medido-instagram-publicacoes-2026-12-08",
+   "medido-bluesky-seguidores-2026-12-08",
+   "medido-youtube-inscritos-2026-12-08",
+   "medido-youtube-shorts-2026-12-08",
+   "medido-instagram-publicacoes-2026-12-09",
+   "medido-views-rksikwr1qfy-2026-12-09",
+   "medido-youtube-inscritos-2026-12-09",
+   "medido-youtube-shorts-2026-12-09",
+   "medido-instagram-publicacoes-2026-12-10",
+   "medido-views-rksikwr1qfy-2026-12-10",
+   "medido-bluesky-seguidores-2026-12-10",
+   "medido-youtube-inscritos-2026-12-10",
+   "medido-youtube-shorts-2026-12-10"
   ],
-  "abertura": "sem cadastro,",
+  "abertura": "perdeu a",
   "tipo_abertura": "frase",
   "esqueleto": [
+   "pergunta",
    "frase",
-   "convite",
    "frase"
   ],
   "hashtags": 0,
-  "nota": 0.692,
-  "texto": "Sem cadastro, sem compra, sem espera. Jogos grátis de verdade porque seu tempo não tem preço. Tudo centralizado no Prancheta."
+  "nota": 0.769,
+  "texto": "Perdeu a dica do Ceifalume sobre o segredo do porão? Com só 30 no Bluesky, a casa responde direto no feed. Segue lá antes do próximo update."
  },
  "publicacoes": [
   {
@@ -3892,6 +3970,17 @@
    "texto": "Sem cadastro, sem compra, sem espera. Jogos grátis de verdade porque seu tempo não tem preço. Tudo centralizado no Prancheta.",
    "titulo": "Sem cadastro, sem compra, sem espera.",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-12T12:01:33Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Perdeu a dica do Ceifalume sobre o segredo do porão? Com só 30 no Bluesky, a casa responde direto no feed. Segue lá antes do próximo update.",
+   "titulo": "Perdeu a dica do Ceifalume sobre o segredo do porão?",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]

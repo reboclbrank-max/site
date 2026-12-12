@@ -634,3 +634,6 @@ Quer acompanhar os canais oficiais da casa? A página com todos eles reúne a tu
 
 ## 11/12/2026 20:41 UTC
 Sem cadastro, sem compra, sem espera. Jogos grátis de verdade porque seu tempo não tem preço. Tudo centralizado no Prancheta.
+
+## 12/12/2026 12:01 UTC
+Perdeu a dica do Ceifalume sobre o segredo do porão? Com só 30 no Bluesky, a casa responde direto no feed. Segue lá antes do próximo update.
