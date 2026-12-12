@@ -637,3 +637,6 @@ Sem cadastro, sem compra, sem espera. Jogos grátis de verdade porque seu tempo 
 
 ## 12/12/2026 12:01 UTC
 Perdeu a dica do Ceifalume sobre o segredo do porão? Com só 30 no Bluesky, a casa responde direto no feed. Segue lá antes do próximo update.
+
+## 12/12/2026 14:21 UTC
+Você já parou pra pensar que a versão 0.1 do Prancheta é, na real, o seu diário de decisões? Cada bug resolvido sozinho vira regra de negócio do seu engine. #gamedevbr

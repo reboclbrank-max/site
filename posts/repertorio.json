@@ -2660,6 +2660,26 @@
    "hashtags": 0,
    "nota": 0.769,
    "texto": "Perdeu a dica do Ceifalume sobre o segredo do porão? Com só 30 no Bluesky, a casa responde direto no feed. Segue lá antes do próximo update."
+  },
+  {
+   "quando": "2026-12-12T14:21:21Z",
+   "canal": "site",
+   "angulo": "pergunta_que_ensina",
+   "assunto": "oficio",
+   "fatos": [
+    "oficio-versao-prancheta",
+    "oficio-versao-ceifalume"
+   ],
+   "abertura": "voce ja",
+   "tipo_abertura": "voce",
+   "esqueleto": [
+    "pergunta",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.846,
+   "texto": "Você já parou pra pensar que a versão 0.1 do Prancheta é, na real, o seu diário de decisões? Cada bug resolvido sozinho vira regra de negócio do seu engine. #ga"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2876,44 +2896,24 @@
   "medido-youtube-shorts-2026-12-10"
  ],
  "ultimo": {
-  "quando": "2026-12-12T12:01:33Z",
+  "quando": "2026-12-12T14:21:21Z",
   "canal": "site",
-  "angulo": "dica_de_jogador",
-  "assunto": "casa",
+  "angulo": "pergunta_que_ensina",
+  "assunto": "oficio",
   "fatos": [
-   "medido-video",
-   "medido-instagram-publicacoes-2026-12-05",
-   "medido-bluesky-seguidores-2026-12-05",
-   "medido-youtube-inscritos-2026-12-05",
-   "medido-youtube-shorts-2026-12-05",
-   "medido-instagram-publicacoes-2026-12-07",
-   "medido-bluesky-seguidores-2026-12-07",
-   "medido-youtube-inscritos-2026-12-07",
-   "medido-youtube-shorts-2026-12-07",
-   "medido-instagram-publicacoes-2026-12-08",
-   "medido-bluesky-seguidores-2026-12-08",
-   "medido-youtube-inscritos-2026-12-08",
-   "medido-youtube-shorts-2026-12-08",
-   "medido-instagram-publicacoes-2026-12-09",
-   "medido-views-rksikwr1qfy-2026-12-09",
-   "medido-youtube-inscritos-2026-12-09",
-   "medido-youtube-shorts-2026-12-09",
-   "medido-instagram-publicacoes-2026-12-10",
-   "medido-views-rksikwr1qfy-2026-12-10",
-   "medido-bluesky-seguidores-2026-12-10",
-   "medido-youtube-inscritos-2026-12-10",
-   "medido-youtube-shorts-2026-12-10"
+   "oficio-versao-prancheta",
+   "oficio-versao-ceifalume"
   ],
-  "abertura": "perdeu a",
-  "tipo_abertura": "frase",
+  "abertura": "voce ja",
+  "tipo_abertura": "voce",
   "esqueleto": [
    "pergunta",
    "frase",
    "frase"
   ],
-  "hashtags": 0,
-  "nota": 0.769,
-  "texto": "Perdeu a dica do Ceifalume sobre o segredo do porão? Com só 30 no Bluesky, a casa responde direto no feed. Segue lá antes do próximo update."
+  "hashtags": 1,
+  "nota": 0.846,
+  "texto": "Você já parou pra pensar que a versão 0.1 do Prancheta é, na real, o seu diário de decisões? Cada bug resolvido sozinho vira regra de negócio do seu engine. #ga"
  },
  "publicacoes": [
   {
@@ -3981,6 +3981,17 @@
    "texto": "Perdeu a dica do Ceifalume sobre o segredo do porão? Com só 30 no Bluesky, a casa responde direto no feed. Segue lá antes do próximo update.",
    "titulo": "Perdeu a dica do Ceifalume sobre o segredo do porão?",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-12T14:21:21Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Você já parou pra pensar que a versão 0.1 do Prancheta é, na real, o seu diário de decisões? Cada bug resolvido sozinho vira regra de negócio do seu engine. #gamedevbr",
+   "titulo": "Você já parou pra pensar que a versão 0.1 do Prancheta é, na real, o seu diário de decis",
+   "nota": 0.846,
    "tipo": "publicacao"
   }
  ]
