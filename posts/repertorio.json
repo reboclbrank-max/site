@@ -2680,6 +2680,29 @@
    "hashtags": 1,
    "nota": 0.846,
    "texto": "Você já parou pra pensar que a versão 0.1 do Prancheta é, na real, o seu diário de decisões? Cada bug resolvido sozinho vira regra de negócio do seu engine. #ga"
+  },
+  {
+   "quando": "2026-12-12T16:41:19Z",
+   "canal": "site",
+   "angulo": "mecanica_por_dentro",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "ajuste o",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.692,
+   "texto": "Ajuste o time durante a partida: o técnico pode fazer até 5 trocas. #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2896,24 +2919,27 @@
   "medido-youtube-shorts-2026-12-10"
  ],
  "ultimo": {
-  "quando": "2026-12-12T14:21:21Z",
+  "quando": "2026-12-12T16:41:19Z",
   "canal": "site",
-  "angulo": "pergunta_que_ensina",
-  "assunto": "oficio",
+  "angulo": "mecanica_por_dentro",
+  "assunto": "prancheta",
   "fatos": [
-   "oficio-versao-prancheta",
-   "oficio-versao-ceifalume"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-acessibilidade",
+   "prancheta-guia"
   ],
-  "abertura": "voce ja",
-  "tipo_abertura": "voce",
+  "abertura": "ajuste o",
+  "tipo_abertura": "rotulo",
   "esqueleto": [
-   "pergunta",
-   "frase",
+   "rotulo",
    "frase"
   ],
   "hashtags": 1,
-  "nota": 0.846,
-  "texto": "Você já parou pra pensar que a versão 0.1 do Prancheta é, na real, o seu diário de decisões? Cada bug resolvido sozinho vira regra de negócio do seu engine. #ga"
+  "nota": 0.692,
+  "texto": "Ajuste o time durante a partida: o técnico pode fazer até 5 trocas. #prancheta"
  },
  "publicacoes": [
   {
@@ -3992,6 +4018,17 @@
    "texto": "Você já parou pra pensar que a versão 0.1 do Prancheta é, na real, o seu diário de decisões? Cada bug resolvido sozinho vira regra de negócio do seu engine. #gamedevbr",
    "titulo": "Você já parou pra pensar que a versão 0.1 do Prancheta é, na real, o seu diário de decis",
    "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-12T16:41:19Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Ajuste o time durante a partida: o técnico pode fazer até 5 trocas. #prancheta",
+   "titulo": "Ajuste o time durante a partida: o técnico pode fazer até 5 trocas.",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]

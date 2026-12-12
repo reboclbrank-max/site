@@ -640,3 +640,6 @@ Perdeu a dica do Ceifalume sobre o segredo do porão? Com só 30 no Bluesky, a c
 
 ## 12/12/2026 14:21 UTC
 Você já parou pra pensar que a versão 0.1 do Prancheta é, na real, o seu diário de decisões? Cada bug resolvido sozinho vira regra de negócio do seu engine. #gamedevbr
+
+## 12/12/2026 16:41 UTC
+Ajuste o time durante a partida: o técnico pode fazer até 5 trocas. #prancheta
