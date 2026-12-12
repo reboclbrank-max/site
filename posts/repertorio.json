@@ -2743,6 +2743,30 @@
    "hashtags": 2,
    "nota": 0.692,
    "texto": "30 seguidores no Bluesky hoje, contados pela própria casa. Ceifalume agradece quem chegou cedo. #gamedevbr #godot"
+  },
+  {
+   "quando": "2026-12-12T21:21:09Z",
+   "canal": "site",
+   "angulo": "pergunta_ao_publico",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-ficticio",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "na partida,",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "Na partida, você prefere distribuir as até 5 trocas ao longo do jogo ou fazer todas de uma vez? #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -2959,44 +2983,28 @@
   "medido-youtube-shorts-2026-12-10"
  ],
  "ultimo": {
-  "quando": "2026-12-12T19:01:03Z",
+  "quando": "2026-12-12T21:21:09Z",
   "canal": "site",
-  "angulo": "numero_medido",
-  "assunto": "casa",
+  "angulo": "pergunta_ao_publico",
+  "assunto": "prancheta",
   "fatos": [
-   "medido-video",
-   "medido-instagram-publicacoes-2026-12-05",
-   "medido-bluesky-seguidores-2026-12-05",
-   "medido-youtube-inscritos-2026-12-05",
-   "medido-youtube-shorts-2026-12-05",
-   "medido-instagram-publicacoes-2026-12-07",
-   "medido-bluesky-seguidores-2026-12-07",
-   "medido-youtube-inscritos-2026-12-07",
-   "medido-youtube-shorts-2026-12-07",
-   "medido-instagram-publicacoes-2026-12-08",
-   "medido-bluesky-seguidores-2026-12-08",
-   "medido-youtube-inscritos-2026-12-08",
-   "medido-youtube-shorts-2026-12-08",
-   "medido-instagram-publicacoes-2026-12-09",
-   "medido-views-rksikwr1qfy-2026-12-09",
-   "medido-youtube-inscritos-2026-12-09",
-   "medido-youtube-shorts-2026-12-09",
-   "medido-instagram-publicacoes-2026-12-10",
-   "medido-views-rksikwr1qfy-2026-12-10",
-   "medido-bluesky-seguidores-2026-12-10",
-   "medido-youtube-inscritos-2026-12-10",
-   "medido-youtube-shorts-2026-12-10"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-ficticio",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-acessibilidade",
+   "prancheta-guia"
   ],
-  "abertura": "30 seguidores",
+  "abertura": "na partida,",
   "tipo_abertura": "frase",
   "esqueleto": [
-   "frase",
-   "frase",
+   "pergunta",
    "frase"
   ],
-  "hashtags": 2,
-  "nota": 0.692,
-  "texto": "30 seguidores no Bluesky hoje, contados pela própria casa. Ceifalume agradece quem chegou cedo. #gamedevbr #godot"
+  "hashtags": 1,
+  "nota": 0.769,
+  "texto": "Na partida, você prefere distribuir as até 5 trocas ao longo do jogo ou fazer todas de uma vez? #prancheta"
  },
  "publicacoes": [
   {
@@ -4097,6 +4105,17 @@
    "texto": "30 seguidores no Bluesky hoje, contados pela própria casa. Ceifalume agradece quem chegou cedo. #gamedevbr #godot",
    "titulo": "30 seguidores no Bluesky hoje, contados pela própria casa.",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-12T21:21:09Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Na partida, você prefere distribuir as até 5 trocas ao longo do jogo ou fazer todas de uma vez? #prancheta",
+   "titulo": "Na partida, você prefere distribuir as até 5 trocas ao longo do jogo ou fazer todas de u",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]
