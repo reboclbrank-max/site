@@ -5,15 +5,15 @@
    "angulo": null,
    "fato": null,
    "numeros": {
-    "plantadas": 14,
-    "colhidas": 5,
-    "toques": 953,
-    "segundos": 131
+    "plantadas": 13,
+    "colhidas": 8,
+    "toques": 802,
+    "segundos": 137
    },
    "slug": "ceifalume",
    "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
    "arquivo_existe": true,
-   "bytes": 3734993,
+   "bytes": 3797115,
    "capa": "media/gameplay/ceifalume-capa.png",
    "capa_existe": true,
    "dimensoes": [
@@ -21,8 +21,8 @@
     720
    ],
    "formato": "vídeo normal (16:9)",
-   "titulo": "CEIFALUME 0.1: 5 colheitas, 14 mudas plantadas, 953 toques em 2 min de jogo",
-   "descricao": "CEIFALUME 0.1 — jogo idle de fazenda noturna.\n\nComo funciona: plante, colha e negocie à luz da lanterna.\nO que chama atenção: as plantações crescem por até 8 horas mesmo com o jogo fechado.\nOnde jogar: grátis no navegador ou no Android, sem conta.\nFeito com Godot, feito no Brasil.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nEsta partida: 14 mudas plantadas, 5 colheitas, 953 toques em 2 minutos de gravação.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\n#jogobrasileiro #godot",
+   "titulo": "CEIFALUME 0.1: 8 colheitas, 13 mudas plantadas, 802 toques em 2 min de jogo",
+   "descricao": "CEIFALUME 0.1 — jogo idle de fazenda noturna.\n\nComo funciona: plante, colha e negocie à luz da lanterna.\nO que chama atenção: as plantações crescem por até 8 horas mesmo com o jogo fechado.\nOnde jogar: grátis no navegador ou no Android, sem conta.\nFeito com Godot, feito no Brasil.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nEsta partida: 13 mudas plantadas, 8 colheitas, 802 toques em 2 minutos de gravação.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\n#jogobrasileiro #godot",
    "tags": [
     "ceifalume",
     "jogo de fazenda",
