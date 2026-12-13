@@ -5530,3 +5530,29 @@
 | regua de metas (medicao) | ✅ bsky_seguidores=NAO_CONFIGURADO · ig_seguidores=NAO_OBSERVAVEL · ig_posts=NAO_OBSERVAVEL · itch_downloads=54(api) · itch_visitas=243(api) · youtube_inscritos=26(api) · youtube_shorts=13(api) · itch_seguidores=SEM_API · a |
 
 > Na partida, você prefere distribuir as até 5 trocas ao longo do jogo ou fazer todas de uma vez? #prancheta
+
+## 13/12/2026 21:10 UTC
+
+| canal | resultado |
+|---|---|
+| cerebro | ✅ redator: passou: janela ok, título próprio, um assunto, forma nova, texto novo · nota 0.77 |
+| pauta do ciclo | ✅ convite_a_testar · ceifalume |
+| destino editorial | ✅ rota oficial ceifalume |
+| tema do ciclo | ✅ convite_a_testar · ceifalume |
+| ntfy (push do dono) | ✅ push 200 |
+| telegram | ⚪ falta o segredo TELEGRAM_TOKEN + TELEGRAM_CHAT |
+| bluesky | ⚪ falta o segredo BLUESKY_HANDLE + BLUESKY_APPPASS |
+| mastodon | ⚪ falta o segredo MASTODON_URL + MASTODON_TOKEN |
+| reel semanal | ❌ portão recusou o reel: nota do juízo abaixo do mínimo (0.61 < 0.65) |
+| instagram | ❌ portão recusou o instagram: nota do juízo abaixo do mínimo (0.61 < 0.6 |
+| threads | ⚪ falta o segredo THREADS_USER_ID + THREADS_TOKEN |
+| nostr | ⚪ falta o segredo NOSTR_KEY |
+| discord | ⚪ falta o segredo DISCORD_WEBHOOK |
+| cacador de oportunidades | ⚪ configuracao do canal ausente |
+| aula do cerebro | ✅ licao gravada (6 perguntas no ciclo) |
+| descobridor de redes | ✅ pesquisei 12 redes → 5 livre(s): meta.discourse, tilvids-pee |
+| censo mundial | ✅ mundo medido: redes-ativas=52 · redes-mortas=35 |
+| vigia da caixa (auto-recovery) | ✅ cofare sem gmail |
+| regua de metas (medicao) | ✅ bsky_seguidores=NAO_CONFIGURADO · ig_seguidores=NAO_OBSERVAVEL · ig_posts=NAO_OBSERVAVEL · itch_downloads=54(api) · itch_visitas=245(api) · youtube_inscritos=26(api) · youtube_shorts=13(api) · itch_seguidores=SEM_API · a |
+
+> Procurando testadores para Ceifalume (idle noturna, nav/Android): jogue, reporte bugs e diga se a progressão das 6 culturas (inclui abóbora) faz senti

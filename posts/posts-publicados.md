@@ -649,3 +649,6 @@ Ajuste o time durante a partida: o técnico pode fazer até 5 trocas. #prancheta
 
 ## 12/12/2026 21:21 UTC
 Na partida, você prefere distribuir as até 5 trocas ao longo do jogo ou fazer todas de uma vez? #prancheta
+
+## 13/12/2026 21:10 UTC
+Procurando testadores para Ceifalume (idle noturna, nav/Android): jogue, reporte bugs e diga se a progressão das 6 culturas (inclui abóbora) faz sentido.
