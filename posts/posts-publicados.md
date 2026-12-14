@@ -655,3 +655,6 @@ Procurando testadores para Ceifalume (idle noturna, nav/Android): jogue, reporte
 
 ## 14/12/2026 12:03 UTC
 Você pisca, abre a Prancheta e já está jogando: os jogos da REBOCL BRANK são grátis, sem cadastro nem compra. #gamedevbr
+
+## 14/12/2026 16:22 UTC
+Versão 0.1 do Prancheta no ar desde seis de outubro de dois mil e vinte e seis. Gestão tática direto no navegador e Android. #prancheta

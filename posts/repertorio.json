@@ -2808,6 +2808,25 @@
    "hashtags": 1,
    "nota": 0.769,
    "texto": "Você pisca, abre a Prancheta e já está jogando: os jogos da REBOCL BRANK são grátis, sem cadastro nem compra. #gamedevbr"
+  },
+  {
+   "quando": "2026-12-14T16:21:42Z",
+   "canal": "site",
+   "angulo": "marco_com_data",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-versao"
+   ],
+   "abertura": "versao 0.1",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.846,
+   "texto": "Versão 0.1 do Prancheta no ar desde seis de outubro de dois mil e vinte e seis. Gestão tática direto no navegador e Android. #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3024,22 +3043,23 @@
   "medido-youtube-shorts-2026-12-10"
  ],
  "ultimo": {
-  "quando": "2026-12-14T12:01:38Z",
+  "quando": "2026-12-14T16:21:42Z",
   "canal": "site",
-  "angulo": "cena_de_dois_segundos",
-  "assunto": "casa",
+  "angulo": "marco_com_data",
+  "assunto": "prancheta",
   "fatos": [
-   "casa-site-gratis"
+   "prancheta-versao"
   ],
-  "abertura": "voce pisca,",
-  "tipo_abertura": "voce",
+  "abertura": "versao 0.1",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "convite",
+   "frase",
+   "frase",
    "frase"
   ],
   "hashtags": 1,
-  "nota": 0.769,
-  "texto": "Você pisca, abre a Prancheta e já está jogando: os jogos da REBOCL BRANK são grátis, sem cadastro nem compra. #gamedevbr"
+  "nota": 0.846,
+  "texto": "Versão 0.1 do Prancheta no ar desde seis de outubro de dois mil e vinte e seis. Gestão tática direto no navegador e Android. #prancheta"
  },
  "publicacoes": [
   {
@@ -4173,6 +4193,17 @@
    "texto": "Você pisca, abre a Prancheta e já está jogando: os jogos da REBOCL BRANK são grátis, sem cadastro nem compra. #gamedevbr",
    "titulo": "Você pisca, abre a Prancheta e já está jogando: os jogos da REBOCL BRANK são grátis, sem",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-14T16:21:42Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Versão 0.1 do Prancheta no ar desde seis de outubro de dois mil e vinte e seis. Gestão tática direto no navegador e Android. #prancheta",
+   "titulo": "Versão 0.1 do Prancheta no ar desde seis de outubro de dois mil e vinte e seis.",
+   "nota": 0.846,
    "tipo": "publicacao"
   }
  ]
