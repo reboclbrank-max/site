@@ -5608,3 +5608,29 @@
 | regua de metas (medicao) | ✅ bsky_seguidores=NAO_CONFIGURADO · ig_seguidores=NAO_OBSERVAVEL · ig_posts=NAO_OBSERVAVEL · itch_downloads=55(api) · itch_visitas=247(api) · youtube_inscritos=26(api) · youtube_shorts=13(api) · itch_seguidores=SEM_API · a |
 
 > Versão 0.1 do Prancheta no ar desde seis de outubro de dois mil e vinte e seis. Gestão tática direto no navegador e Android. #prancheta
+
+## 14/12/2026 20:22 UTC
+
+| canal | resultado |
+|---|---|
+| cerebro | ✅ redator: passou: janela ok, título próprio, um assunto, forma nova, texto novo · nota 0.85 |
+| pauta do ciclo | ✅ pergunta_que_ensina · casa |
+| destino editorial | ✅ rota oficial catalogo |
+| tema do ciclo | ✅ pergunta_que_ensina · casa |
+| ntfy (push do dono) | ✅ push 200 |
+| telegram | ⚪ falta o segredo TELEGRAM_TOKEN + TELEGRAM_CHAT |
+| bluesky | ⚪ falta o segredo BLUESKY_HANDLE + BLUESKY_APPPASS |
+| mastodon | ⚪ falta o segredo MASTODON_URL + MASTODON_TOKEN |
+| reel semanal | ➖ reel sai no sabado a noite BRT (um por semana — qualidade >  |
+| instagram | ➖ fora da janela do instagram (dia 13h-16h / noite 21h-02h UTC |
+| threads | ⚪ falta o segredo THREADS_USER_ID + THREADS_TOKEN |
+| nostr | ⚪ falta o segredo NOSTR_KEY |
+| discord | ⚪ falta o segredo DISCORD_WEBHOOK |
+| cacador de oportunidades | ⚪ configuracao do canal ausente |
+| aula do cerebro | ✅ licao gravada (6 perguntas no ciclo) |
+| descobridor de redes | ✅ pesquisa de hoje ja registrada (1 ciclo por dia) |
+| censo mundial | ✅ censo de hoje ja registrado (1 por dia) |
+| vigia da caixa (auto-recovery) | ✅ cofare sem gmail |
+| regua de metas (medicao) | ✅ bsky_seguidores=NAO_CONFIGURADO · ig_seguidores=NAO_OBSERVAVEL · ig_posts=NAO_OBSERVAVEL · itch_downloads=55(api) · itch_visitas=247(api) · youtube_inscritos=26(api) · youtube_shorts=13(api) · itch_seguidores=SEM_API · a |
+
+> Quantos Shorts a Prancheta postou hoje (09/12)? Foram 13: volume diário ensina o algoritmo a recomendar seu jogo. #gamedevbr #godot
