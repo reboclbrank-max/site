@@ -2348,6 +2348,16 @@
    "quando": "2026-12-14",
    "validade_dias": 7,
    "repetivel": false
+  },
+  {
+   "id": "medido-views-iy37ewobg7u-2026-12-14",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "o vídeo \"PRANCHETA: instrução de pressão no intervalo e velocidade rápida\" está com 15 views, medido em 14/12",
+   "origem": "posts/youtube-metricas.json",
+   "quando": "2026-12-14",
+   "validade_dias": 3,
+   "repetivel": false
   }
  ]
 }

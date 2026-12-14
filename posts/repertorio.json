@@ -2790,6 +2790,24 @@
    "hashtags": 0,
    "nota": 0.769,
    "texto": "Procurando testadores para Ceifalume (idle noturna, nav/Android): jogue, reporte bugs e diga se a progressão das 6 culturas (inclui abóbora) faz sentido."
+  },
+  {
+   "quando": "2026-12-14T12:01:38Z",
+   "canal": "site",
+   "angulo": "cena_de_dois_segundos",
+   "assunto": "casa",
+   "fatos": [
+    "casa-site-gratis"
+   ],
+   "abertura": "voce pisca,",
+   "tipo_abertura": "voce",
+   "esqueleto": [
+    "convite",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "Você pisca, abre a Prancheta e já está jogando: os jogos da REBOCL BRANK são grátis, sem cadastro nem compra. #gamedevbr"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3006,27 +3024,22 @@
   "medido-youtube-shorts-2026-12-10"
  ],
  "ultimo": {
-  "quando": "2026-12-13T21:09:56Z",
+  "quando": "2026-12-14T12:01:38Z",
   "canal": "site",
-  "angulo": "convite_a_testar",
-  "assunto": "ceifalume",
+  "angulo": "cena_de_dois_segundos",
+  "assunto": "casa",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-apk",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias"
+   "casa-site-gratis"
   ],
-  "abertura": "procurando testadores",
-  "tipo_abertura": "frase",
+  "abertura": "voce pisca,",
+  "tipo_abertura": "voce",
   "esqueleto": [
-   "convite"
+   "convite",
+   "frase"
   ],
-  "hashtags": 0,
+  "hashtags": 1,
   "nota": 0.769,
-  "texto": "Procurando testadores para Ceifalume (idle noturna, nav/Android): jogue, reporte bugs e diga se a progressão das 6 culturas (inclui abóbora) faz sentido."
+  "texto": "Você pisca, abre a Prancheta e já está jogando: os jogos da REBOCL BRANK são grátis, sem cadastro nem compra. #gamedevbr"
  },
  "publicacoes": [
   {
@@ -4148,6 +4161,17 @@
    "fatos": [],
    "texto": "Procurando testadores para Ceifalume (idle noturna, nav/Android): jogue, reporte bugs e diga se a progressão das 6 culturas (inclui abóbora) faz sentido.",
    "titulo": "Procurando testadores para Ceifalume (idle noturna, nav/Android): jogue, reporte bugs e ",
+   "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-14T12:01:38Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Você pisca, abre a Prancheta e já está jogando: os jogos da REBOCL BRANK são grátis, sem cadastro nem compra. #gamedevbr",
+   "titulo": "Você pisca, abre a Prancheta e já está jogando: os jogos da REBOCL BRANK são grátis, sem",
    "nota": 0.769,
    "tipo": "publicacao"
   }

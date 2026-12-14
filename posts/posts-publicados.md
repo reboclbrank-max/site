@@ -652,3 +652,6 @@ Na partida, você prefere distribuir as até 5 trocas ao longo do jogo ou fazer 
 
 ## 13/12/2026 21:10 UTC
 Procurando testadores para Ceifalume (idle noturna, nav/Android): jogue, reporte bugs e diga se a progressão das 6 culturas (inclui abóbora) faz sentido.
+
+## 14/12/2026 12:03 UTC
+Você pisca, abre a Prancheta e já está jogando: os jogos da REBOCL BRANK são grátis, sem cadastro nem compra. #gamedevbr
