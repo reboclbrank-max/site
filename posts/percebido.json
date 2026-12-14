@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-14T12:00:26Z",
+ "quando": "2026-12-14T12:40:18Z",
  "_lei": "necessidade sem número não entra; o robô enfileira o que pode fazer e entrega ao dono o que só ele pode decidir.",
  "robo": [],
  "dono": [
@@ -11,6 +11,15 @@
    "verifica": "o canal sai de ⚪ para ✅ no próximo ciclo e no painel (marketing.html)",
    "tipo_fila": null,
    "chave": "dono-segredo-bluesky"
+  },
+  {
+   "o_que": "ligar o canal threads",
+   "porque": "nunca publicou em 20 ciclos: falta o segredo THREADS_USER_ID + THREADS_TOKEN",
+   "quem": "dono",
+   "como": "criar o segredo THREADS_USER_ID + THREADS_TOKEN em Settings → Secrets → Actions",
+   "verifica": "o canal sai de ⚪ para ✅ no próximo ciclo e no painel (marketing.html)",
+   "tipo_fila": null,
+   "chave": "dono-segredo-threads"
   },
   {
    "o_que": "ligar o canal nostr",
@@ -34,7 +43,7 @@
  "enfileiradas": [],
  "contagem": {
   "robo": 0,
-  "dono": 3,
+  "dono": 4,
   "enfileiradas": 0
  }
 }
