@@ -4,7 +4,7 @@
 
 ## 14/12/2026
 
-> Medição pública em 2026-12-14T00:40Z · fonte: API pública do Bluesky (sem token). Descreve o que foi visto; não atribui causa e não é prova de entrega.
+> Medição pública em 2026-12-14T12:20Z · fonte: API pública do Bluesky (sem token). Descreve o que foi visto; não atribui causa e não é prova de entrega.
 
 - **bsky_seguidores=30 · posts_proprios=300 · eng_medio=1.23 · promo: n=90 media=1.96 zero=13.3% · comentario: n=210 media=0.91 zero=40.0% · respostas_recebidas=40 promo_respostas=1 promo_pendentes=1**
 
@@ -15,10 +15,10 @@
 
 **Instagram:** NAO_OBSERVAVEL (leitura recusada (401))
 
-**itch.io:** 54 download(s) e 245 visita(s) em 1/1 conta(s). Ceifalume: 43 · Prancheta: 11
+**itch.io:** 55 download(s) e 247 visita(s) em 1/1 conta(s). Ceifalume: 43 · Prancheta: 12
 
-**YouTube:** 26 inscrito(s) · 200 vídeo(s) · 5667 visualizaç(ões) · shorts=13 de 100 conferido(s)
-**YouTube — o que o canal publica:** dos 100 vídeos lidos, **38 são dos jogos da casa** (429 views, média 11.3) e **62 são de outros jogos** (2122 views, média 34.2) — os da casa são 16.8% das visualizações.
+**YouTube:** 26 inscrito(s) · 200 vídeo(s) · 5670 visualizaç(ões) · shorts=13 de 100 conferido(s)
+**YouTube — o que o canal publica:** dos 100 vídeos lidos, **38 são dos jogos da casa** (433 views, média 11.4) e **62 são de outros jogos** (2123 views, média 34.2) — os da casa são 16.9% das visualizações.
 Melhores da casa: "Ceifalume: a horta acordou à noite 🌙 jog" (230) · "PRANCHETA — simulador de gestão de futeb" (39) · "Desenhe a prancheta e decida a partida —" (25)
 
 **Conversa:** 40 conversa(s) lida(s). Respostas ao conteúdo da casa: 1 em 1 thread(s), 0 atendida(s), 1 pendente(s). Retorno do autor de post comentado: 39 em 38 thread(s) — é retribuição ao comentário, não fila de resposta.

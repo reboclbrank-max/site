@@ -9,11 +9,11 @@
 | Bluesky: seguidores | 50 | 30 | 20 | — | RENOVADA | +17 |
 | YouTube: inscritos | 40 | 26 | 14 | — | RENOVADA | +2 |
 | YouTube: shorts | 4 | 13 | 0 | — | ATINGIDO | — |
-| itch: downloads | 100 | 54 | 46 | — | RENOVADA | +10 |
+| itch: downloads | 100 | 55 | 45 | — | RENOVADA | +11 |
 | itch: seguidores (aposentada) | 10 | NAO_OBSERVAVEL | — | — | SEM_LEITURA | — |
-| itch: visitas | — | 245 | — | — | ACOMPANHADA | — |
+| itch: visitas | — | 247 | — | — | ACOMPANHADA | — |
 
-Prazo **vencido** em **2026-11-12** (há 32 dia(s)). Fecharam 1 de 4 meta(s) com alvo. Não fecharam: Bluesky: seguidores (observado 30 de 50, faltaram 20); YouTube: inscritos (observado 26 de 40, faltaram 14); itch: downloads (observado 54 de 100, faltaram 46). 3 meta(s) aposentada(s) ficam fora do veredito, sem leitura possível: Instagram: publicações, Instagram: seguidores, itch: seguidores (aposentada). O prazo era do dono, não do robô: renovar, aposentar ou manter o alvo escrito é decisão dele, com este número na mão.
+Prazo **vencido** em **2026-11-12** (há 32 dia(s)). Fecharam 1 de 4 meta(s) com alvo. Não fecharam: Bluesky: seguidores (observado 30 de 50, faltaram 20); YouTube: inscritos (observado 26 de 40, faltaram 14); itch: downloads (observado 55 de 100, faltaram 45). 3 meta(s) aposentada(s) ficam fora do veredito, sem leitura possível: Instagram: publicações, Instagram: seguidores, itch: seguidores (aposentada). O prazo era do dono, não do robô: renovar, aposentar ou manter o alvo escrito é decisão dele, com este número na mão.
 
 `por_dia` fica vazio a partir daqui: não há prazo para dividir a falta por dia.
 
@@ -21,7 +21,7 @@ Prazo **vencido** em **2026-11-12** (há 32 dia(s)). Fecharam 1 de 4 meta(s) com
 
 - **Bluesky: seguidores** — RENOVADA: 0.274/dia → falta 20 → 73 dia(s), em 2027-02-25
 - **YouTube: inscritos** — RENOVADA: 0.032/dia → falta 14 → 438 dia(s), em 2028-02-25
-- **itch: downloads** — RENOVADA: 0.161/dia → falta 46 → 286 dia(s), em 2027-09-26
+- **itch: downloads** — RENOVADA: 0.177/dia → falta 45 → 255 dia(s), em 2027-08-26
 
 > Nenhuma das metas em curso fecha o prazo com o ritmo medido. O prazo oficial continua escrito acima; as datas desta lista são o que o ritmo entrega de fato.
 

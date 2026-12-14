@@ -68,18 +68,18 @@
   {
    "meta": "itch: downloads",
    "alvo": 100,
-   "observado": 54,
-   "falta": 46,
+   "observado": 55,
+   "falta": 45,
    "status": "RENOVADA",
    "fonte": "api.itch.io/profile/games (chave no runner)",
    "partida": 44,
-   "delta": 10,
+   "delta": 11,
    "por_dia": null,
-   "ritmo_medido": 0.161,
-   "previsao_dias": 286,
-   "prazo_estimado": "2027-09-26",
+   "ritmo_medido": 0.177,
+   "previsao_dias": 255,
+   "prazo_estimado": "2027-08-26",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.161/dia): prazo renovado para a data que o ritmo entrega (2027-09-26)"
+   "motivo": "não fecha no prazo no ritmo medido (0.177/dia): prazo renovado para a data que o ritmo entrega (2027-08-26)"
   },
   {
    "meta": "itch: seguidores (aposentada)",
@@ -96,7 +96,7 @@
   {
    "meta": "itch: visitas",
    "alvo": "—",
-   "observado": 245,
+   "observado": 247,
    "falta": null,
    "status": "ACOMPANHADA",
    "fonte": "api.itch.io/profile/games (chave no runner)",
