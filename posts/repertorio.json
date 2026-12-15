@@ -2917,6 +2917,30 @@
    "hashtags": 0,
    "nota": 0.692,
    "texto": "Travou no bug que \"funcionava ontem\"? Solo dev aprende na dor: Prancheta serve pra matar ideia ruim *antes* de virar código."
+  },
+  {
+   "quando": "2026-12-15T20:41:12Z",
+   "canal": "site",
+   "angulo": "devlog_aberto",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-8h",
+    "ceifalume-chuva",
+    "ceifalume-tutorial",
+    "ceifalume-save",
+    "ceifalume-culturas",
+    "ceifalume-melhorias"
+   ],
+   "abertura": "os 3",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "Os 3 primeiros dias são tutorial: o ritmo é lento de propósito. Depois abre, mas a progressão noturna ainda exige paciência. #ceifalume"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3149,23 +3173,28 @@
   "medido-views-iy37ewobg7u-2026-12-14"
  ],
  "ultimo": {
-  "quando": "2026-12-15T18:22:05Z",
+  "quando": "2026-12-15T20:41:12Z",
   "canal": "site",
-  "angulo": "dica_de_jogador",
-  "assunto": "oficio",
+  "angulo": "devlog_aberto",
+  "assunto": "ceifalume",
   "fatos": [
-   "oficio-versao-prancheta",
-   "oficio-versao-ceifalume"
+   "ceifalume-8h",
+   "ceifalume-chuva",
+   "ceifalume-tutorial",
+   "ceifalume-save",
+   "ceifalume-culturas",
+   "ceifalume-melhorias"
   ],
-  "abertura": "travou no",
-  "tipo_abertura": "frase",
+  "abertura": "os 3",
+  "tipo_abertura": "rotulo",
   "esqueleto": [
-   "pergunta",
-   "rotulo"
+   "rotulo",
+   "frase",
+   "frase"
   ],
-  "hashtags": 0,
-  "nota": 0.692,
-  "texto": "Travou no bug que \"funcionava ontem\"? Solo dev aprende na dor: Prancheta serve pra matar ideia ruim *antes* de virar código."
+  "hashtags": 1,
+  "nota": 0.769,
+  "texto": "Os 3 primeiros dias são tutorial: o ritmo é lento de propósito. Depois abre, mas a progressão noturna ainda exige paciência. #ceifalume"
  },
  "publicacoes": [
   {
@@ -4343,6 +4372,17 @@
    "texto": "Travou no bug que \"funcionava ontem\"? Solo dev aprende na dor: Prancheta serve pra matar ideia ruim *antes* de virar código.",
    "titulo": "Travou no bug que \"funcionava ontem\"?",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-15T20:41:12Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Os 3 primeiros dias são tutorial: o ritmo é lento de propósito. Depois abre, mas a progressão noturna ainda exige paciência. #ceifalume",
+   "titulo": "Os 3 primeiros dias são tutorial: o ritmo é lento de propósito.",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]

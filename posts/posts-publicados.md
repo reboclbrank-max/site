@@ -667,3 +667,6 @@ Fazer Ceifalume solo é trocar o silêncio pelo caos do código. Quer ver o bast
 
 ## 15/12/2026 18:22 UTC
 Travou no bug que "funcionava ontem"? Solo dev aprende na dor: Prancheta serve pra matar ideia ruim *antes* de virar código.
+
+## 15/12/2026 20:41 UTC
+Os 3 primeiros dias são tutorial: o ritmo é lento de propósito. Depois abre, mas a progressão noturna ainda exige paciência. #ceifalume
