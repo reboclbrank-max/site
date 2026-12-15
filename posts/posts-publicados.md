@@ -661,3 +661,6 @@ Versão 0.1 do Prancheta no ar desde seis de outubro de dois mil e vinte e seis.
 
 ## 14/12/2026 20:22 UTC
 Quantos Shorts a Prancheta postou hoje (09/12)? Foram 13: volume diário ensina o algoritmo a recomendar seu jogo. #gamedevbr #godot
+
+## 15/12/2026 16:01 UTC
+Fazer Ceifalume solo é trocar o silêncio pelo caos do código. Quer ver o bastidor, dar pitaco ou caçar bug? Entra no **Discord** da casa. #gamedevbr #godot

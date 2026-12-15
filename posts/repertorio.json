@@ -2877,6 +2877,27 @@
    "hashtags": 2,
    "nota": 0.846,
    "texto": "Quantos Shorts a Prancheta postou hoje (09/12)? Foram 13: volume diário ensina o algoritmo a recomendar seu jogo. #gamedevbr #godot"
+  },
+  {
+   "quando": "2026-12-15T16:01:06Z",
+   "canal": "site",
+   "angulo": "ponte_de_canal",
+   "assunto": "oficio",
+   "fatos": [
+    "oficio-devlog",
+    "oficio-discord"
+   ],
+   "abertura": "fazer ceifalume",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "pergunta",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 2,
+   "nota": 0.769,
+   "texto": "Fazer Ceifalume solo é trocar o silêncio pelo caos do código. Quer ver o bastidor, dar pitaco ou caçar bug? Entra no **Discord** da casa. #gamedevbr #godot"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3109,54 +3130,25 @@
   "medido-views-iy37ewobg7u-2026-12-14"
  ],
  "ultimo": {
-  "quando": "2026-12-14T20:21:57Z",
+  "quando": "2026-12-15T16:01:06Z",
   "canal": "site",
-  "angulo": "pergunta_que_ensina",
-  "assunto": "casa",
+  "angulo": "ponte_de_canal",
+  "assunto": "oficio",
   "fatos": [
-   "medido-video",
-   "medido-instagram-publicacoes-2026-12-07",
-   "medido-bluesky-seguidores-2026-12-07",
-   "medido-youtube-inscritos-2026-12-07",
-   "medido-youtube-shorts-2026-12-07",
-   "medido-instagram-publicacoes-2026-12-08",
-   "medido-bluesky-seguidores-2026-12-08",
-   "medido-youtube-inscritos-2026-12-08",
-   "medido-youtube-shorts-2026-12-08",
-   "medido-instagram-publicacoes-2026-12-09",
-   "medido-youtube-inscritos-2026-12-09",
-   "medido-youtube-shorts-2026-12-09",
-   "medido-instagram-publicacoes-2026-12-10",
-   "medido-bluesky-seguidores-2026-12-10",
-   "medido-youtube-inscritos-2026-12-10",
-   "medido-youtube-shorts-2026-12-10",
-   "medido-instagram-publicacoes-2026-12-12",
-   "medido-views-rksikwr1qfy-2026-12-12",
-   "medido-bluesky-seguidores-2026-12-12",
-   "medido-youtube-inscritos-2026-12-12",
-   "medido-youtube-shorts-2026-12-12",
-   "medido-instagram-publicacoes-2026-12-13",
-   "medido-views-rksikwr1qfy-2026-12-13",
-   "medido-bluesky-seguidores-2026-12-13",
-   "medido-youtube-inscritos-2026-12-13",
-   "medido-youtube-shorts-2026-12-13",
-   "medido-instagram-publicacoes-2026-12-14",
-   "medido-views-rksikwr1qfy-2026-12-14",
-   "medido-bluesky-seguidores-2026-12-14",
-   "medido-youtube-inscritos-2026-12-14",
-   "medido-youtube-shorts-2026-12-14",
-   "medido-views-iy37ewobg7u-2026-12-14"
+   "oficio-devlog",
+   "oficio-discord"
   ],
-  "abertura": "quantos shorts",
+  "abertura": "fazer ceifalume",
   "tipo_abertura": "frase",
   "esqueleto": [
+   "frase",
    "pergunta",
-   "rotulo",
+   "frase",
    "frase"
   ],
   "hashtags": 2,
-  "nota": 0.846,
-  "texto": "Quantos Shorts a Prancheta postou hoje (09/12)? Foram 13: volume diário ensina o algoritmo a recomendar seu jogo. #gamedevbr #godot"
+  "nota": 0.769,
+  "texto": "Fazer Ceifalume solo é trocar o silêncio pelo caos do código. Quer ver o bastidor, dar pitaco ou caçar bug? Entra no **Discord** da casa. #gamedevbr #godot"
  },
  "publicacoes": [
   {
@@ -4312,6 +4304,17 @@
    "texto": "Quantos Shorts a Prancheta postou hoje (09/12)? Foram 13: volume diário ensina o algoritmo a recomendar seu jogo. #gamedevbr #godot",
    "titulo": "Quantos Shorts a Prancheta postou hoje (09/12)?",
    "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-15T16:01:06Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Fazer Ceifalume solo é trocar o silêncio pelo caos do código. Quer ver o bastidor, dar pitaco ou caçar bug? Entra no **Discord** da casa. #gamedevbr #godot",
+   "titulo": "Fazer Ceifalume solo é trocar o silêncio pelo caos do código.",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]
