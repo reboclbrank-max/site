@@ -6265,6 +6265,76 @@
     "passos_confirmados": 15
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-15T15:39:13Z",
+   "estrategia": "posse_normal",
+   "assinatura": "a3832af48cfe",
+   "resumo": {
+    "jogo": "prancheta",
+    "estrategia": "posse_normal",
+    "passos": [
+     [
+      "toque em 500,87",
+      15.0
+     ],
+     [
+      "toque em 500,179",
+      21.0
+     ],
+     [
+      "toque em 500,232",
+      25.0
+     ],
+     [
+      "toque em 500,612",
+      28.0
+     ],
+     [
+      "toque em 500,259",
+      33.0
+     ],
+     [
+      "toque em 500,289",
+      39.0
+     ],
+     [
+      "toque em 636,573",
+      43.0
+     ],
+     [
+      "toque em 640,360",
+      47.0
+     ],
+     [
+      "toque em 110,608",
+      51.0
+     ],
+     [
+      "toque em 636,573",
+      55.0
+     ],
+     [
+      "toque em 640,360",
+      59.0
+     ],
+     [
+      "toque em 640,360",
+      64.0
+     ],
+     [
+      "toque em 110,608",
+      68.0
+     ],
+     [
+      "toque em 636,573",
+      72.0
+     ]
+    ],
+    "toques_partida": 7,
+    "passos_confirmados": 12
+   },
+   "jogo": "prancheta"
   }
  ]
 }
