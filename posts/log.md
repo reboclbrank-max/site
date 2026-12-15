@@ -5660,3 +5660,29 @@
 | regua de metas (medicao) | ✅ bsky_seguidores=NAO_CONFIGURADO · ig_seguidores=NAO_OBSERVAVEL · ig_posts=NAO_OBSERVAVEL · itch_downloads=55(api) · itch_visitas=248(api) · youtube_inscritos=26(api) · youtube_shorts=13(api) · itch_seguidores=SEM_API · a |
 
 > Fazer Ceifalume solo é trocar o silêncio pelo caos do código. Quer ver o bastidor, dar pitaco ou caçar bug? Entra no **Discord** da casa. #gamedevbr #
+
+## 15/12/2026 18:22 UTC
+
+| canal | resultado |
+|---|---|
+| cerebro | ✅ redator: passou: janela ok, título próprio, um assunto, forma nova, texto novo · nota 0.69 |
+| pauta do ciclo | ✅ dica_de_jogador · oficio |
+| destino editorial | ✅ rota oficial catalogo |
+| tema do ciclo | ✅ dica_de_jogador · oficio |
+| ntfy (push do dono) | ✅ push 200 |
+| telegram | ⚪ falta o segredo TELEGRAM_TOKEN + TELEGRAM_CHAT |
+| bluesky | ⚪ falta o segredo BLUESKY_HANDLE + BLUESKY_APPPASS |
+| mastodon | ⚪ falta o segredo MASTODON_URL + MASTODON_TOKEN |
+| reel semanal | ❌ portão recusou o reel: nota do juízo abaixo do mínimo (0.61 < 0.65) |
+| instagram | ❌ portão recusou o instagram: nota do juízo abaixo do mínimo (0.61 < 0.6 |
+| threads | ⚪ falta o segredo THREADS_USER_ID + THREADS_TOKEN |
+| nostr | ⚪ falta o segredo NOSTR_KEY |
+| discord | ⚪ falta o segredo DISCORD_WEBHOOK |
+| cacador de oportunidades | ⚪ configuracao do canal ausente |
+| aula do cerebro | ✅ licao gravada (6 perguntas no ciclo) |
+| descobridor de redes | ✅ pesquisa de hoje ja registrada (1 ciclo por dia) |
+| censo mundial | ✅ censo de hoje ja registrado (1 por dia) |
+| vigia da caixa (auto-recovery) | ✅ cofare sem gmail |
+| regua de metas (medicao) | ✅ bsky_seguidores=NAO_CONFIGURADO · ig_seguidores=NAO_OBSERVAVEL · ig_posts=NAO_OBSERVAVEL · itch_downloads=55(api) · itch_visitas=248(api) · youtube_inscritos=26(api) · youtube_shorts=13(api) · itch_seguidores=SEM_API · a |
+
+> Travou no bug que "funcionava ontem"? Solo dev aprende na dor: Prancheta serve pra matar ideia ruim *antes* de virar código.

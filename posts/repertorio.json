@@ -2898,6 +2898,25 @@
    "hashtags": 2,
    "nota": 0.769,
    "texto": "Fazer Ceifalume solo é trocar o silêncio pelo caos do código. Quer ver o bastidor, dar pitaco ou caçar bug? Entra no **Discord** da casa. #gamedevbr #godot"
+  },
+  {
+   "quando": "2026-12-15T18:22:05Z",
+   "canal": "site",
+   "angulo": "dica_de_jogador",
+   "assunto": "oficio",
+   "fatos": [
+    "oficio-versao-prancheta",
+    "oficio-versao-ceifalume"
+   ],
+   "abertura": "travou no",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "rotulo"
+   ],
+   "hashtags": 0,
+   "nota": 0.692,
+   "texto": "Travou no bug que \"funcionava ontem\"? Solo dev aprende na dor: Prancheta serve pra matar ideia ruim *antes* de virar código."
   }
  ],
  "fatos_de_uma_vez": [
@@ -3130,25 +3149,23 @@
   "medido-views-iy37ewobg7u-2026-12-14"
  ],
  "ultimo": {
-  "quando": "2026-12-15T16:01:06Z",
+  "quando": "2026-12-15T18:22:05Z",
   "canal": "site",
-  "angulo": "ponte_de_canal",
+  "angulo": "dica_de_jogador",
   "assunto": "oficio",
   "fatos": [
-   "oficio-devlog",
-   "oficio-discord"
+   "oficio-versao-prancheta",
+   "oficio-versao-ceifalume"
   ],
-  "abertura": "fazer ceifalume",
+  "abertura": "travou no",
   "tipo_abertura": "frase",
   "esqueleto": [
-   "frase",
    "pergunta",
-   "frase",
-   "frase"
+   "rotulo"
   ],
-  "hashtags": 2,
-  "nota": 0.769,
-  "texto": "Fazer Ceifalume solo é trocar o silêncio pelo caos do código. Quer ver o bastidor, dar pitaco ou caçar bug? Entra no **Discord** da casa. #gamedevbr #godot"
+  "hashtags": 0,
+  "nota": 0.692,
+  "texto": "Travou no bug que \"funcionava ontem\"? Solo dev aprende na dor: Prancheta serve pra matar ideia ruim *antes* de virar código."
  },
  "publicacoes": [
   {
@@ -4315,6 +4332,17 @@
    "texto": "Fazer Ceifalume solo é trocar o silêncio pelo caos do código. Quer ver o bastidor, dar pitaco ou caçar bug? Entra no **Discord** da casa. #gamedevbr #godot",
    "titulo": "Fazer Ceifalume solo é trocar o silêncio pelo caos do código.",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-15T18:22:05Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Travou no bug que \"funcionava ontem\"? Solo dev aprende na dor: Prancheta serve pra matar ideia ruim *antes* de virar código.",
+   "titulo": "Travou no bug que \"funcionava ontem\"?",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]

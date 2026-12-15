@@ -664,3 +664,6 @@ Quantos Shorts a Prancheta postou hoje (09/12)? Foram 13: volume diário ensina 
 
 ## 15/12/2026 16:01 UTC
 Fazer Ceifalume solo é trocar o silêncio pelo caos do código. Quer ver o bastidor, dar pitaco ou caçar bug? Entra no **Discord** da casa. #gamedevbr #godot
+
+## 15/12/2026 18:22 UTC
+Travou no bug que "funcionava ontem"? Solo dev aprende na dor: Prancheta serve pra matar ideia ruim *antes* de virar código.
