@@ -1,22 +1,22 @@
 # Pendências do dono
 
-Medido em 2026-12-12T05:56:30Z (o devlog do itch é público: dá para conferir de fora).
+Medido em 2026-12-15T10:08:45Z (o devlog do itch é público: dá para conferir de fora).
 
 ## Estado da casa
 
 - Vídeos publicados: 39 · último: XT7SfGRj0Kg (APK do CEIFALUME tem79 MB e instala fora da…)
 - Capas da casa: 79 aplicada(s) · canal com 169 vídeos, 51 com capa da casa, 11 citam jogo da casa no título · nenhum da casa sem capa (medido em 2026-11-07T04:43)
 - PRANCHETA no itch: build 19604665 (a casa viu em 2026-11-07T05:38) · esse build não sobe por aqui: o dono publica no itch
-- Fila: 4 pendente(s) (pesquisar 2, publicar 2) · a mais velha: pesquisar-20261210T060017Z há 47.9 h · 364 feita(s)
-- Régua de metas: medida há 17.6 h · prazo 2026-11-12 · prazo vencido há 29 dia(s)
-- Pulsos: 1544 · última publicação 2026-12-11T20:40:23Z · última medição 2026-12-12T00:20:15Z
+- Fila: 4 pendente(s) (pesquisar 2, publicar 2) · a mais velha: pesquisar-20261214T060022Z há 28.1 h · 392 feita(s)
+- Régua de metas: medida há 21.8 h · prazo 2026-11-12 · prazo vencido há 32 dia(s)
+- Pulsos: 1651 · última publicação 2026-12-14T20:20:27Z · última medição 2026-12-15T06:20:11Z
 
-- Agenda: o cron pede **105** disparos/dia e o GitHub entregou **58.57/dia** (janela de 7 dia(s), medido em 2026-12-12). Pior entrega: alertas-proativos 9.9% (1.29/dia); publicar-instagram 22.5% (5.86/dia).
-- Corrente: em dia (último pulso 11/12 21:40, há 316 min) · próximo pulso 12/12 03:00
+- Agenda: o cron pede **105** disparos/dia e o GitHub entregou **53.29/dia** (janela de 7 dia(s), medido em 2026-12-15). Pior entrega: alertas-proativos 7.7% (1.0/dia); publicar-instagram 19.8% (5.14/dia).
+- Corrente: em dia (último pulso 15/12 06:50, há 18 min) · próximo pulso 15/12 09:00
 
-- Originalidade: últimos 7 dias: 21 post(s), todos textos diferentes · média 3.93/dia · o último dia com repetição foi 2026-10-25
+- Originalidade: últimos 7 dias: 20 post(s), todos textos diferentes · média 3.88/dia · o último dia com repetição foi 2026-10-25
 
-- Pauta: 14 par(es) assunto+ângulo livre(s) agora · o redator monta pauta: sim · a rotação volta a partir do 20º uso (medido: 40 escolhas seguidas sem ficar sem pauta)
+- Pauta: 12 par(es) assunto+ângulo livre(s) agora · o redator monta pauta: sim · a rotação volta a partir do 20º uso (medido: 40 escolhas seguidas sem ficar sem pauta)
 
 | item | estado | como |
 | --- | --- | --- |
