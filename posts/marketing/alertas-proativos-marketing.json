@@ -2,48 +2,48 @@
   "ativo": true,
   "alertas": [
     {
-      "id": "al_1797328758535_001",
+      "id": "al_1797349044815_001",
       "tipo": "engajamento_baixo",
       "mensagem": "Engajamento baixo no youtube para prancheta: 2 interações",
       "severidade": "media",
       "rede": "youtube",
-      "criadoEm": "2026-12-15T09:59:18.535Z",
+      "criadoEm": "2026-12-15T15:37:24.815Z",
       "resolvido": false
     },
     {
-      "id": "al_1797328758535_002",
+      "id": "al_1797349044815_002",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para ambos há 13h",
+      "mensagem": "Fila estagnada em instagram para ambos há 19h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-12-15T09:59:18.535Z",
+      "criadoEm": "2026-12-15T15:37:24.815Z",
       "resolvido": false
     },
     {
-      "id": "al_1797328758535_003",
+      "id": "al_1797349044815_003",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para ceifalume há 12h",
+      "mensagem": "Fila estagnada em instagram para ceifalume há 18h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-12-15T09:59:18.535Z",
+      "criadoEm": "2026-12-15T15:37:24.815Z",
       "resolvido": false
     },
     {
-      "id": "al_1797328758535_004",
+      "id": "al_1797349044816_004",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para prancheta há 12h",
+      "mensagem": "Fila estagnada em instagram para prancheta há 18h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-12-15T09:59:18.535Z",
+      "criadoEm": "2026-12-15T15:37:24.816Z",
       "resolvido": false
     },
     {
-      "id": "al_1797328758760_005",
+      "id": "al_1797349045078_005",
       "tipo": "token_expirando",
       "mensagem": "Token do Instagram INVÁLIDO agora ({\"error\":{\"message\":\"Error validating access token: Session has expired on Satur)",
       "severidade": "critica",
       "rede": "instagram",
-      "criadoEm": "2026-12-15T09:59:18.760Z",
+      "criadoEm": "2026-12-15T15:37:25.078Z",
       "resolvido": false
     }
   ],
@@ -64,7 +64,7 @@
       "ativo": true
     }
   ],
-  "ultima_execucao": "2026-12-15T09:59:18.534Z",
-  "criadoEm": "2026-12-15T09:59:18.534Z",
-  "atualizadoEm": "2026-12-15T09:59:18.760Z"
+  "ultima_execucao": "2026-12-15T15:37:24.815Z",
+  "criadoEm": "2026-12-15T15:37:24.815Z",
+  "atualizadoEm": "2026-12-15T15:37:25.078Z"
 }
