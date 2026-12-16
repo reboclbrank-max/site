@@ -6530,6 +6530,41 @@
     "passos_confirmados": 13
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-16T21:21:32Z",
+   "estrategia": "trigo",
+   "assinatura": "7fe132d7f220",
+   "resumo": {
+    "estrategia": "trigo",
+    "plantadas": 13,
+    "colhidas": 8,
+    "bicos": 788,
+    "sementes": [
+     "None"
+    ],
+    "melhorias": [
+     {
+      "id": "poco",
+      "nome": "Cavar Poço",
+      "custo": 40,
+      "t": 28.8
+     },
+     {
+      "id": "composteira",
+      "nome": "Composteira",
+      "custo": 11,
+      "t": 52.1
+     },
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 61,
+      "t": 54.4
+     }
+    ],
+    "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.000"
+   }
   }
  ]
 }
