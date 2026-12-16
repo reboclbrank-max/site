@@ -676,3 +676,6 @@ Ceifalume 0.1: sozinho, sou programador, artista, QA e o café. Versão inicial,
 
 ## 16/12/2026 16:43 UTC
 Aproveite os três primeiros dias: eles guiam sua ceifa sem pressionar, ensinando colheita, upgrades e ciclos noturnos no seu ritmo. #ceifalume
+
+## 16/12/2026 21:02 UTC
+1. Jogue no navegador ou Android 2. Colha recursos à noite 3. Evolua com 6 melhorias: celeiro, poço, lanterna… #ceifalume

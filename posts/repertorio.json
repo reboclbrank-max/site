@@ -2984,6 +2984,32 @@
    "hashtags": 1,
    "nota": 0.692,
    "texto": "Aproveite os três primeiros dias: eles guiam sua ceifa sem pressionar, ensinando colheita, upgrades e ciclos noturnos no seu ritmo. #ceifalume"
+  },
+  {
+   "quando": "2026-12-16T21:02:31Z",
+   "canal": "site",
+   "angulo": "tres_passos",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-8h",
+    "ceifalume-chuva",
+    "ceifalume-tutorial",
+    "ceifalume-apk",
+    "ceifalume-save",
+    "ceifalume-culturas",
+    "ceifalume-melhorias"
+   ],
+   "abertura": "1. jogue",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "passo",
+    "convite",
+    "frase",
+    "rotulo"
+   ],
+   "hashtags": 1,
+   "nota": 0.846,
+   "texto": "1. Jogue no navegador ou Android 2. Colha recursos à noite 3. Evolua com 6 melhorias: celeiro, poço, lanterna… #ceifalume"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3216,27 +3242,30 @@
   "medido-views-iy37ewobg7u-2026-12-14"
  ],
  "ultimo": {
-  "quando": "2026-12-16T16:43:02Z",
+  "quando": "2026-12-16T21:02:31Z",
   "canal": "site",
-  "angulo": "mecanica_por_dentro",
+  "angulo": "tres_passos",
   "assunto": "ceifalume",
   "fatos": [
    "ceifalume-8h",
    "ceifalume-chuva",
    "ceifalume-tutorial",
+   "ceifalume-apk",
    "ceifalume-save",
    "ceifalume-culturas",
    "ceifalume-melhorias"
   ],
-  "abertura": "aproveite os",
-  "tipo_abertura": "rotulo",
+  "abertura": "1. jogue",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "rotulo",
-   "frase"
+   "passo",
+   "convite",
+   "frase",
+   "rotulo"
   ],
   "hashtags": 1,
-  "nota": 0.692,
-  "texto": "Aproveite os três primeiros dias: eles guiam sua ceifa sem pressionar, ensinando colheita, upgrades e ciclos noturnos no seu ritmo. #ceifalume"
+  "nota": 0.846,
+  "texto": "1. Jogue no navegador ou Android 2. Colha recursos à noite 3. Evolua com 6 melhorias: celeiro, poço, lanterna… #ceifalume"
  },
  "publicacoes": [
   {
@@ -4447,6 +4476,17 @@
    "texto": "Aproveite os três primeiros dias: eles guiam sua ceifa sem pressionar, ensinando colheita, upgrades e ciclos noturnos no seu ritmo. #ceifalume",
    "titulo": "Aproveite os três primeiros dias: eles guiam sua ceifa sem pressionar, ensinando colheit",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-16T21:02:31Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "1. Jogue no navegador ou Android 2. Colha recursos à noite 3. Evolua com 6 melhorias: celeiro, poço, lanterna… #ceifalume",
+   "titulo": "Ceifalume — 1. Jogue no navegador ou Android 2. Colha recursos à noite 3. Evolua com 6 m",
+   "nota": 0.846,
    "tipo": "publicacao"
   }
  ]
