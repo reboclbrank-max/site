@@ -673,3 +673,6 @@ Os 3 primeiros dias são tutorial: o ritmo é lento de propósito. Depois abre, 
 
 ## 16/12/2026 14:23 UTC
 Ceifalume 0.1: sozinho, sou programador, artista, QA e o café. Versão inicial, responsabilidade total. O ofício solo é peso e liberdade.
+
+## 16/12/2026 16:43 UTC
+Aproveite os três primeiros dias: eles guiam sua ceifa sem pressionar, ensinando colheita, upgrades e ciclos noturnos no seu ritmo. #ceifalume

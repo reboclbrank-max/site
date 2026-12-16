@@ -5114,11 +5114,11 @@
    "id": "publicar-20261216T120020Z",
    "tipo": "publicar",
    "prioridade": 60,
-   "estado": "pendente",
+   "estado": "feito",
    "tentativas": 0,
    "criada": "2026-12-16T12:00:20Z",
-   "executada": null,
-   "resultado": null,
+   "executada": "2026-12-16T16:40:17Z",
+   "resultado": "568: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).\n  cab = \"\\n## %s\\n\" % datetime.datetime.utcnow().strftime(\"%d/%m/%Y\")\n/home/runner/work/site/site/tools/postador.py:1613: DeprecationWarning: datetime.datetime.utcnow() is deprecated and sched",
    "motivo": "decisão do relógio",
    "chave": "publicar-2026121612"
   },
@@ -5145,6 +5145,18 @@
    "resultado": null,
    "motivo": "decisão do relógio",
    "chave": "publicar-2026121614"
+  },
+  {
+   "id": "publicar-20261216T164017Z",
+   "tipo": "publicar",
+   "prioridade": 60,
+   "estado": "pendente",
+   "tentativas": 0,
+   "criada": "2026-12-16T16:40:17Z",
+   "executada": null,
+   "resultado": null,
+   "motivo": "decisão do relógio",
+   "chave": "publicar-2026121616"
   }
  ],
  "recusadas": [
