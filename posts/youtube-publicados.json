@@ -1,6 +1,25 @@
 {
  "publicados": [
   {
+   "id": "YNIUyKiPWHs",
+   "url": "https://youtu.be/YNIUyKiPWHs",
+   "slug": "ceifalume-gameplay",
+   "titulo": "O anúncio do CEIFALUME só aparece se você pedir",
+   "descricao": "Existe um único anúncio no Ceifalume: um vídeo opcional que devolve recompensa. Se o jogador não quiser, nada aparece na tela — nem banner, nem interrupção.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.",
+   "descricao_completa": false,
+   "angulo": "novo-anuncio",
+   "fato": "ceifalume-anuncio",
+   "numeros": {
+    "plantadas": 13,
+    "colhidas": 8,
+    "toques": 788,
+    "minutos": 2,
+    "toques_por_minuto": 394
+   },
+   "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
+   "quando": "2026-12-16T21:21:46Z"
+  },
+  {
    "id": "XT7SfGRj0Kg",
    "url": "https://youtu.be/XT7SfGRj0Kg",
    "slug": "ceifalume-gameplay",
