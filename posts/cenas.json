@@ -6335,6 +6335,41 @@
     "passos_confirmados": 12
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-16T06:05:21Z",
+   "estrategia": "milho",
+   "assinatura": "910b32631180",
+   "resumo": {
+    "estrategia": "milho",
+    "plantadas": 16,
+    "colhidas": 8,
+    "bicos": 1490,
+    "sementes": [
+     "None"
+    ],
+    "melhorias": [
+     {
+      "id": "poco",
+      "nome": "Cavar Poço",
+      "custo": 108,
+      "t": 19.8
+     },
+     {
+      "id": "composteira",
+      "nome": "Composteira",
+      "custo": 111,
+      "t": 41.1
+     },
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 111,
+      "t": 42.8
+     }
+    ],
+    "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.010"
+   }
   }
  ]
 }
