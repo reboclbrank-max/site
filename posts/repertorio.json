@@ -2941,6 +2941,26 @@
    "hashtags": 1,
    "nota": 0.769,
    "texto": "Os 3 primeiros dias são tutorial: o ritmo é lento de propósito. Depois abre, mas a progressão noturna ainda exige paciência. #ceifalume"
+  },
+  {
+   "quando": "2026-12-16T14:23:22Z",
+   "canal": "site",
+   "angulo": "numero_medido",
+   "assunto": "oficio",
+   "fatos": [
+    "oficio-versao-prancheta",
+    "oficio-versao-ceifalume"
+   ],
+   "abertura": "ceifalume 0.1:",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 0,
+   "nota": 0.692,
+   "texto": "Ceifalume 0.1: sozinho, sou programador, artista, QA e o café. Versão inicial, responsabilidade total. O ofício solo é peso e liberdade."
   }
  ],
  "fatos_de_uma_vez": [
@@ -3173,28 +3193,24 @@
   "medido-views-iy37ewobg7u-2026-12-14"
  ],
  "ultimo": {
-  "quando": "2026-12-15T20:41:12Z",
+  "quando": "2026-12-16T14:23:22Z",
   "canal": "site",
-  "angulo": "devlog_aberto",
-  "assunto": "ceifalume",
+  "angulo": "numero_medido",
+  "assunto": "oficio",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias"
+   "oficio-versao-prancheta",
+   "oficio-versao-ceifalume"
   ],
-  "abertura": "os 3",
+  "abertura": "ceifalume 0.1:",
   "tipo_abertura": "rotulo",
   "esqueleto": [
    "rotulo",
    "frase",
    "frase"
   ],
-  "hashtags": 1,
-  "nota": 0.769,
-  "texto": "Os 3 primeiros dias são tutorial: o ritmo é lento de propósito. Depois abre, mas a progressão noturna ainda exige paciência. #ceifalume"
+  "hashtags": 0,
+  "nota": 0.692,
+  "texto": "Ceifalume 0.1: sozinho, sou programador, artista, QA e o café. Versão inicial, responsabilidade total. O ofício solo é peso e liberdade."
  },
  "publicacoes": [
   {
@@ -4383,6 +4399,17 @@
    "texto": "Os 3 primeiros dias são tutorial: o ritmo é lento de propósito. Depois abre, mas a progressão noturna ainda exige paciência. #ceifalume",
    "titulo": "Os 3 primeiros dias são tutorial: o ritmo é lento de propósito.",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-16T14:23:22Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Ceifalume 0.1: sozinho, sou programador, artista, QA e o café. Versão inicial, responsabilidade total. O ofício solo é peso e liberdade.",
+   "titulo": "Ceifalume 0.1: sozinho, sou programador, artista, QA e o café.",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]

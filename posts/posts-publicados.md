@@ -670,3 +670,6 @@ Travou no bug que "funcionava ontem"? Solo dev aprende na dor: Prancheta serve p
 
 ## 15/12/2026 20:41 UTC
 Os 3 primeiros dias são tutorial: o ritmo é lento de propósito. Depois abre, mas a progressão noturna ainda exige paciência. #ceifalume
+
+## 16/12/2026 14:23 UTC
+Ceifalume 0.1: sozinho, sou programador, artista, QA e o café. Versão inicial, responsabilidade total. O ofício solo é peso e liberdade.
