@@ -1,5 +1,5 @@
 {
- "medido_em": "2026-12-15",
+ "medido_em": "2026-12-16",
  "janela_dias": 7,
  "linhas": [
   {
@@ -10,16 +10,16 @@
    "entrega_pct": 86.0,
    "frase": "o agendador entrega 86.0% do cron",
    "por_dia": {
+    "2026-12-16": 1,
     "2026-12-15": 1,
     "2026-12-13": 1,
     "2026-12-12": 1,
     "2026-12-11": 1,
-    "2026-12-10": 1,
-    "2026-12-09": 1
+    "2026-12-10": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 55,
-   "dias_no_ar": 51,
+   "runs_lidos": 56,
+   "dias_no_ar": 52,
    "por_evento": {
     "schedule": 6
    },
@@ -33,16 +33,16 @@
    "entrega_pct": 86.0,
    "frase": "o agendador entrega 86.0% do cron",
    "por_dia": {
+    "2026-12-16": 1,
     "2026-12-15": 1,
     "2026-12-13": 1,
     "2026-12-12": 1,
     "2026-12-11": 1,
-    "2026-12-10": 1,
-    "2026-12-09": 1
+    "2026-12-10": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 55,
-   "dias_no_ar": 51,
+   "runs_lidos": 56,
+   "dias_no_ar": 52,
    "por_evento": {
     "schedule": 6
    },
@@ -56,17 +56,17 @@
    "entrega_pct": 7.7,
    "frase": "o agendador entrega 7.7% do cron: o número do papel não é o número da vida",
    "por_dia": {
+    "2026-12-16": 1,
     "2026-12-15": 1,
     "2026-12-14": 1,
     "2026-12-13": 1,
     "2026-12-12": 1,
     "2026-12-11": 1,
-    "2026-12-10": 1,
-    "2026-12-09": 1
+    "2026-12-10": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 91,
-   "dias_no_ar": 30,
+   "runs_lidos": 93,
+   "dias_no_ar": 31,
    "por_evento": {
     "schedule": 7,
     "workflow_dispatch": 6
@@ -81,16 +81,16 @@
    "entrega_pct": 43.0,
    "frase": "o agendador entrega 43.0% do cron: o número do papel não é o número da vida",
    "por_dia": {
+    "2026-12-15": 1,
     "2026-12-14": 1,
     "2026-12-13": 1,
     "2026-12-12": 1,
     "2026-12-11": 1,
-    "2026-12-10": 1,
-    "2026-12-09": 1
+    "2026-12-10": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 71,
-   "dias_no_ar": 40,
+   "runs_lidos": 73,
+   "dias_no_ar": 41,
    "por_evento": {
     "workflow_dispatch": 5,
     "schedule": 6
@@ -101,34 +101,34 @@
    "workflow": "corrente",
    "cron": "0 */3 * * *",
    "esperado_por_dia": null,
-   "medido_por_dia": 1.29,
+   "medido_por_dia": 1.0,
    "entrega_pct": null,
    "frase": "cron não é diário: não há esperado para comparar",
    "por_dia": {
+    "2026-12-15": 1,
     "2026-12-14": 2,
     "2026-12-13": 1,
     "2026-12-12": 2,
-    "2026-12-11": 1,
-    "2026-12-10": 2,
-    "2026-12-09": 1
+    "2026-12-11": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 300,
-   "dias_no_ar": 39,
+   "runs_lidos": 200,
+   "dias_no_ar": 40,
    "por_evento": {
-    "workflow_dispatch": 241,
-    "schedule": 9
+    "workflow_dispatch": 193,
+    "schedule": 7
    },
-   "manuais": 241
+   "manuais": 193
   },
   {
    "workflow": "gravar-gameplay",
    "cron": "25 12,19 * * *",
    "esperado_por_dia": 2,
-   "medido_por_dia": 0.71,
-   "entrega_pct": 35.5,
-   "frase": "o agendador entrega 35.5% do cron: o número do papel não é o número da vida",
+   "medido_por_dia": 0.86,
+   "entrega_pct": 43.0,
+   "frase": "o agendador entrega 43.0% do cron: o número do papel não é o número da vida",
    "por_dia": {
+    "2026-12-15": 1,
     "2026-12-14": 1,
     "2026-12-13": 1,
     "2026-12-12": 1,
@@ -137,10 +137,10 @@
    },
    "amostra_cobre": true,
    "runs_lidos": 100,
-   "dias_no_ar": 50,
+   "dias_no_ar": 51,
    "por_evento": {
     "workflow_dispatch": 4,
-    "schedule": 5
+    "schedule": 6
    },
    "manuais": 4
   },
@@ -148,10 +148,11 @@
    "workflow": "gravar-prancheta",
    "cron": "50 12,16,19 * * *",
    "esperado_por_dia": 3,
-   "medido_por_dia": 0.71,
-   "entrega_pct": 23.7,
-   "frase": "o agendador entrega 23.7% do cron: o número do papel não é o número da vida",
+   "medido_por_dia": 0.86,
+   "entrega_pct": 28.7,
+   "frase": "o agendador entrega 28.7% do cron: o número do papel não é o número da vida",
    "por_dia": {
+    "2026-12-15": 1,
     "2026-12-14": 1,
     "2026-12-13": 1,
     "2026-12-12": 1,
@@ -160,10 +161,10 @@
    },
    "amostra_cobre": true,
    "runs_lidos": 100,
-   "dias_no_ar": 50,
+   "dias_no_ar": 51,
    "por_evento": {
     "workflow_dispatch": 4,
-    "schedule": 5
+    "schedule": 6
    },
    "manuais": 4
   },
@@ -175,192 +176,25 @@
    "entrega_pct": 86.0,
    "frase": "o agendador entrega 86.0% do cron",
    "por_dia": {
+    "2026-12-16": 1,
     "2026-12-15": 1,
     "2026-12-13": 1,
     "2026-12-12": 1,
     "2026-12-11": 1,
-    "2026-12-10": 1,
-    "2026-12-09": 1
+    "2026-12-10": 1
    },
    "amostra_cobre": true,
-   "runs_lidos": 48,
-   "dias_no_ar": 30,
+   "runs_lidos": 49,
+   "dias_no_ar": 31,
    "por_evento": {
     "schedule": 6,
-    "workflow_dispatch": 2
-   },
-   "manuais": 2
-  },
-  {
-   "workflow": "ler-comentarios",
-   "cron": "27 12 * * *",
-   "esperado_por_dia": 1,
-   "medido_por_dia": 0.71,
-   "entrega_pct": 71.0,
-   "frase": "o agendador entrega 71.0% do cron",
-   "por_dia": {
-    "2026-12-14": 1,
-    "2026-12-13": 1,
-    "2026-12-12": 1,
-    "2026-12-11": 1,
-    "2026-12-10": 1
-   },
-   "amostra_cobre": true,
-   "runs_lidos": 81,
-   "dias_no_ar": 51,
-   "por_evento": {
-    "schedule": 5,
-    "workflow_dispatch": 2
-   },
-   "manuais": 2
-  },
-  {
-   "workflow": "marketing-24h",
-   "cron": "*/20 0,6,7,12-23 * * *",
-   "esperado_por_dia": 45,
-   "medido_por_dia": 35.86,
-   "entrega_pct": 79.7,
-   "frase": "o agendador entrega 79.7% do cron",
-   "por_dia": {
-    "2026-12-15": 10,
-    "2026-12-14": 44,
-    "2026-12-13": 11,
-    "2026-12-12": 46,
-    "2026-12-11": 47,
-    "2026-12-10": 46,
-    "2026-12-09": 47
-   },
-   "amostra_cobre": true,
-   "runs_lidos": 300,
-   "dias_no_ar": 51,
-   "por_evento": {
-    "schedule": 10,
-    "repository_dispatch": 241
-   },
-   "manuais": 0
-  },
-  {
-   "workflow": "medir-itch",
-   "cron": "0 13 * * *",
-   "esperado_por_dia": 1,
-   "medido_por_dia": 0.71,
-   "entrega_pct": 71.0,
-   "frase": "o agendador entrega 71.0% do cron",
-   "por_dia": {
-    "2026-12-14": 1,
-    "2026-12-13": 1,
-    "2026-12-12": 1,
-    "2026-12-11": 1,
-    "2026-12-10": 1
-   },
-   "amostra_cobre": true,
-   "runs_lidos": 79,
-   "dias_no_ar": 51,
-   "por_evento": {
-    "schedule": 5,
     "workflow_dispatch": 1
    },
    "manuais": 1
   },
   {
-   "workflow": "metricas-youtube",
-   "cron": "40 3,9,15,21 * * *",
-   "esperado_por_dia": 4,
-   "medido_por_dia": 1.14,
-   "entrega_pct": 28.5,
-   "frase": "o agendador entrega 28.5% do cron: o número do papel não é o número da vida",
-   "por_dia": {
-    "2026-12-14": 1,
-    "2026-12-13": 2,
-    "2026-12-12": 1,
-    "2026-12-11": 1,
-    "2026-12-10": 2,
-    "2026-12-09": 1
-   },
-   "amostra_cobre": true,
-   "runs_lidos": 100,
-   "dias_no_ar": 50,
-   "por_evento": {
-    "schedule": 8
-   },
-   "manuais": 0
-  },
-  {
-   "workflow": "pendencias-do-dono",
-   "cron": "20 12 * * *",
-   "esperado_por_dia": 1,
-   "medido_por_dia": 0.86,
-   "entrega_pct": 86.0,
-   "frase": "o agendador entrega 86.0% do cron",
-   "por_dia": {
-    "2026-12-15": 1,
-    "2026-12-14": 1,
-    "2026-12-13": 1,
-    "2026-12-12": 1,
-    "2026-12-11": 1,
-    "2026-12-10": 1
-   },
-   "amostra_cobre": true,
-   "runs_lidos": 90,
-   "dias_no_ar": 47,
-   "por_evento": {
-    "schedule": 6,
-    "workflow_dispatch": 4
-   },
-   "manuais": 4
-  },
-  {
-   "workflow": "publicar-instagram",
-   "cron": "*/30 0,12-23 * * *",
-   "esperado_por_dia": 26,
-   "medido_por_dia": 5.14,
-   "entrega_pct": 19.8,
-   "frase": "o agendador entrega 19.8% do cron: o número do papel não é o número da vida",
-   "por_dia": {
-    "2026-12-15": 1,
-    "2026-12-14": 7,
-    "2026-12-13": 2,
-    "2026-12-12": 6,
-    "2026-12-11": 7,
-    "2026-12-10": 7,
-    "2026-12-09": 6
-   },
-   "amostra_cobre": true,
-   "runs_lidos": 100,
-   "dias_no_ar": 34,
-   "por_evento": {
-    "schedule": 7,
-    "repository_dispatch": 29
-   },
-   "manuais": 0
-  },
-  {
-   "workflow": "status-total",
-   "cron": "0 0,13,18 * * *",
-   "esperado_por_dia": 3,
-   "medido_por_dia": 0.86,
-   "entrega_pct": 28.7,
-   "frase": "o agendador entrega 28.7% do cron: o número do papel não é o número da vida",
-   "por_dia": {
-    "2026-12-14": 1,
-    "2026-12-13": 1,
-    "2026-12-12": 1,
-    "2026-12-11": 1,
-    "2026-12-10": 1,
-    "2026-12-09": 1
-   },
-   "amostra_cobre": true,
-   "runs_lidos": 79,
-   "dias_no_ar": 30,
-   "por_evento": {
-    "workflow_dispatch": 6,
-    "schedule": 6
-   },
-   "manuais": 6
-  },
-  {
-   "workflow": "vigia-sessao-itch",
-   "cron": "0 12 * * *",
+   "workflow": "ler-comentarios",
+   "cron": "27 12 * * *",
    "esperado_por_dia": 1,
    "medido_por_dia": 0.86,
    "entrega_pct": 86.0,
@@ -375,25 +209,195 @@
    },
    "amostra_cobre": true,
    "runs_lidos": 82,
-   "dias_no_ar": 51,
+   "dias_no_ar": 52,
    "por_evento": {
     "schedule": 6,
-    "workflow_dispatch": 2
+    "workflow_dispatch": 1
    },
-   "manuais": 2
+   "manuais": 1
+  },
+  {
+   "workflow": "marketing-24h",
+   "cron": "*/20 0,6,7,12-23 * * *",
+   "esperado_por_dia": 45,
+   "medido_por_dia": 28.57,
+   "entrega_pct": 63.5,
+   "frase": "o agendador entrega 63.5% do cron",
+   "por_dia": {
+    "2026-12-16": 4,
+    "2026-12-15": 46,
+    "2026-12-14": 44,
+    "2026-12-13": 11,
+    "2026-12-12": 46,
+    "2026-12-11": 47,
+    "2026-12-10": 2
+   },
+   "amostra_cobre": true,
+   "runs_lidos": 200,
+   "dias_no_ar": 52,
+   "por_evento": {
+    "schedule": 8,
+    "repository_dispatch": 192
+   },
+   "manuais": 0
+  },
+  {
+   "workflow": "medir-itch",
+   "cron": "0 13 * * *",
+   "esperado_por_dia": 1,
+   "medido_por_dia": 0.86,
+   "entrega_pct": 86.0,
+   "frase": "o agendador entrega 86.0% do cron",
+   "por_dia": {
+    "2026-12-15": 1,
+    "2026-12-14": 1,
+    "2026-12-13": 1,
+    "2026-12-12": 1,
+    "2026-12-11": 1,
+    "2026-12-10": 1
+   },
+   "amostra_cobre": true,
+   "runs_lidos": 80,
+   "dias_no_ar": 52,
+   "por_evento": {
+    "schedule": 6
+   },
+   "manuais": 0
+  },
+  {
+   "workflow": "metricas-youtube",
+   "cron": "40 3,9,15,21 * * *",
+   "esperado_por_dia": 4,
+   "medido_por_dia": 1.14,
+   "entrega_pct": 28.5,
+   "frase": "o agendador entrega 28.5% do cron: o número do papel não é o número da vida",
+   "por_dia": {
+    "2026-12-15": 1,
+    "2026-12-14": 1,
+    "2026-12-13": 2,
+    "2026-12-12": 1,
+    "2026-12-11": 1,
+    "2026-12-10": 2
+   },
+   "amostra_cobre": true,
+   "runs_lidos": 100,
+   "dias_no_ar": 51,
+   "por_evento": {
+    "schedule": 8
+   },
+   "manuais": 0
+  },
+  {
+   "workflow": "pendencias-do-dono",
+   "cron": "20 12 * * *",
+   "esperado_por_dia": 1,
+   "medido_por_dia": 1.0,
+   "entrega_pct": 100.0,
+   "frase": "o agendador entrega o que o cron pede",
+   "por_dia": {
+    "2026-12-16": 1,
+    "2026-12-15": 1,
+    "2026-12-14": 1,
+    "2026-12-13": 1,
+    "2026-12-12": 1,
+    "2026-12-11": 1,
+    "2026-12-10": 1
+   },
+   "amostra_cobre": true,
+   "runs_lidos": 91,
+   "dias_no_ar": 48,
+   "por_evento": {
+    "schedule": 7,
+    "workflow_dispatch": 3
+   },
+   "manuais": 3
+  },
+  {
+   "workflow": "publicar-instagram",
+   "cron": "*/30 0,12-23 * * *",
+   "esperado_por_dia": 26,
+   "medido_por_dia": 5.14,
+   "entrega_pct": 19.8,
+   "frase": "o agendador entrega 19.8% do cron: o número do papel não é o número da vida",
+   "por_dia": {
+    "2026-12-16": 1,
+    "2026-12-15": 6,
+    "2026-12-14": 7,
+    "2026-12-13": 2,
+    "2026-12-12": 6,
+    "2026-12-11": 7,
+    "2026-12-10": 7
+   },
+   "amostra_cobre": true,
+   "runs_lidos": 100,
+   "dias_no_ar": 35,
+   "por_evento": {
+    "schedule": 7,
+    "repository_dispatch": 29
+   },
+   "manuais": 0
+  },
+  {
+   "workflow": "status-total",
+   "cron": "0 0,13,18 * * *",
+   "esperado_por_dia": 3,
+   "medido_por_dia": 0.86,
+   "entrega_pct": 28.7,
+   "frase": "o agendador entrega 28.7% do cron: o número do papel não é o número da vida",
+   "por_dia": {
+    "2026-12-15": 1,
+    "2026-12-14": 1,
+    "2026-12-13": 1,
+    "2026-12-12": 1,
+    "2026-12-11": 1,
+    "2026-12-10": 1
+   },
+   "amostra_cobre": true,
+   "runs_lidos": 80,
+   "dias_no_ar": 31,
+   "por_evento": {
+    "schedule": 6,
+    "workflow_dispatch": 5
+   },
+   "manuais": 5
+  },
+  {
+   "workflow": "vigia-sessao-itch",
+   "cron": "0 12 * * *",
+   "esperado_por_dia": 1,
+   "medido_por_dia": 1.0,
+   "entrega_pct": 100.0,
+   "frase": "o agendador entrega o que o cron pede",
+   "por_dia": {
+    "2026-12-16": 1,
+    "2026-12-15": 1,
+    "2026-12-14": 1,
+    "2026-12-13": 1,
+    "2026-12-12": 1,
+    "2026-12-11": 1,
+    "2026-12-10": 1
+   },
+   "amostra_cobre": true,
+   "runs_lidos": 83,
+   "dias_no_ar": 52,
+   "por_evento": {
+    "schedule": 7,
+    "workflow_dispatch": 1
+   },
+   "manuais": 1
   }
  ],
  "erros": [],
  "total_esperado_por_dia": 105,
- "total_medido_por_dia": 53.29,
+ "total_medido_por_dia": 46.59,
  "corrente": {
-  "agora": "2026-12-15T10:08:43.919724+00:00",
-  "ultimo_pulso": "2026-12-15T09:50:57+00:00",
-  "idade_min": 17.8,
-  "slot_devido": "2026-12-15T07:40:00+00:00",
-  "atraso_min": 148.7,
+  "agora": "2026-12-16T05:59:41.809992+00:00",
+  "ultimo_pulso": "2026-12-16T05:45:01+00:00",
+  "idade_min": 14.7,
+  "slot_devido": "2026-12-16T00:40:00+00:00",
+  "atraso_min": 319.7,
   "pulsos_perdidos": 0,
-  "veredito": "em dia (último pulso 15/12 06:50, há 18 min)",
+  "veredito": "em dia (último pulso 16/12 02:45, há 15 min)",
   "buracos": []
  }
 }
