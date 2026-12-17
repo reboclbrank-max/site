@@ -161,8 +161,37 @@ pub_mod.urllib.request.Request = _Req
 pub_mod.urllib.request.urlopen = _urlopen
 try:
     # sem http_fn: publicar() usa o http() de verdade do módulo
+    bloqueio = pub_mod.publicar(token="T" * 20, ig_user_id="1784", image_url="http://x/y.png",
+                                 caption="teste", publicar_de_verdade=True)
+    checar("publicação real é bloqueada incondicionalmente antes de qualquer chamada",
+           bloqueio["conclusao"].startswith("PULADO") and not _pedidos,
+           bloqueio["conclusao"])
+    try:
+        pub_mod.publicar(token="T" * 20, ig_user_id="1784", publicar_de_verdade=True,
+                         controle_compartilhado_confiavel=True)
+        aceitou_bypass = True
+    except TypeError:
+        aceitou_bypass = False
+    checar("chamador não pode passar controle_compartilhado_confiavel=True",
+           not aceitou_bypass and not _pedidos, aceitou_bypass)
+    import contextlib as _ctx, io as _io, os as _os
+    _ambiente_antigo = {k: _os.environ.get(k) for k in
+                        ("IG_TOKEN", "IG_USER_ID", "IG_PUBLICAR", "IG_GUARDRAILS_VERIFICADOS")}
+    try:
+        _os.environ.update({"IG_TOKEN": "TEST_TOKEN_ONLY", "IG_USER_ID": "12345",
+                            "IG_PUBLICAR": "1", "IG_GUARDRAILS_VERIFICADOS": "1"})
+        _stdout = _io.StringIO()
+        with _ctx.redirect_stdout(_stdout):
+            _codigo = pub_mod.main([])
+        checar("CLI bloqueia mesmo com a variável ligada e sem contador comprovado",
+               _codigo != 0 and "PULADO" in _stdout.getvalue() and not _pedidos,
+               _stdout.getvalue())
+    finally:
+        for _k, _v in _ambiente_antigo.items():
+            if _v is None: _os.environ.pop(_k, None)
+            else: _os.environ[_k] = _v
     pub_mod.publicar(token="T" * 20, ig_user_id="1784", image_url="http://x/y.png",
-                     caption="teste", publicar_de_verdade=True,
+                     caption="teste", publicar_de_verdade=False,
                      pausa=lambda s: None, tentativas=1, intervalo=0)
 finally:
     pub_mod.urllib.request.Request = _orig_req
@@ -176,9 +205,8 @@ checar("o publicador não manda corpo no GET de estado",
        bool(_gets) and all(r.data is None for r in _gets),
        [r.data for r in _gets])
 _publicacao = [r for r in _pedidos if "/media_publish" in r.url]
-checar("o media_publish recebe o creation_id e publica",
-       bool(_publicacao) and b"creation_id" in (_publicacao[0].data or b""),
-       [(r.url, r.data) for r in _publicacao])
+checar("o ensaio não chama media_publish",
+       not _publicacao, [(r.url, r.data) for r in _publicacao])
 
 checar("o GET de estado pede status_code e status",
        any("fields=status_code,status" in r.url for r in _gets), [r.url for r in _gets])

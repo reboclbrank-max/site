@@ -477,8 +477,9 @@ checar("a fila fixa antiga só roda com RESERVA_DE_FILA=1 (desligada por padrão
       'os.environ.get("RESERVA_DE_FILA") == "1"' in fonte_postador)
 checar("quando o portão recusa, o ciclo termina sem publicar",
       "publicacao=RECUSADA" in fonte_postador and "registra_recusa_do_ciclo(escolha)" in fonte_postador)
-checar("o instagram passa pelo portão antes de publicar",
-      'portao_libera("instagram", mensagem)' in fonte_postador)
+checar("o Instagram legado está bloqueado até existir contador global confiável",
+      'canal("instagram", lambda: bloquear_instagram_legado("imagem"))' in fonte_postador
+      and 'canal("reel semanal", lambda: bloquear_instagram_legado("reel"))' in fonte_postador)
 checar("o threads passa pelo portão antes de publicar",
       'portao_libera("threads", mensagem)' in fonte_postador)
 repertorio_real = redator.carregar_repertorio()

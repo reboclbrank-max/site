@@ -23,6 +23,7 @@ O que se cobra agora, tudo estático e offline:
   5. itch NUNCA ENTRA NA AGENDA — a casa só mede (Cloudflare barra IP de datacenter).
   6. TODO PULSO TEM TETO DE TEMPO — runner pendurado não é autonomia, é vazamento.
 """
+import ast
 import json
 import re
 from pathlib import Path
@@ -87,11 +88,32 @@ checar("o orquestrador registra cada pulso (pulso atrasado não duplica post)",
 
 # ------------------------------------------------------------------ 3. o portão é a última palavra
 postador = (RAIZ / "tools" / "postador.py").read_text(encoding="utf-8")
+
+class _SemDocstrings(ast.NodeTransformer):
+    def _visitar(self, node):
+        self.generic_visit(node)
+        if (node.body and isinstance(node.body[0], ast.Expr)
+                and isinstance(node.body[0].value, ast.Constant)
+                and isinstance(node.body[0].value.value, str)):
+            node.body = node.body[1:]
+        return node
+    visit_Module = _visitar
+    visit_FunctionDef = _visitar
+    visit_AsyncFunctionDef = _visitar
+    visit_ClassDef = _visitar
+
+postador_executavel = ast.unparse(_SemDocstrings().visit(ast.parse(postador)))
+
 checar("o postador pede o texto ao redator", "escolha = ciclo_do_redator()" in postador)
 checar("se o portão recusa, o ciclo não publica", "publicacao=RECUSADA" in postador
       and "registra_recusa_do_ciclo(escolha)" in postador)
-checar("os canais com credencial passam pelo portão por canal",
-      'portao_libera("instagram", mensagem)' in postador and 'portao_libera("threads", mensagem)' in postador)
+checar("Threads continua sob o portão por canal",
+      'portao_libera("threads", mensagem)' in postador)
+checar("Instagram legado não tem chamada media_publish executável",
+      "media_publish" not in postador_executavel)
+checar("Instagram legado marca imagem e Reel como PULADO",
+      'canal("reel semanal", lambda: bloquear_instagram_legado("reel"))' in postador
+      and 'canal("instagram", lambda: bloquear_instagram_legado("imagem"))' in postador)
 checar("a fila fixa antiga está desligada por padrão",
       'os.environ.get("RESERVA_DE_FILA") == "1"' in postador)
 

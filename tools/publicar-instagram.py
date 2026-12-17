@@ -117,6 +117,15 @@ def publicar(
         relatorio["conclusao"] = "SEM_CREDENCIAL: falta IG_TOKEN ou IG_USER_ID"
         return relatorio
 
+    # Bloqueio incondicional: a variável de workflow ou um argumento de chamador não
+    # provam reserva atômica em contador compartilhado. Até existir esse controle,
+    # nenhuma execução real pode criar container ou chamar media_publish.
+    if publicar_de_verdade:
+        relatorio["conclusao"] = (
+            "PULADO: contador global compartilhado não comprovado; publicação bloqueada"
+        )
+        return relatorio
+
     # Passo 1: cria o container de mídia
     try:
         criado = http_fn(
@@ -224,6 +233,7 @@ def publicar(
 
 def main(argv):
     publicar_de_verdade = os.environ.get("IG_PUBLICAR", "").strip() == "1"
+    # IG_GUARDRAILS_VERIFICADOS é apenas configuração; não habilita publicação.
     relatorio = publicar(publicar_de_verdade=publicar_de_verdade)
     print(json.dumps(relatorio, ensure_ascii=False, indent=1))
 
