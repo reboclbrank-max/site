@@ -1,12 +1,20 @@
 {
- "medido_em": "2026-12-17T10:29:40Z",
+ "medido_em": "2026-12-17T19:57:02Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
+  {
+   "id": "FPaXQA1XnDk",
+   "titulo": "CEIFALUME salva sozinho e traz som próprio",
+   "publicado_em": "2026-12-17T18:03:55Z",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "YNIUyKiPWHs",
    "titulo": "O anúncio do CEIFALUME só aparece se você pedir",
    "publicado_em": "2026-12-16T21:22:07Z",
-   "views": 2,
+   "views": 1,
    "likes": 0,
    "comentarios": 0
   },
@@ -308,8 +316,8 @@
   }
  ],
  "totais": {
-  "videos": 38,
-  "views": 122,
+  "videos": 39,
+  "views": 121,
   "likes": 0,
   "comentarios": 0
  }
