@@ -1,6 +1,25 @@
 {
  "publicados": [
   {
+   "id": "FPaXQA1XnDk",
+   "url": "https://youtu.be/FPaXQA1XnDk",
+   "slug": "ceifalume-gameplay",
+   "titulo": "CEIFALUME salva sozinho e traz som próprio",
+   "descricao": "O progresso do Ceifalume é gravado automaticamente a cada ação. A trilha e os efeitos sonoros são originais do jogo, sem trilha de banco de imagens.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.",
+   "descricao_completa": false,
+   "angulo": "novo-save",
+   "fato": "ceifalume-save",
+   "numeros": {
+    "plantadas": 14,
+    "colhidas": 9,
+    "toques": 693,
+    "minutos": 2,
+    "toques_por_minuto": 346
+   },
+   "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
+   "quando": "2026-12-17T18:03:34Z"
+  },
+  {
    "id": "YNIUyKiPWHs",
    "url": "https://youtu.be/YNIUyKiPWHs",
    "slug": "ceifalume-gameplay",

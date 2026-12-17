@@ -560,6 +560,13 @@
    "titulo": "O anúncio do CEIFALUME só aparece se você pedir",
    "capa": "media/gameplay/ceifalume-capa.png",
    "sha256": "26b9f3f9e421f2df"
+  },
+  {
+   "id": "FPaXQA1XnDk",
+   "quando": "2026-12-17T18:03:36Z",
+   "titulo": "CEIFALUME salva sozinho e traz som próprio",
+   "capa": "media/gameplay/ceifalume-capa.png",
+   "sha256": "ce7f69f9f7988797"
   }
  ]
 }
