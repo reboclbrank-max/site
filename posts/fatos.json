@@ -2547,6 +2547,15 @@
    "quando": "2026-12-17",
    "validade_dias": 7,
    "repetivel": false
+  },
+  {
+   "id": "video-FPaXQA1XnDk",
+   "assunto": "casa",
+   "classe": "canal",
+   "afirmacao": "o canal da casa publicou o vídeo \"CEIFALUME salva sozinho e traz som próprio\"",
+   "origem": "posts/youtube-publicados.json",
+   "quando": "2026-12-17",
+   "usa_uma_vez": true
   }
  ]
 }
