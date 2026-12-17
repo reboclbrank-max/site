@@ -679,3 +679,6 @@ Aproveite os três primeiros dias: eles guiam sua ceifa sem pressionar, ensinand
 
 ## 16/12/2026 21:02 UTC
 1. Jogue no navegador ou Android 2. Colha recursos à noite 3. Evolua com 6 melhorias: celeiro, poço, lanterna… #ceifalume
+
+## 17/12/2026 12:04 UTC
+Conhece o Prancheta? Jogos 100% grátis, sem cadastro nem compra. Qual você joga primeiro?

@@ -3010,6 +3010,25 @@
    "hashtags": 1,
    "nota": 0.846,
    "texto": "1. Jogue no navegador ou Android 2. Colha recursos à noite 3. Evolua com 6 melhorias: celeiro, poço, lanterna… #ceifalume"
+  },
+  {
+   "quando": "2026-12-17T12:03:48Z",
+   "canal": "site",
+   "angulo": "pergunta_ao_publico",
+   "assunto": "casa",
+   "fatos": [
+    "casa-site-gratis"
+   ],
+   "abertura": "conhece o",
+   "tipo_abertura": "pergunta",
+   "esqueleto": [
+    "pergunta",
+    "convite",
+    "pergunta"
+   ],
+   "hashtags": 0,
+   "nota": 0.846,
+   "texto": "Conhece o Prancheta? Jogos 100% grátis, sem cadastro nem compra. Qual você joga primeiro?"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3242,30 +3261,23 @@
   "medido-views-iy37ewobg7u-2026-12-14"
  ],
  "ultimo": {
-  "quando": "2026-12-16T21:02:31Z",
+  "quando": "2026-12-17T12:03:48Z",
   "canal": "site",
-  "angulo": "tres_passos",
-  "assunto": "ceifalume",
+  "angulo": "pergunta_ao_publico",
+  "assunto": "casa",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-apk",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias"
+   "casa-site-gratis"
   ],
-  "abertura": "1. jogue",
-  "tipo_abertura": "frase",
+  "abertura": "conhece o",
+  "tipo_abertura": "pergunta",
   "esqueleto": [
-   "passo",
+   "pergunta",
    "convite",
-   "frase",
-   "rotulo"
+   "pergunta"
   ],
-  "hashtags": 1,
+  "hashtags": 0,
   "nota": 0.846,
-  "texto": "1. Jogue no navegador ou Android 2. Colha recursos à noite 3. Evolua com 6 melhorias: celeiro, poço, lanterna… #ceifalume"
+  "texto": "Conhece o Prancheta? Jogos 100% grátis, sem cadastro nem compra. Qual você joga primeiro?"
  },
  "publicacoes": [
   {
@@ -4486,6 +4498,17 @@
    "fatos": [],
    "texto": "1. Jogue no navegador ou Android 2. Colha recursos à noite 3. Evolua com 6 melhorias: celeiro, poço, lanterna… #ceifalume",
    "titulo": "Ceifalume — 1. Jogue no navegador ou Android 2. Colha recursos à noite 3. Evolua com 6 m",
+   "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-17T12:03:48Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Conhece o Prancheta? Jogos 100% grátis, sem cadastro nem compra. Qual você joga primeiro?",
+   "titulo": "Conhece o Prancheta?",
    "nota": 0.846,
    "tipo": "publicacao"
   }
