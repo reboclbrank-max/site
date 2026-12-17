@@ -2,19 +2,19 @@
  "pacotes": [
   {
    "id": "ceifalume-gameplay",
-   "angulo": "novo-save",
-   "fato": "ceifalume-save",
+   "angulo": "novo-versao",
+   "fato": "ceifalume-versao",
    "numeros": {
-    "plantadas": 14,
-    "colhidas": 9,
-    "toques": 693,
+    "plantadas": 11,
+    "colhidas": 8,
+    "toques": 1137,
     "minutos": 2,
-    "toques_por_minuto": 346
+    "toques_por_minuto": 568
    },
    "slug": "ceifalume",
    "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
    "arquivo_existe": true,
-   "bytes": 4092470,
+   "bytes": 4193773,
    "capa": "media/gameplay/ceifalume-capa.png",
    "capa_existe": true,
    "dimensoes": [
@@ -22,8 +22,8 @@
     720
    ],
    "formato": "vídeo normal (16:9)",
-   "titulo": "CEIFALUME salva sozinho e traz som próprio",
-   "descricao": "O progresso do Ceifalume é gravado automaticamente a cada ação. A trilha e os efeitos sonoros são originais do jogo, sem trilha de banco de imagens.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\n#ceifalume #godot",
+   "titulo": "CEIFALUME0.1 saiu em17 de setembro feito no Godot4",
+   "descricao": "A primeira versão pública do Ceifalume foi lançada em17 de setembro de2026, escrita no motor Godot4. O número da versão e o motor constam na página do jogo.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\n#ceifalume #godot",
    "tags": [
     "ceifalume",
     "jogo de fazenda",
@@ -2440,12 +2440,64 @@
      "motivo": "título já publicado neste canal: Bastidor de CEIFALUME: o que está por trás da partida"
     },
     {
+     "angulo": "como_funciona:video-FPaXQA1XnDk",
+     "motivo": "texto repetido: 0.72 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
+    },
+    {
+     "angulo": "onde_jogar:video-FPaXQA1XnDk",
+     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+    },
+    {
+     "angulo": "quanto_rende:video-FPaXQA1XnDk",
+     "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
+    },
+    {
+     "angulo": "quem_fe_z:video-FPaXQA1XnDk",
+     "motivo": "título já publicado neste canal: Quem fez CEIFALUME e por quê"
+    },
+    {
+     "angulo": "o_que_tem_dentro:video-FPaXQA1XnDk",
+     "motivo": "título já publicado neste canal: O que tem dentro de CEIFALUME"
+    },
+    {
+     "angulo": "por_que_gratis:video-FPaXQA1XnDk",
+     "motivo": "título já publicado neste canal: Por que CEIFALUME é grátis de verdade"
+    },
+    {
+     "angulo": "como_foi_gravado:video-FPaXQA1XnDk",
+     "motivo": "título já publicado neste canal: Como este vídeo de CEIFALUME foi gravado"
+    },
+    {
+     "angulo": "o_que_muda_depois:video-FPaXQA1XnDk",
+     "motivo": "título já publicado neste canal: O que muda em CEIFALUME depois de 2 minutos"
+    },
+    {
+     "angulo": "onde_esta_a_comunidade:video-FPaXQA1XnDk",
+     "motivo": "título já publicado neste canal: Onde falar com quem fez CEIFALUME"
+    },
+    {
+     "angulo": "requisito:video-FPaXQA1XnDk",
+     "motivo": "título já publicado neste canal: O que CEIFALUME pede para rodar"
+    },
+    {
+     "angulo": "genero:video-FPaXQA1XnDk",
+     "motivo": "título já publicado neste canal: CEIFALUME é idle farm — e o que isso quer dizer"
+    },
+    {
+     "angulo": "bastidor_do_dia:video-FPaXQA1XnDk",
+     "motivo": "título já publicado neste canal: Bastidor de CEIFALUME: o que está por trás da partida"
+    },
+    {
      "angulo": "novo-apk",
      "motivo": "título já publicado neste canal: APK do CEIFALUME tem79 MB e instala fora da Play Store"
     },
     {
      "angulo": "novo-anuncio",
-     "motivo": "mesmo ângulo do último vídeo publicado (novo-anuncio) — o ângulo roda"
+     "motivo": "título já publicado neste canal: O anúncio do CEIFALUME só aparece se você pedir"
+    },
+    {
+     "angulo": "novo-save",
+     "motivo": "mesmo ângulo do último vídeo publicado (novo-save) — o ângulo roda"
     },
     {
      "angulo": "novo-melhorias",
@@ -2457,7 +2509,7 @@
     },
     {
      "angulo": "medida_por_minuto",
-     "motivo": "título quase igual a um já publicado (0.98)"
+     "motivo": "título já publicado neste canal: A conta por minuto em CEIFALUME: 8 colheitas em 2 min"
     },
     {
      "angulo": "semente_do_dia",
@@ -2465,7 +2517,7 @@
     },
     {
      "angulo": "ficha_da_partida",
-     "motivo": "título quase igual a um já publicado (0.95)"
+     "motivo": "título quase igual a um já publicado (0.92)"
     },
     {
      "angulo": "numeros",
@@ -2477,7 +2529,7 @@
     },
     {
      "angulo": "rotulo",
-     "motivo": "título quase igual a um já publicado (0.95)"
+     "motivo": "título quase igual a um já publicado (0.94)"
     },
     {
      "angulo": "convite",
@@ -2489,11 +2541,11 @@
     },
     {
      "angulo": "moedas",
-     "motivo": "título quase igual a um já publicado (0.93)"
+     "motivo": "título quase igual a um já publicado (0.95)"
     },
     {
      "angulo": "cultivo",
-     "motivo": "título quase igual a um já publicado (0.90)"
+     "motivo": "título já publicado neste canal: 0 células com milho pronto no fim da partida"
     },
     {
      "angulo": "tutorial",
@@ -2508,8 +2560,8 @@
      "motivo": "fato ausente no relatório desta partida: _anterior"
     }
    ],
-   "angulos_aprovados": 7,
-   "angulos_candidatos": 624
+   "angulos_aprovados": 6,
+   "angulos_candidatos": 636
   },
   {
    "id": "prancheta-gameplay",
