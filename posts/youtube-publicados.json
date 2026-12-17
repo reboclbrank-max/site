@@ -1,6 +1,25 @@
 {
  "publicados": [
   {
+   "id": "nNNQznn2TKw",
+   "url": "https://youtu.be/nNNQznn2TKw",
+   "slug": "ceifalume-gameplay",
+   "titulo": "CEIFALUME0.1 saiu em17 de setembro feito no Godot4",
+   "descricao": "A primeira versão pública do Ceifalume foi lançada em17 de setembro de2026, escrita no motor Godot4. O número da versão e o motor constam na página do jogo.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.",
+   "descricao_completa": false,
+   "angulo": "novo-versao",
+   "fato": "ceifalume-versao",
+   "numeros": {
+    "plantadas": 11,
+    "colhidas": 8,
+    "toques": 1137,
+    "minutos": 2,
+    "toques_por_minuto": 568
+   },
+   "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
+   "quando": "2026-12-17T23:00:26Z"
+  },
+  {
    "id": "FPaXQA1XnDk",
    "url": "https://youtu.be/FPaXQA1XnDk",
    "slug": "ceifalume-gameplay",

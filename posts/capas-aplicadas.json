@@ -567,6 +567,13 @@
    "titulo": "CEIFALUME salva sozinho e traz som próprio",
    "capa": "media/gameplay/ceifalume-capa.png",
    "sha256": "ce7f69f9f7988797"
+  },
+  {
+   "id": "nNNQznn2TKw",
+   "quando": "2026-12-17T23:00:29Z",
+   "titulo": "CEIFALUME0.1 saiu em17 de setembro feito no Godot4",
+   "capa": "media/gameplay/ceifalume-capa.png",
+   "sha256": "989c4f5b15fb976a"
   }
  ]
 }
