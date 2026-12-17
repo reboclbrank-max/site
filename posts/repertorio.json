@@ -3029,6 +3029,30 @@
    "hashtags": 0,
    "nota": 0.846,
    "texto": "Conhece o Prancheta? Jogos 100% grátis, sem cadastro nem compra. Qual você joga primeiro?"
+  },
+  {
+   "quando": "2026-12-17T20:42:24Z",
+   "canal": "site",
+   "angulo": "comparacao_honesta",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-8h",
+    "ceifalume-chuva",
+    "ceifalume-tutorial",
+    "ceifalume-apk",
+    "ceifalume-save",
+    "ceifalume-culturas",
+    "ceifalume-melhorias"
+   ],
+   "abertura": "no browser",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.692,
+   "texto": "No browser abre direto, mas no Android o APK de 79 MB vem de fora da loja. #ceifalume"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3261,23 +3285,28 @@
   "medido-views-iy37ewobg7u-2026-12-14"
  ],
  "ultimo": {
-  "quando": "2026-12-17T12:03:48Z",
+  "quando": "2026-12-17T20:42:24Z",
   "canal": "site",
-  "angulo": "pergunta_ao_publico",
-  "assunto": "casa",
+  "angulo": "comparacao_honesta",
+  "assunto": "ceifalume",
   "fatos": [
-   "casa-site-gratis"
+   "ceifalume-8h",
+   "ceifalume-chuva",
+   "ceifalume-tutorial",
+   "ceifalume-apk",
+   "ceifalume-save",
+   "ceifalume-culturas",
+   "ceifalume-melhorias"
   ],
-  "abertura": "conhece o",
-  "tipo_abertura": "pergunta",
+  "abertura": "no browser",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "pergunta",
-   "convite",
-   "pergunta"
+   "frase",
+   "frase"
   ],
-  "hashtags": 0,
-  "nota": 0.846,
-  "texto": "Conhece o Prancheta? Jogos 100% grátis, sem cadastro nem compra. Qual você joga primeiro?"
+  "hashtags": 1,
+  "nota": 0.692,
+  "texto": "No browser abre direto, mas no Android o APK de 79 MB vem de fora da loja. #ceifalume"
  },
  "publicacoes": [
   {
@@ -4510,6 +4539,17 @@
    "texto": "Conhece o Prancheta? Jogos 100% grátis, sem cadastro nem compra. Qual você joga primeiro?",
    "titulo": "Conhece o Prancheta?",
    "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-17T20:42:24Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "No browser abre direto, mas no Android o APK de 79 MB vem de fora da loja. #ceifalume",
+   "titulo": "No browser abre direto, mas no Android o APK de 79 MB vem de fora da loja.",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]

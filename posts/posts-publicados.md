@@ -682,3 +682,6 @@ Aproveite os três primeiros dias: eles guiam sua ceifa sem pressionar, ensinand
 
 ## 17/12/2026 12:04 UTC
 Conhece o Prancheta? Jogos 100% grátis, sem cadastro nem compra. Qual você joga primeiro?
+
+## 17/12/2026 20:42 UTC
+No browser abre direto, mas no Android o APK de 79 MB vem de fora da loja. #ceifalume
