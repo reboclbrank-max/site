@@ -2478,6 +2478,55 @@
    "quando": "2026-12-16",
    "validade_dias": 7,
    "repetivel": false
+  },
+  {
+   "id": "video-YNIUyKiPWHs",
+   "assunto": "casa",
+   "classe": "canal",
+   "afirmacao": "o canal da casa publicou o vídeo \"O anúncio do CEIFALUME só aparece se você pedir\"",
+   "origem": "posts/youtube-publicados.json",
+   "quando": "2026-12-17",
+   "usa_uma_vez": true
+  },
+  {
+   "id": "medido-bluesky-seguidores-2026-12-17",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "Bluesky — seguidores: 30 hoje, medido pela própria casa em 17/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-17",
+   "validade_dias": 7,
+   "repetivel": false
+  },
+  {
+   "id": "medido-views-iy37ewobg7u-2026-12-17",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "o vídeo \"PRANCHETA: instrução de pressão no intervalo e velocidade rápida\" está com 15 views, medido em 17/12",
+   "origem": "posts/youtube-metricas.json",
+   "quando": "2026-12-17",
+   "validade_dias": 3,
+   "repetivel": false
+  },
+  {
+   "id": "medido-youtube-inscritos-2026-12-17",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "YouTube — inscritos: 26 hoje, medido pela própria casa em 17/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-17",
+   "validade_dias": 7,
+   "repetivel": false
+  },
+  {
+   "id": "medido-youtube-shorts-2026-12-17",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "YouTube — shorts: 13 hoje, medido pela própria casa em 17/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-17",
+   "validade_dias": 7,
+   "repetivel": false
   }
  ]
 }
