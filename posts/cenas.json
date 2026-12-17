@@ -6744,6 +6744,84 @@
     ],
     "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.000"
    }
+  },
+  {
+   "quando": "2026-12-17T18:08:40Z",
+   "estrategia": "pressao_rapida",
+   "assinatura": "82c3d4e9a935",
+   "resumo": {
+    "jogo": "prancheta",
+    "estrategia": "pressao_rapida",
+    "passos": [
+     [
+      "toque em 500,87",
+      15.0
+     ],
+     [
+      "toque em 500,179",
+      20.0
+     ],
+     [
+      "toque em 500,232",
+      24.0
+     ],
+     [
+      "toque em 500,612",
+      27.0
+     ],
+     [
+      "toque em 500,259",
+      32.0
+     ],
+     [
+      "toque em 500,289",
+      38.0
+     ],
+     [
+      "toque em 110,608",
+      41.0
+     ],
+     [
+      "toque em 700,685",
+      44.0
+     ],
+     [
+      "toque em 700,685",
+      48.0
+     ],
+     [
+      "toque em 640,360",
+      52.0
+     ],
+     [
+      "toque em 110,608",
+      56.0
+     ],
+     [
+      "toque em 636,573",
+      60.0
+     ],
+     [
+      "toque em 700,685",
+      64.0
+     ],
+     [
+      "toque em 640,360",
+      68.0
+     ],
+     [
+      "toque em 110,608",
+      72.0
+     ],
+     [
+      "toque em 900,705",
+      77.0
+     ]
+    ],
+    "toques_partida": 7,
+    "passos_confirmados": 13
+   },
+   "jogo": "prancheta"
   }
  ]
 }
