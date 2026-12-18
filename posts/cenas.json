@@ -7101,6 +7101,39 @@
     "passos_confirmados": 17
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-18T17:51:10Z",
+   "estrategia": "nabo",
+   "assinatura": "97ad21e62d7c",
+   "resumo": {
+    "estrategia": "nabo",
+    "plantadas": 15,
+    "colhidas": 5,
+    "bicos": 1245,
+    "sementes": [],
+    "melhorias": [
+     {
+      "id": "lanterna",
+      "nome": "Acender Lanterna",
+      "custo": 80,
+      "t": 26.4
+     },
+     {
+      "id": "composteira",
+      "nome": "Composteira",
+      "custo": 41,
+      "t": 111.9
+     },
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 91,
+      "t": 113.5
+     }
+    ],
+    "verde_final": "A:0.101 B:0.093 C:0.093 D:0.000 E:0.078"
+   }
   }
  ]
 }

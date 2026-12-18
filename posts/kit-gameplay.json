@@ -2,19 +2,19 @@
  "pacotes": [
   {
    "id": "ceifalume-gameplay",
-   "angulo": "novo-versao",
-   "fato": "ceifalume-versao",
+   "angulo": "novo-tutorial",
+   "fato": "ceifalume-tutorial",
    "numeros": {
-    "plantadas": 11,
-    "colhidas": 8,
-    "toques": 1137,
+    "plantadas": 15,
+    "colhidas": 5,
+    "toques": 1245,
     "minutos": 2,
-    "toques_por_minuto": 568
+    "toques_por_minuto": 622
    },
    "slug": "ceifalume",
    "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
    "arquivo_existe": true,
-   "bytes": 4193773,
+   "bytes": 3278181,
    "capa": "media/gameplay/ceifalume-capa.png",
    "capa_existe": true,
    "dimensoes": [
@@ -22,8 +22,8 @@
     720
    ],
    "formato": "vídeo normal (16:9)",
-   "titulo": "CEIFALUME0.1 saiu em17 de setembro feito no Godot4",
-   "descricao": "A primeira versão pública do Ceifalume foi lançada em17 de setembro de2026, escrita no motor Godot4. O número da versão e o motor constam na página do jogo.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\n#ceifalume #godot",
+   "titulo": "Os três primeiros dias do Ceifalume são o tutorial",
+   "descricao": "Em vez de janelas de explicação, o Ceifalume usa os três primeiros dias de jogo como tutorial: plantar, esperar a noite, colher e vender. A mecânica se explica pelo uso.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\n#ceifalume #tutorial",
    "tags": [
     "ceifalume",
     "jogo de fazenda",
@@ -2497,27 +2497,31 @@
     },
     {
      "angulo": "novo-save",
-     "motivo": "mesmo ângulo do último vídeo publicado (novo-save) — o ângulo roda"
+     "motivo": "título já publicado neste canal: CEIFALUME salva sozinho e traz som próprio"
     },
     {
      "angulo": "novo-melhorias",
      "motivo": "estilo: hashtag em inglês num canal em português: #gameplay"
     },
     {
+     "angulo": "novo-versao",
+     "motivo": "mesmo ângulo do último vídeo publicado (novo-versao) — o ângulo roda"
+    },
+    {
      "angulo": "passo_a_passo",
-     "motivo": "título quase igual a um já publicado (0.97)"
+     "motivo": "título quase igual a um já publicado (0.98)"
     },
     {
      "angulo": "medida_por_minuto",
-     "motivo": "título já publicado neste canal: A conta por minuto em CEIFALUME: 8 colheitas em 2 min"
+     "motivo": "título quase igual a um já publicado (0.98)"
     },
     {
      "angulo": "semente_do_dia",
-     "motivo": "título quase igual a um já publicado (0.95)"
+     "motivo": "título quase igual a um já publicado (0.97)"
     },
     {
      "angulo": "ficha_da_partida",
-     "motivo": "título quase igual a um já publicado (0.92)"
+     "motivo": "título quase igual a um já publicado (0.90)"
     },
     {
      "angulo": "numeros",
@@ -2529,7 +2533,7 @@
     },
     {
      "angulo": "rotulo",
-     "motivo": "título quase igual a um já publicado (0.94)"
+     "motivo": "título quase igual a um já publicado (0.92)"
     },
     {
      "angulo": "convite",
@@ -2545,11 +2549,11 @@
     },
     {
      "angulo": "cultivo",
-     "motivo": "título já publicado neste canal: 0 células com milho pronto no fim da partida"
+     "motivo": "título quase igual a um já publicado (0.92)"
     },
     {
      "angulo": "tutorial",
-     "motivo": "título quase igual a um já publicado (0.96)"
+     "motivo": "título quase igual a um já publicado (0.98)"
     },
     {
      "angulo": "compra",
@@ -2560,7 +2564,7 @@
      "motivo": "fato ausente no relatório desta partida: _anterior"
     }
    ],
-   "angulos_aprovados": 6,
+   "angulos_aprovados": 5,
    "angulos_candidatos": 636
   },
   {
