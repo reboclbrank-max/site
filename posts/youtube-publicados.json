@@ -1,6 +1,25 @@
 {
  "publicados": [
   {
+   "id": "QIYn2IeQCjQ",
+   "url": "https://youtu.be/QIYn2IeQCjQ",
+   "slug": "ceifalume-gameplay",
+   "titulo": "A newsletter do Ceifalume avisa só quando muda a versão",
+   "descricao": "A lista de e-mails da casa só manda mensagem quando uma versão nova do Ceifalume é publicada. Não há boletim semanal nem aviso de rotina.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.",
+   "descricao_completa": false,
+   "angulo": "novo-newsletter",
+   "fato": "casa-newsletter",
+   "numeros": {
+    "plantadas": 13,
+    "colhidas": 8,
+    "toques": 1335,
+    "minutos": 2,
+    "toques_por_minuto": 668
+   },
+   "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
+   "quando": "2026-12-18T23:00:04Z"
+  },
+  {
    "id": "sfErD4py1L8",
    "url": "https://youtu.be/sfErD4py1L8",
    "slug": "ceifalume-gameplay",

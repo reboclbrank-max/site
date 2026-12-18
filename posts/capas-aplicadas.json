@@ -581,6 +581,13 @@
    "titulo": "Os três primeiros dias do Ceifalume são o tutorial",
    "capa": "media/gameplay/ceifalume-capa.png",
    "sha256": "41ce54339a4cbed0"
+  },
+  {
+   "id": "QIYn2IeQCjQ",
+   "quando": "2026-12-18T23:00:06Z",
+   "titulo": "A newsletter do Ceifalume avisa só quando muda a versão",
+   "capa": "media/gameplay/ceifalume-capa.png",
+   "sha256": "ea7ea90eea33a6f9"
   }
  ]
 }
