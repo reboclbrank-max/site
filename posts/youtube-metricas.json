@@ -1,7 +1,15 @@
 {
- "medido_em": "2026-12-18T10:00:56Z",
+ "medido_em": "2026-12-18T20:00:12Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
+  {
+   "id": "sfErD4py1L8",
+   "titulo": "Os três primeiros dias do Ceifalume são o tutorial",
+   "publicado_em": "2026-12-18T17:51:43Z",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "nNNQznn2TKw",
    "titulo": "CEIFALUME0.1 saiu em17 de setembro feito no Godot4",
@@ -324,7 +332,7 @@
   }
  ],
  "totais": {
-  "videos": 40,
+  "videos": 41,
   "views": 121,
   "likes": 0,
   "comentarios": 0
