@@ -1,18 +1,18 @@
 # Pendências do dono
 
-Medido em 2026-12-18T07:22:51Z (o devlog do itch é público: dá para conferir de fora).
+Medido em 2026-12-18T17:45:03Z (o devlog do itch é público: dá para conferir de fora).
 
 ## Estado da casa
 
 - Vídeos publicados: 42 · último: nNNQznn2TKw (CEIFALUME0.1 saiu em17 de setembro feito no…)
 - Capas da casa: 82 aplicada(s) · canal com 169 vídeos, 51 com capa da casa, 11 citam jogo da casa no título · nenhum da casa sem capa (medido em 2026-11-07T04:43)
 - PRANCHETA no itch: build 19604665 (a casa viu em 2026-11-07T05:38) · esse build não sobe por aqui: o dono publica no itch
-- Fila: 4 pendente(s) (pesquisar 2, publicar 2) · a mais velha: pesquisar-20261217T060014Z há 25.4 h · 422 feita(s)
-- Régua de metas: medida há 19.0 h · prazo 2026-11-12 · prazo vencido há 35 dia(s)
-- Pulsos: 1793 · última publicação 2026-12-17T20:40:29Z · última medição 2026-12-18T06:40:18Z
+- Fila: 4 pendente(s) (pesquisar 2, publicar 2) · a mais velha: pesquisar-20261217T060014Z há 35.7 h · 426 feita(s)
+- Régua de metas: medida há 5.4 h · prazo 2026-11-12 · prazo vencido há 36 dia(s)
+- Pulsos: 1813 · última publicação 2026-12-18T16:20:22Z · última medição 2026-12-18T13:00:21Z
 
-- Agenda: o cron pede **105** disparos/dia e o GitHub entregou **57.44/dia** (janela de 7 dia(s), medido em 2026-12-18). Pior entrega: alertas-proativos 11.0% (1.43/dia); publicar-instagram 20.3% (5.29/dia).
-- Corrente: em dia (último pulso 18/12 04:20, há 3 min) · próximo pulso 18/12 04:40
+- Agenda: o cron pede **105** disparos/dia e o GitHub entregou **62.13/dia** (janela de 7 dia(s), medido em 2026-12-18). Pior entrega: alertas-proativos 12.1% (1.57/dia); publicar-instagram 22.5% (5.86/dia).
+- Corrente: em dia (último pulso 18/12 14:40, há 5 min) · próximo pulso 18/12 15:00
 
 - Originalidade: últimos 7 dias: 17 post(s), todos textos diferentes · média 3.82/dia · o último dia com repetição foi 2026-10-25
 
