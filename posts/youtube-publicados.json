@@ -1,6 +1,25 @@
 {
  "publicados": [
   {
+   "id": "sfErD4py1L8",
+   "url": "https://youtu.be/sfErD4py1L8",
+   "slug": "ceifalume-gameplay",
+   "titulo": "Os três primeiros dias do Ceifalume são o tutorial",
+   "descricao": "Em vez de janelas de explicação, o Ceifalume usa os três primeiros dias de jogo como tutorial: plantar, esperar a noite, colher e vender. A mecânica se explica pelo uso.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.",
+   "descricao_completa": false,
+   "angulo": "novo-tutorial",
+   "fato": "ceifalume-tutorial",
+   "numeros": {
+    "plantadas": 15,
+    "colhidas": 5,
+    "toques": 1245,
+    "minutos": 2,
+    "toques_por_minuto": 622
+   },
+   "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
+   "quando": "2026-12-18T17:51:20Z"
+  },
+  {
    "id": "nNNQznn2TKw",
    "url": "https://youtu.be/nNNQznn2TKw",
    "slug": "ceifalume-gameplay",
