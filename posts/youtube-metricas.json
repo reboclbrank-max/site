@@ -1,7 +1,15 @@
 {
- "medido_em": "2026-12-17T19:57:02Z",
+ "medido_em": "2026-12-18T00:58:39Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
+  {
+   "id": "nNNQznn2TKw",
+   "titulo": "CEIFALUME0.1 saiu em17 de setembro feito no Godot4",
+   "publicado_em": "2026-12-17T23:00:45Z",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "FPaXQA1XnDk",
    "titulo": "CEIFALUME salva sozinho e traz som próprio",
@@ -316,7 +324,7 @@
   }
  ],
  "totais": {
-  "videos": 39,
+  "videos": 40,
   "views": 121,
   "likes": 0,
   "comentarios": 0
