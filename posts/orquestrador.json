@@ -1,19 +1,12 @@
 {
  "_o_que_e": "memoria do orquestrador 24h: o que ja foi feito e quando",
  "versao": 1,
- "ultima_publicacao": "2026-12-17T20:40:29Z",
+ "ultima_publicacao": "2026-12-18T12:00:20Z",
  "ultima_medicao": "2026-12-18T06:40:18Z",
  "ultima_pesquisa": "2026-12-18T06:00:16Z",
  "ultima_aprendizagem": "2026-12-18T07:00:15Z",
- "pulsos": 1794,
+ "pulsos": 1795,
  "historico": [
-  {
-   "quando": "2026-12-17T14:40:23Z",
-   "acao": "dormir",
-   "motivo": "publicou há 40 min (mínimo 2h)",
-   "codigo": 0,
-   "saida": "nada a fazer (dormir)"
-  },
   {
    "quando": "2026-12-17T15:00:25Z",
    "acao": "dormir",
@@ -286,6 +279,13 @@
    "motivo": "fora da janela (04h local)",
    "codigo": 0,
    "saida": "nada a fazer (dormir)"
+  },
+  {
+   "quando": "2026-12-18T12:00:20Z",
+   "acao": "publicar",
+   "motivo": "fila: [publicar-20261217T182018Z] decisão do relógio",
+   "codigo": 0,
+   "saida": "fila: 1 de 1 tarefa(s) feita(s) neste pulso"
   }
  ]
 }
