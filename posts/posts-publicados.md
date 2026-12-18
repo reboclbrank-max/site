@@ -685,3 +685,6 @@ Conhece o Prancheta? Jogos 100% grátis, sem cadastro nem compra. Qual você jog
 
 ## 17/12/2026 20:42 UTC
 No browser abre direto, mas no Android o APK de 79 MB vem de fora da loja. #ceifalume
+
+## 18/12/2026 18:41 UTC
+Testador da Prancheta: avalie legibilidade nas fontes 16, 18 e 20 e o comportamento dos modos no Android/navegador. Chama se quiser entrar.

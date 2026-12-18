@@ -3053,6 +3053,30 @@
    "hashtags": 1,
    "nota": 0.692,
    "texto": "No browser abre direto, mas no Android o APK de 79 MB vem de fora da loja. #ceifalume"
+  },
+  {
+   "quando": "2026-12-18T18:41:05Z",
+   "canal": "site",
+   "angulo": "convite_a_testar",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-offline",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "testador da",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase"
+   ],
+   "hashtags": 0,
+   "nota": 0.769,
+   "texto": "Testador da Prancheta: avalie legibilidade nas fontes 16, 18 e 20 e o comportamento dos modos no Android/navegador. Chama se quiser entrar."
   }
  ],
  "fatos_de_uma_vez": [
@@ -3285,28 +3309,28 @@
   "medido-views-iy37ewobg7u-2026-12-14"
  ],
  "ultimo": {
-  "quando": "2026-12-17T20:42:24Z",
+  "quando": "2026-12-18T18:41:05Z",
   "canal": "site",
-  "angulo": "comparacao_honesta",
-  "assunto": "ceifalume",
+  "angulo": "convite_a_testar",
+  "assunto": "prancheta",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-apk",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-offline",
+   "prancheta-acessibilidade",
+   "prancheta-guia"
   ],
-  "abertura": "no browser",
-  "tipo_abertura": "frase",
+  "abertura": "testador da",
+  "tipo_abertura": "rotulo",
   "esqueleto": [
-   "frase",
+   "rotulo",
    "frase"
   ],
-  "hashtags": 1,
-  "nota": 0.692,
-  "texto": "No browser abre direto, mas no Android o APK de 79 MB vem de fora da loja. #ceifalume"
+  "hashtags": 0,
+  "nota": 0.769,
+  "texto": "Testador da Prancheta: avalie legibilidade nas fontes 16, 18 e 20 e o comportamento dos modos no Android/navegador. Chama se quiser entrar."
  },
  "publicacoes": [
   {
@@ -4550,6 +4574,17 @@
    "texto": "No browser abre direto, mas no Android o APK de 79 MB vem de fora da loja. #ceifalume",
    "titulo": "No browser abre direto, mas no Android o APK de 79 MB vem de fora da loja.",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-18T18:41:05Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Testador da Prancheta: avalie legibilidade nas fontes 16, 18 e 20 e o comportamento dos modos no Android/navegador. Chama se quiser entrar.",
+   "titulo": "Testador da Prancheta: avalie legibilidade nas fontes 16, 18 e 20 e o comportamento dos ",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]
