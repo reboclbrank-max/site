@@ -5494,11 +5494,11 @@
    "id": "publicar-20261219T140020Z",
    "tipo": "publicar",
    "prioridade": 60,
-   "estado": "pendente",
+   "estado": "feito",
    "tentativas": 0,
    "criada": "2026-12-19T14:00:20Z",
-   "executada": null,
-   "resultado": null,
+   "executada": "2026-12-19T20:20:19Z",
+   "resultado": "janela: dentro da janela (17h local); ciclos hoje 1/5\nRESUMO: publicacao=RECUSADA (nenhum dos 8 textos passou: motor não devolveu texto utilizável; motor não devolveu texto utilizável; motor não devolveu texto utilizável)\n/home/runner/work/site/site/tools/postador.py:890: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware ",
    "motivo": "decisão do relógio",
    "chave": "publicar-2026121914"
   },
@@ -5525,6 +5525,18 @@
    "resultado": "da em 25/10/2026 — o itch não publica contagem de seguidores em API nem em página pública\"\n  },\n  {\n   \"meta\": \"itch: visitas\",\n   \"alvo\": \"—\",\n   \"observado\": 251,\n   \"falta\": null,\n   \"status\": \"ACOMPANHADA\",\n   \"fonte\": \"api.itch.io/profile/games (chave no runner)\",\n   \"partida\": null,\n   \"delta\": null,\n   \"por_dia\": null,\n   \"motivo\": \"medida no lugar de itch: seguidores, sem alvo (alvo é deci",
    "motivo": "decisão do relógio",
    "chave": "medir-2026121920"
+  },
+  {
+   "id": "publicar-20261219T202019Z",
+   "tipo": "publicar",
+   "prioridade": 60,
+   "estado": "pendente",
+   "tentativas": 0,
+   "criada": "2026-12-19T20:20:19Z",
+   "executada": null,
+   "resultado": null,
+   "motivo": "decisão do relógio",
+   "chave": "publicar-2026121920"
   }
  ],
  "recusadas": [
