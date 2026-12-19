@@ -1,6 +1,25 @@
 {
  "publicados": [
   {
+   "id": "bfyMGb2rxTo",
+   "url": "https://youtu.be/bfyMGb2rxTo",
+   "slug": "ceifalume-gameplay",
+   "titulo": "Os avisos de versão do Ceifalume ficam no Telegram",
+   "descricao": "O canal t.me/ceifalume é o lugar onde os avisos de versão do jogo são publicados. Quem prefere Telegram acompanha por ali sem depender de e-mail.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.",
+   "descricao_completa": false,
+   "angulo": "novo-telegram",
+   "fato": "casa-telegram",
+   "numeros": {
+    "plantadas": 12,
+    "colhidas": 12,
+    "toques": 938,
+    "minutos": 2,
+    "toques_por_minuto": 469
+   },
+   "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
+   "quando": "2026-12-19T17:17:56Z"
+  },
+  {
    "id": "QIYn2IeQCjQ",
    "url": "https://youtu.be/QIYn2IeQCjQ",
    "slug": "ceifalume-gameplay",

@@ -588,6 +588,13 @@
    "titulo": "A newsletter do Ceifalume avisa só quando muda a versão",
    "capa": "media/gameplay/ceifalume-capa.png",
    "sha256": "ea7ea90eea33a6f9"
+  },
+  {
+   "id": "bfyMGb2rxTo",
+   "quando": "2026-12-19T17:18:00Z",
+   "titulo": "Os avisos de versão do Ceifalume ficam no Telegram",
+   "capa": "media/gameplay/ceifalume-capa.png",
+   "sha256": "f23572ebfb1e1db9"
   }
  ]
 }
