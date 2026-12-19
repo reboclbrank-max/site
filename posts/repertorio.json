@@ -3077,6 +3077,44 @@
    "hashtags": 0,
    "nota": 0.769,
    "texto": "Testador da Prancheta: avalie legibilidade nas fontes 16, 18 e 20 e o comportamento dos modos no Android/navegador. Chama se quiser entrar."
+  },
+  {
+   "quando": "2026-12-19T12:03:59Z",
+   "canal": "site",
+   "angulo": "pergunta_que_ensina",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-8h",
+    "ceifalume-chuva",
+    "ceifalume-tutorial",
+    "ceifalume-save",
+    "ceifalume-culturas",
+    "ceifalume-melhorias",
+    "medido-bicos",
+    "medido-moedas",
+    "medido-plantadas",
+    "medido-tutorial",
+    "medido-itch-downloads-2026-12-12",
+    "medido-itch-visitas-2026-12-12",
+    "medido-itch-downloads-2026-12-13",
+    "medido-itch-visitas-2026-12-13",
+    "medido-itch-downloads-2026-12-14",
+    "medido-itch-visitas-2026-12-14",
+    "medido-itch-downloads-2026-12-15",
+    "medido-itch-visitas-2026-12-15",
+    "medido-itch-downloads-2026-12-16",
+    "medido-itch-visitas-2026-12-16",
+    "medido-itch-downloads-2026-12-17",
+    "medido-itch-visitas-2026-12-17"
+   ],
+   "abertura": "sabia que",
+   "tipo_abertura": "pergunta",
+   "esqueleto": [
+    "pergunta"
+   ],
+   "hashtags": 0,
+   "nota": 0.769,
+   "texto": "Sabia que 243 pessoas visitaram a página do Ceifalume no itch hoje enquanto sua fazenda cresce sozinha?"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3306,31 +3344,57 @@
   "medido-bluesky-seguidores-2026-12-14",
   "medido-youtube-inscritos-2026-12-14",
   "medido-youtube-shorts-2026-12-14",
-  "medido-views-iy37ewobg7u-2026-12-14"
+  "medido-views-iy37ewobg7u-2026-12-14",
+  "medido-itch-downloads-2026-12-12",
+  "medido-itch-visitas-2026-12-12",
+  "medido-itch-downloads-2026-12-13",
+  "medido-itch-visitas-2026-12-13",
+  "medido-itch-downloads-2026-12-14",
+  "medido-itch-visitas-2026-12-14",
+  "medido-itch-downloads-2026-12-15",
+  "medido-itch-visitas-2026-12-15",
+  "medido-itch-downloads-2026-12-16",
+  "medido-itch-visitas-2026-12-16",
+  "medido-itch-downloads-2026-12-17",
+  "medido-itch-visitas-2026-12-17"
  ],
  "ultimo": {
-  "quando": "2026-12-18T18:41:05Z",
+  "quando": "2026-12-19T12:03:59Z",
   "canal": "site",
-  "angulo": "convite_a_testar",
-  "assunto": "prancheta",
+  "angulo": "pergunta_que_ensina",
+  "assunto": "ceifalume",
   "fatos": [
-   "prancheta-trocas",
-   "prancheta-narracao",
-   "prancheta-divisoes",
-   "prancheta-mercado",
-   "prancheta-offline",
-   "prancheta-acessibilidade",
-   "prancheta-guia"
+   "ceifalume-8h",
+   "ceifalume-chuva",
+   "ceifalume-tutorial",
+   "ceifalume-save",
+   "ceifalume-culturas",
+   "ceifalume-melhorias",
+   "medido-bicos",
+   "medido-moedas",
+   "medido-plantadas",
+   "medido-tutorial",
+   "medido-itch-downloads-2026-12-12",
+   "medido-itch-visitas-2026-12-12",
+   "medido-itch-downloads-2026-12-13",
+   "medido-itch-visitas-2026-12-13",
+   "medido-itch-downloads-2026-12-14",
+   "medido-itch-visitas-2026-12-14",
+   "medido-itch-downloads-2026-12-15",
+   "medido-itch-visitas-2026-12-15",
+   "medido-itch-downloads-2026-12-16",
+   "medido-itch-visitas-2026-12-16",
+   "medido-itch-downloads-2026-12-17",
+   "medido-itch-visitas-2026-12-17"
   ],
-  "abertura": "testador da",
-  "tipo_abertura": "rotulo",
+  "abertura": "sabia que",
+  "tipo_abertura": "pergunta",
   "esqueleto": [
-   "rotulo",
-   "frase"
+   "pergunta"
   ],
   "hashtags": 0,
   "nota": 0.769,
-  "texto": "Testador da Prancheta: avalie legibilidade nas fontes 16, 18 e 20 e o comportamento dos modos no Android/navegador. Chama se quiser entrar."
+  "texto": "Sabia que 243 pessoas visitaram a página do Ceifalume no itch hoje enquanto sua fazenda cresce sozinha?"
  },
  "publicacoes": [
   {
@@ -4584,6 +4648,17 @@
    "fatos": [],
    "texto": "Testador da Prancheta: avalie legibilidade nas fontes 16, 18 e 20 e o comportamento dos modos no Android/navegador. Chama se quiser entrar.",
    "titulo": "Testador da Prancheta: avalie legibilidade nas fontes 16, 18 e 20 e o comportamento dos ",
+   "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-19T12:03:59Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Sabia que 243 pessoas visitaram a página do Ceifalume no itch hoje enquanto sua fazenda cresce sozinha?",
+   "titulo": "Sabia que 243 pessoas visitaram a página do Ceifalume no itch hoje enquanto sua fazenda ",
    "nota": 0.769,
    "tipo": "publicacao"
   }
