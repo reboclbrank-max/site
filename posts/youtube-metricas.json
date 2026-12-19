@@ -1,7 +1,15 @@
 {
- "medido_em": "2026-12-19T15:10:23Z",
+ "medido_em": "2026-12-19T19:16:19Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
+  {
+   "id": "bfyMGb2rxTo",
+   "titulo": "Os avisos de versão do Ceifalume ficam no Telegram",
+   "publicado_em": "2026-12-19T17:18:12Z",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "QIYn2IeQCjQ",
    "titulo": "A newsletter do Ceifalume avisa só quando muda a versão",
@@ -340,7 +348,7 @@
   }
  ],
  "totais": {
-  "videos": 42,
+  "videos": 43,
   "views": 124,
   "likes": 0,
   "comentarios": 0
