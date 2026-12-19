@@ -595,6 +595,13 @@
    "titulo": "Os avisos de versão do Ceifalume ficam no Telegram",
    "capa": "media/gameplay/ceifalume-capa.png",
    "sha256": "f23572ebfb1e1db9"
+  },
+  {
+   "id": "1Mdky_G1jUo",
+   "quando": "2026-12-19T22:27:30Z",
+   "titulo": "Os devlogs do Ceifalume ficam abertos no itch.io",
+   "capa": "media/gameplay/ceifalume-capa.png",
+   "sha256": "45c5b57c8aea8df2"
   }
  ]
 }

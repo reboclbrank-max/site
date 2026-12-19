@@ -1,6 +1,25 @@
 {
  "publicados": [
   {
+   "id": "1Mdky_G1jUo",
+   "url": "https://youtu.be/1Mdky_G1jUo",
+   "slug": "ceifalume-gameplay",
+   "titulo": "Os devlogs do Ceifalume ficam abertos no itch.io",
+   "descricao": "O desenvolvimento do Ceifalume tem devlogs públicos no itch.io, com comentários de quem acompanha. O feedback fica visível na própria página do jogo.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.",
+   "descricao_completa": false,
+   "angulo": "novo-devlog",
+   "fato": "oficio-devlog",
+   "numeros": {
+    "plantadas": 14,
+    "colhidas": 4,
+    "toques": 1347,
+    "minutos": 2,
+    "toques_por_minuto": 674
+   },
+   "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
+   "quando": "2026-12-19T22:27:27Z"
+  },
+  {
    "id": "bfyMGb2rxTo",
    "url": "https://youtu.be/bfyMGb2rxTo",
    "slug": "ceifalume-gameplay",
