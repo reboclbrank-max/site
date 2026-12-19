@@ -1,5 +1,5 @@
 {
- "medido_em": "2026-12-19T00:52:29Z",
+ "medido_em": "2026-12-19T09:37:20Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
   {
@@ -46,7 +46,7 @@
    "id": "XT7SfGRj0Kg",
    "titulo": "APK do CEIFALUME tem79 MB e instala fora da Play Store",
    "publicado_em": "2026-12-09T18:22:13Z",
-   "views": 11,
+   "views": 13,
    "likes": 0,
    "comentarios": 0
   },
@@ -341,7 +341,7 @@
  ],
  "totais": {
   "videos": 42,
-  "views": 121,
+  "views": 123,
   "likes": 0,
   "comentarios": 0
  }
