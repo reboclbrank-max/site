@@ -7530,6 +7530,27 @@
     "passos_confirmados": 17
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-19T17:17:43Z",
+   "estrategia": "trigo",
+   "assinatura": "c54cbe9be663",
+   "resumo": {
+    "estrategia": "trigo",
+    "plantadas": 12,
+    "colhidas": 12,
+    "bicos": 938,
+    "sementes": [],
+    "melhorias": [
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 271,
+      "t": 102
+     }
+    ],
+    "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.000"
+   }
   }
  ]
 }

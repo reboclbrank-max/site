@@ -2,19 +2,19 @@
  "pacotes": [
   {
    "id": "ceifalume-gameplay",
-   "angulo": "novo-newsletter",
-   "fato": "casa-newsletter",
+   "angulo": "novo-telegram",
+   "fato": "casa-telegram",
    "numeros": {
-    "plantadas": 13,
-    "colhidas": 8,
-    "toques": 1335,
+    "plantadas": 12,
+    "colhidas": 12,
+    "toques": 938,
     "minutos": 2,
-    "toques_por_minuto": 668
+    "toques_por_minuto": 469
    },
    "slug": "ceifalume",
    "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
    "arquivo_existe": true,
-   "bytes": 4300951,
+   "bytes": 3434932,
    "capa": "media/gameplay/ceifalume-capa.png",
    "capa_existe": true,
    "dimensoes": [
@@ -22,8 +22,8 @@
     720
    ],
    "formato": "vídeo normal (16:9)",
-   "titulo": "A newsletter do Ceifalume avisa só quando muda a versão",
-   "descricao": "A lista de e-mails da casa só manda mensagem quando uma versão nova do Ceifalume é publicada. Não há boletim semanal nem aviso de rotina.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\n#ceifalume #canal",
+   "titulo": "Os avisos de versão do Ceifalume ficam no Telegram",
+   "descricao": "O canal t.me/ceifalume é o lugar onde os avisos de versão do jogo são publicados. Quem prefere Telegram acompanha por ali sem depender de e-mail.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\n#ceifalume #canal",
    "tags": [
     "ceifalume",
     "jogo de fazenda",
@@ -2509,27 +2509,31 @@
     },
     {
      "angulo": "novo-tutorial",
-     "motivo": "mesmo ângulo do último vídeo publicado (novo-tutorial) — o ângulo roda"
+     "motivo": "título já publicado neste canal: Os três primeiros dias do Ceifalume são o tutorial"
+    },
+    {
+     "angulo": "novo-newsletter",
+     "motivo": "mesmo ângulo do último vídeo publicado (novo-newsletter) — o ângulo roda"
     },
     {
      "angulo": "passo_a_passo",
-     "motivo": "título quase igual a um já publicado (0.98)"
+     "motivo": "título quase igual a um já publicado (0.96)"
     },
     {
      "angulo": "medida_por_minuto",
-     "motivo": "título já publicado neste canal: A conta por minuto em CEIFALUME: 8 colheitas em 2 min"
+     "motivo": "título quase igual a um já publicado (0.97)"
     },
     {
      "angulo": "semente_do_dia",
-     "motivo": "título quase igual a um já publicado (0.95)"
+     "motivo": "título quase igual a um já publicado (0.94)"
     },
     {
      "angulo": "ficha_da_partida",
-     "motivo": "título quase igual a um já publicado (0.92)"
+     "motivo": "título quase igual a um já publicado (0.96)"
     },
     {
      "angulo": "numeros",
-     "motivo": "título quase igual a um já publicado (0.97)"
+     "motivo": "texto repetido: 0.69 de semelhança com \"6 colheitas em 2 min de CEIFALUME 0.1\""
     },
     {
      "angulo": "pergunta",
@@ -2537,11 +2541,11 @@
     },
     {
      "angulo": "rotulo",
-     "motivo": "título quase igual a um já publicado (0.94)"
+     "motivo": "título quase igual a um já publicado (0.95)"
     },
     {
      "angulo": "convite",
-     "motivo": "título já publicado neste canal: Plante à luz da lanterna: 13 mudas em 2 min de CEIFALUME"
+     "motivo": "título quase igual a um já publicado (0.98)"
     },
     {
      "angulo": "bastidor",
@@ -2549,7 +2553,7 @@
     },
     {
      "angulo": "moedas",
-     "motivo": "título quase igual a um já publicado (0.95)"
+     "motivo": "título quase igual a um já publicado (0.93)"
     },
     {
      "angulo": "cultivo",
@@ -2568,7 +2572,7 @@
      "motivo": "fato ausente no relatório desta partida: _anterior"
     }
    ],
-   "angulos_aprovados": 4,
+   "angulos_aprovados": 3,
    "angulos_candidatos": 636
   },
   {
