@@ -1,12 +1,12 @@
 {
- "medido_em": "2026-12-19T09:37:20Z",
+ "medido_em": "2026-12-19T15:10:23Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
   {
    "id": "QIYn2IeQCjQ",
    "titulo": "A newsletter do Ceifalume avisa só quando muda a versão",
    "publicado_em": "2026-12-18T23:00:26Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comentarios": 0
   },
@@ -341,7 +341,7 @@
  ],
  "totais": {
   "videos": 42,
-  "views": 123,
+  "views": 124,
   "likes": 0,
   "comentarios": 0
  }
