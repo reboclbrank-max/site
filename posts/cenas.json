@@ -7780,6 +7780,96 @@
     ],
     "verde_final": "A:0.056 B:0.051 C:0.036 D:0.000 E:0.043"
    }
+  },
+  {
+   "quando": "2026-12-19T22:38:00Z",
+   "estrategia": "posse_normal",
+   "assinatura": "84eda86b6058",
+   "resumo": {
+    "jogo": "prancheta",
+    "estrategia": "posse_normal",
+    "passos": [
+     [
+      "toque em 500,87",
+      13.0
+     ],
+     [
+      "toque em 500,179",
+      17.0
+     ],
+     [
+      "toque em 500,232",
+      20.0
+     ],
+     [
+      "toque em 500,612",
+      23.0
+     ],
+     [
+      "toque em 500,259",
+      27.0
+     ],
+     [
+      "toque em 500,289",
+      31.0
+     ],
+     [
+      "toque em 636,573",
+      34.0
+     ],
+     [
+      "toque em 640,360",
+      37.0
+     ],
+     [
+      "toque em 110,608",
+      40.0
+     ],
+     [
+      "toque em 636,573",
+      44.0
+     ],
+     [
+      "toque em 640,360",
+      47.0
+     ],
+     [
+      "toque em 640,360",
+      50.0
+     ],
+     [
+      "toque em 110,608",
+      53.0
+     ],
+     [
+      "toque em 636,573",
+      56.0
+     ],
+     [
+      "toque em 640,360",
+      60.0
+     ],
+     [
+      "toque em 640,360",
+      63.0
+     ],
+     [
+      "toque em 110,608",
+      66.0
+     ],
+     [
+      "toque em 636,573",
+      69.0
+     ],
+     [
+      "toque em 640,360",
+      73.0
+     ]
+    ],
+    "toques_partida": 12,
+    "passos_confirmados": 16
+   },
+   "jogo": "prancheta"
   }
  ]
 }
