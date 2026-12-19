@@ -1,7 +1,15 @@
 {
- "medido_em": "2026-12-18T20:00:12Z",
+ "medido_em": "2026-12-19T00:52:29Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
+  {
+   "id": "QIYn2IeQCjQ",
+   "titulo": "A newsletter do Ceifalume avisa só quando muda a versão",
+   "publicado_em": "2026-12-18T23:00:26Z",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "sfErD4py1L8",
    "titulo": "Os três primeiros dias do Ceifalume são o tutorial",
@@ -332,7 +340,7 @@
   }
  ],
  "totais": {
-  "videos": 41,
+  "videos": 42,
   "views": 121,
   "likes": 0,
   "comentarios": 0
