@@ -5,15 +5,8 @@
  "ultima_medicao": "2026-12-20T18:20:24Z",
  "ultima_pesquisa": "2026-12-20T06:00:17Z",
  "ultima_aprendizagem": "2026-12-20T07:00:16Z",
- "pulsos": 1927,
+ "pulsos": 1928,
  "historico": [
-  {
-   "quando": "2026-12-20T06:00:17Z",
-   "acao": "pesquisar",
-   "motivo": "fila: [pesquisar-20261218T060016Z] decisão do relógio",
-   "codigo": 0,
-   "saida": "fila: 1 de 1 tarefa(s) feita(s) neste pulso"
-  },
   {
    "quando": "2026-12-20T06:20:12Z",
    "acao": "medir",
@@ -282,6 +275,13 @@
   },
   {
    "quando": "2026-12-20T22:40:20Z",
+   "acao": "dormir",
+   "motivo": "teto diario atingido (5 de 5)",
+   "codigo": 0,
+   "saida": "nada a fazer (dormir)"
+  },
+  {
+   "quando": "2026-12-20T23:00:18Z",
    "acao": "dormir",
    "motivo": "teto diario atingido (5 de 5)",
    "codigo": 0,
