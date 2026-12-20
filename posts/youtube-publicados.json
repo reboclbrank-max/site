@@ -1,6 +1,25 @@
 {
  "publicados": [
   {
+   "id": "qqy_qGxXvSE",
+   "url": "https://youtu.be/qqy_qGxXvSE",
+   "slug": "ceifalume-gameplay",
+   "titulo": "Onde jogar CEIFALUME sem instalar loja",
+   "descricao": "O APK Android tem 79 MB, instala fora da Play Store e não pede conta.\n\nA partida do vídeo saiu do build web: 8 colheitas em 2 minutos de tela.\n\nNada de cadastro, compra ou espera para abrir o jogo.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.",
+   "descricao_completa": false,
+   "angulo": "onde_jogar:ceifalume-apk",
+   "fato": "ceifalume-apk",
+   "numeros": {
+    "plantadas": 9,
+    "colhidas": 8,
+    "toques": 1225,
+    "minutos": 2,
+    "toques_por_minuto": 612
+   },
+   "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
+   "quando": "2026-12-20T22:40:37Z"
+  },
+  {
    "id": "UC58_VsFzno",
    "url": "https://youtu.be/UC58_VsFzno",
    "slug": "ceifalume-gameplay",

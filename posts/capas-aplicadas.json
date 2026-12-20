@@ -609,6 +609,13 @@
    "titulo": "Só existe uma página com os links oficiais da casa",
    "capa": "media/gameplay/ceifalume-capa.png",
    "sha256": "ea7b715f432c976a"
+  },
+  {
+   "id": "qqy_qGxXvSE",
+   "quando": "2026-12-20T22:40:40Z",
+   "titulo": "Onde jogar CEIFALUME sem instalar loja",
+   "capa": "media/gameplay/ceifalume-capa.png",
+   "sha256": "2f27ad16529fdb19"
   }
  ]
 }
