@@ -5578,11 +5578,11 @@
    "id": "publicar-20261220T120019Z",
    "tipo": "publicar",
    "prioridade": 60,
-   "estado": "pendente",
+   "estado": "feito",
    "tentativas": 0,
    "criada": "2026-12-20T12:00:19Z",
-   "executada": null,
-   "resultado": null,
+   "executada": "2026-12-20T16:20:13Z",
+   "resultado": "janela: dentro da janela (13h local); ciclos hoje 0/5\nRESUMO: publicacao=RECUSADA (nenhum dos 8 textos passou: motor não devolveu texto utilizável; motor não devolveu texto utilizável; motor não devolveu texto utilizável)\n/home/runner/work/site/site/tools/postador.py:890: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware ",
    "motivo": "decisão do relógio",
    "chave": "publicar-2026122012"
   },
@@ -5609,6 +5609,18 @@
    "resultado": null,
    "motivo": "decisão do relógio",
    "chave": "publicar-2026122014"
+  },
+  {
+   "id": "publicar-20261220T162013Z",
+   "tipo": "publicar",
+   "prioridade": 60,
+   "estado": "pendente",
+   "tentativas": 0,
+   "criada": "2026-12-20T16:20:13Z",
+   "executada": null,
+   "resultado": null,
+   "motivo": "decisão do relógio",
+   "chave": "publicar-2026122016"
   }
  ],
  "recusadas": [
