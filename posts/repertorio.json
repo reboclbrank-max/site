@@ -3115,6 +3115,25 @@
    "hashtags": 0,
    "nota": 0.769,
    "texto": "Sabia que 243 pessoas visitaram a página do Ceifalume no itch hoje enquanto sua fazenda cresce sozinha?"
+  },
+  {
+   "quando": "2026-12-20T20:40:41Z",
+   "canal": "site",
+   "angulo": "marco_com_data",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-versao"
+   ],
+   "abertura": "versao 0.1",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "Versão 0.1 de Ceifalume lançada em 17 de setembro de 2026. Idle noturno para navegador e Android. #ceifalume"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3359,42 +3378,23 @@
   "medido-itch-visitas-2026-12-17"
  ],
  "ultimo": {
-  "quando": "2026-12-19T12:03:59Z",
+  "quando": "2026-12-20T20:40:41Z",
   "canal": "site",
-  "angulo": "pergunta_que_ensina",
+  "angulo": "marco_com_data",
   "assunto": "ceifalume",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias",
-   "medido-bicos",
-   "medido-moedas",
-   "medido-plantadas",
-   "medido-tutorial",
-   "medido-itch-downloads-2026-12-12",
-   "medido-itch-visitas-2026-12-12",
-   "medido-itch-downloads-2026-12-13",
-   "medido-itch-visitas-2026-12-13",
-   "medido-itch-downloads-2026-12-14",
-   "medido-itch-visitas-2026-12-14",
-   "medido-itch-downloads-2026-12-15",
-   "medido-itch-visitas-2026-12-15",
-   "medido-itch-downloads-2026-12-16",
-   "medido-itch-visitas-2026-12-16",
-   "medido-itch-downloads-2026-12-17",
-   "medido-itch-visitas-2026-12-17"
+   "ceifalume-versao"
   ],
-  "abertura": "sabia que",
-  "tipo_abertura": "pergunta",
+  "abertura": "versao 0.1",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "pergunta"
+   "frase",
+   "frase",
+   "frase"
   ],
-  "hashtags": 0,
+  "hashtags": 1,
   "nota": 0.769,
-  "texto": "Sabia que 243 pessoas visitaram a página do Ceifalume no itch hoje enquanto sua fazenda cresce sozinha?"
+  "texto": "Versão 0.1 de Ceifalume lançada em 17 de setembro de 2026. Idle noturno para navegador e Android. #ceifalume"
  },
  "publicacoes": [
   {
@@ -4659,6 +4659,17 @@
    "fatos": [],
    "texto": "Sabia que 243 pessoas visitaram a página do Ceifalume no itch hoje enquanto sua fazenda cresce sozinha?",
    "titulo": "Sabia que 243 pessoas visitaram a página do Ceifalume no itch hoje enquanto sua fazenda ",
+   "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-20T20:40:41Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Versão 0.1 de Ceifalume lançada em 17 de setembro de 2026. Idle noturno para navegador e Android. #ceifalume",
+   "titulo": "Versão 0.1 de Ceifalume lançada em 17 de setembro de 2026.",
    "nota": 0.769,
    "tipo": "publicacao"
   }

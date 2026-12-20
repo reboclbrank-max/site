@@ -691,3 +691,6 @@ Testador da Prancheta: avalie legibilidade nas fontes 16, 18 e 20 e o comportame
 
 ## 19/12/2026 12:04 UTC
 Sabia que 243 pessoas visitaram a página do Ceifalume no itch hoje enquanto sua fazenda cresce sozinha?
+
+## 20/12/2026 20:41 UTC
+Versão 0.1 de Ceifalume lançada em 17 de setembro de 2026. Idle noturno para navegador e Android. #ceifalume
