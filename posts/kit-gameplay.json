@@ -2,19 +2,19 @@
  "pacotes": [
   {
    "id": "ceifalume-gameplay",
-   "angulo": "novo-canais",
-   "fato": "casa-canais",
+   "angulo": "onde_jogar:ceifalume-apk",
+   "fato": "ceifalume-apk",
    "numeros": {
     "plantadas": 9,
-    "colhidas": 12,
-    "toques": 944,
+    "colhidas": 8,
+    "toques": 1225,
     "minutos": 2,
-    "toques_por_minuto": 472
+    "toques_por_minuto": 612
    },
    "slug": "ceifalume",
    "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
    "arquivo_existe": true,
-   "bytes": 4467265,
+   "bytes": 3414940,
    "capa": "media/gameplay/ceifalume-capa.png",
    "capa_existe": true,
    "dimensoes": [
@@ -22,8 +22,8 @@
     720
    ],
    "formato": "vídeo normal (16:9)",
-   "titulo": "Só existe uma página com os links oficiais da casa",
-   "descricao": "A casa mantém uma página única reunindo todos os canais oficiais. É ali que os endereços válidos estão listados; qualquer outro link circulando não é oficial.\n\nFonte: canais.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\n#ceifalume #canal",
+   "titulo": "Onde jogar CEIFALUME sem instalar loja",
+   "descricao": "O APK Android tem 79 MB, instala fora da Play Store e não pede conta.\n\nA partida do vídeo saiu do build web: 8 colheitas em 2 minutos de tela.\n\nNada de cadastro, compra ou espera para abrir o jogo.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\n#jogobrasileiro",
    "tags": [
     "ceifalume",
     "jogo de fazenda",
@@ -45,7 +45,7 @@
     },
     {
      "angulo": "onde_jogar:ceifalume-8h",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.85 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:ceifalume-8h",
@@ -93,7 +93,7 @@
     },
     {
      "angulo": "onde_jogar:ceifalume-chuva",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.64 de semelhança com \"Bastidor de CEIFALUME: o que está por trás da partida\""
     },
     {
      "angulo": "quanto_rende:ceifalume-chuva",
@@ -141,7 +141,7 @@
     },
     {
      "angulo": "onde_jogar:ceifalume-tutorial",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.62 de semelhança com \"O que muda em CEIFALUME depois de 2 minutos\""
     },
     {
      "angulo": "quanto_rende:ceifalume-tutorial",
@@ -186,10 +186,6 @@
     {
      "angulo": "como_funciona:ceifalume-apk",
      "motivo": "texto repetido: 0.65 de semelhança com \"Como funciona: a chuva rega de graça: não custa água nem moe\""
-    },
-    {
-     "angulo": "onde_jogar:ceifalume-apk",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:ceifalume-apk",
@@ -237,7 +233,7 @@
     },
     {
      "angulo": "onde_jogar:ceifalume-anuncio",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.67 de semelhança com \"O anúncio do CEIFALUME só aparece se você pedir\""
     },
     {
      "angulo": "quanto_rende:ceifalume-anuncio",
@@ -285,7 +281,7 @@
     },
     {
      "angulo": "onde_jogar:ceifalume-save",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.65 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:ceifalume-save",
@@ -332,10 +328,6 @@
      "motivo": "título já publicado neste canal: Como funciona: são seis culturas no celeiro: abóbora, flor de lume"
     },
     {
-     "angulo": "onde_jogar:ceifalume-culturas",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
-    },
-    {
      "angulo": "quanto_rende:ceifalume-culturas",
      "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
     },
@@ -378,10 +370,6 @@
     {
      "angulo": "como_funciona:ceifalume-melhorias",
      "motivo": "texto repetido: 0.65 de semelhança com \"Como funciona: são seis culturas no celeiro: abóbora, flor d\""
-    },
-    {
-     "angulo": "onde_jogar:ceifalume-melhorias",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:ceifalume-melhorias",
@@ -429,7 +417,7 @@
     },
     {
      "angulo": "onde_jogar:ceifalume-versao",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.66 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:ceifalume-versao",
@@ -477,7 +465,7 @@
     },
     {
      "angulo": "onde_jogar:oficio-devlog",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.65 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:oficio-devlog",
@@ -522,10 +510,6 @@
     {
      "angulo": "como_funciona:casa-canais",
      "motivo": "texto repetido: 0.62 de semelhança com \"Como funciona: as plantações crescem e as vendas acontecem\""
-    },
-    {
-     "angulo": "onde_jogar:casa-canais",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:casa-canais",
@@ -573,7 +557,7 @@
     },
     {
      "angulo": "onde_jogar:casa-newsletter",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.63 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:casa-newsletter",
@@ -621,7 +605,7 @@
     },
     {
      "angulo": "onde_jogar:casa-telegram",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.67 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:casa-telegram",
@@ -669,7 +653,7 @@
     },
     {
      "angulo": "onde_jogar:casa-site-gratis",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.66 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:casa-site-gratis",
@@ -717,7 +701,7 @@
     },
     {
      "angulo": "onde_jogar:video-iCE6O3d_WD0",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.64 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-iCE6O3d_WD0",
@@ -762,10 +746,6 @@
     {
      "angulo": "como_funciona:marco-instagram-publicacoes",
      "motivo": "texto repetido: 0.64 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
-    },
-    {
-     "angulo": "onde_jogar:marco-instagram-publicacoes",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:marco-instagram-publicacoes",
@@ -813,7 +793,7 @@
     },
     {
      "angulo": "onde_jogar:video-cfB5ZBdC-NA",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.62 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-cfB5ZBdC-NA",
@@ -860,10 +840,6 @@
      "motivo": "título quase igual a um já publicado (0.88)"
     },
     {
-     "angulo": "onde_jogar:video-_ffmjSMsW0Y",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
-    },
-    {
      "angulo": "quanto_rende:video-_ffmjSMsW0Y",
      "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
     },
@@ -906,10 +882,6 @@
     {
      "angulo": "como_funciona:video-hBvkQhSS-_4",
      "motivo": "texto repetido: 0.73 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
-    },
-    {
-     "angulo": "onde_jogar:video-hBvkQhSS-_4",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:video-hBvkQhSS-_4",
@@ -956,10 +928,6 @@
      "motivo": "texto repetido: 0.66 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
     },
     {
-     "angulo": "onde_jogar:marco-youtube-shorts",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
-    },
-    {
      "angulo": "quanto_rende:marco-youtube-shorts",
      "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
     },
@@ -1002,10 +970,6 @@
     {
      "angulo": "como_funciona:video-a5AVwpewoGE",
      "motivo": "texto repetido: 0.72 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
-    },
-    {
-     "angulo": "onde_jogar:video-a5AVwpewoGE",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:video-a5AVwpewoGE",
@@ -1053,7 +1017,7 @@
     },
     {
      "angulo": "onde_jogar:video-IYi1JfJFgcU",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.63 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-IYi1JfJFgcU",
@@ -1098,10 +1062,6 @@
     {
      "angulo": "como_funciona:video-4dUlp9uODpw",
      "motivo": "texto repetido: 0.74 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
-    },
-    {
-     "angulo": "onde_jogar:video-4dUlp9uODpw",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:video-4dUlp9uODpw",
@@ -1149,7 +1109,7 @@
     },
     {
      "angulo": "onde_jogar:video-806i-rPzC9w",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.62 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-806i-rPzC9w",
@@ -1194,10 +1154,6 @@
     {
      "angulo": "como_funciona:video-WewOjNDzEDQ",
      "motivo": "texto repetido: 0.68 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
-    },
-    {
-     "angulo": "onde_jogar:video-WewOjNDzEDQ",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:video-WewOjNDzEDQ",
@@ -1245,7 +1201,7 @@
     },
     {
      "angulo": "onde_jogar:video-3fGB7drCbTc",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.62 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-3fGB7drCbTc",
@@ -1293,7 +1249,7 @@
     },
     {
      "angulo": "onde_jogar:video-85nRhygguhs",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.65 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-85nRhygguhs",
@@ -1341,7 +1297,7 @@
     },
     {
      "angulo": "onde_jogar:video-igf33ZusQs8",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.63 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-igf33ZusQs8",
@@ -1386,10 +1342,6 @@
     {
      "angulo": "como_funciona:video-QPRgb4ny43s",
      "motivo": "título já publicado neste canal: Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é idle farm —"
-    },
-    {
-     "angulo": "onde_jogar:video-QPRgb4ny43s",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:video-QPRgb4ny43s",
@@ -1437,7 +1389,7 @@
     },
     {
      "angulo": "onde_jogar:video-ihxVpjQoczQ",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.62 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-ihxVpjQoczQ",
@@ -1485,7 +1437,7 @@
     },
     {
      "angulo": "onde_jogar:video-FNzW9c45E3M",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.63 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-FNzW9c45E3M",
@@ -1532,10 +1484,6 @@
      "motivo": "texto repetido: 0.74 de semelhança com \"Como funciona: a chuva rega de graça: não custa água nem moe\""
     },
     {
-     "angulo": "onde_jogar:video-FRCzgqUlMFY",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
-    },
-    {
      "angulo": "quanto_rende:video-FRCzgqUlMFY",
      "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
     },
@@ -1578,10 +1526,6 @@
     {
      "angulo": "como_funciona:video-PRyg0Ncz5U8",
      "motivo": "texto repetido: 0.72 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
-    },
-    {
-     "angulo": "onde_jogar:video-PRyg0Ncz5U8",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:video-PRyg0Ncz5U8",
@@ -1629,7 +1573,7 @@
     },
     {
      "angulo": "onde_jogar:video-HmbEdojjhsU",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.68 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-HmbEdojjhsU",
@@ -1677,7 +1621,7 @@
     },
     {
      "angulo": "onde_jogar:video-L2UIYmofEiE",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.62 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-L2UIYmofEiE",
@@ -1725,7 +1669,7 @@
     },
     {
      "angulo": "onde_jogar:video-03313IcXvEo",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.63 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-03313IcXvEo",
@@ -1772,10 +1716,6 @@
      "motivo": "título quase igual a um já publicado (0.87)"
     },
     {
-     "angulo": "onde_jogar:video-f5kQFOQs0To",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
-    },
-    {
      "angulo": "quanto_rende:video-f5kQFOQs0To",
      "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
     },
@@ -1818,10 +1758,6 @@
     {
      "angulo": "como_funciona:video-GuE7af6dYo8",
      "motivo": "título quase igual a um já publicado (0.87)"
-    },
-    {
-     "angulo": "onde_jogar:video-GuE7af6dYo8",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:video-GuE7af6dYo8",
@@ -1868,10 +1804,6 @@
      "motivo": "título quase igual a um já publicado (0.87)"
     },
     {
-     "angulo": "onde_jogar:video-2qsSknSyeAs",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
-    },
-    {
      "angulo": "quanto_rende:video-2qsSknSyeAs",
      "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
     },
@@ -1914,10 +1846,6 @@
     {
      "angulo": "como_funciona:video-NqU3s52x7_Q",
      "motivo": "texto repetido: 0.77 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
-    },
-    {
-     "angulo": "onde_jogar:video-NqU3s52x7_Q",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:video-NqU3s52x7_Q",
@@ -1964,10 +1892,6 @@
      "motivo": "texto repetido: 0.72 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
     },
     {
-     "angulo": "onde_jogar:video-jfA3I8DHE90",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
-    },
-    {
      "angulo": "quanto_rende:video-jfA3I8DHE90",
      "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
     },
@@ -2010,10 +1934,6 @@
     {
      "angulo": "como_funciona:video-knzucwkh-Vk",
      "motivo": "título quase igual a um já publicado (0.89)"
-    },
-    {
-     "angulo": "onde_jogar:video-knzucwkh-Vk",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:video-knzucwkh-Vk",
@@ -2060,10 +1980,6 @@
      "motivo": "texto repetido: 0.72 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
     },
     {
-     "angulo": "onde_jogar:video-DTwau1uBhBs",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
-    },
-    {
      "angulo": "quanto_rende:video-DTwau1uBhBs",
      "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
     },
@@ -2108,10 +2024,6 @@
      "motivo": "texto repetido: 0.73 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
     },
     {
-     "angulo": "onde_jogar:video-kbIZYGerREs",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
-    },
-    {
      "angulo": "quanto_rende:video-kbIZYGerREs",
      "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
     },
@@ -2154,10 +2066,6 @@
     {
      "angulo": "como_funciona:video-RGTANLoClF0",
      "motivo": "texto repetido: 0.72 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
-    },
-    {
-     "angulo": "onde_jogar:video-RGTANLoClF0",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:video-RGTANLoClF0",
@@ -2205,7 +2113,7 @@
     },
     {
      "angulo": "onde_jogar:video-eWFQbKZ141U",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
+     "motivo": "texto repetido: 0.62 de semelhança com \"Onde jogar CEIFALUME sem instalar loja\""
     },
     {
      "angulo": "quanto_rende:video-eWFQbKZ141U",
@@ -2252,10 +2160,6 @@
      "motivo": "texto repetido: 0.73 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
     },
     {
-     "angulo": "onde_jogar:video-FdUxBGe5XFo",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
-    },
-    {
      "angulo": "quanto_rende:video-FdUxBGe5XFo",
      "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
     },
@@ -2298,10 +2202,6 @@
     {
      "angulo": "como_funciona:video-fXaPJ-QDMt8",
      "motivo": "texto repetido: 0.72 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
-    },
-    {
-     "angulo": "onde_jogar:video-fXaPJ-QDMt8",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:video-fXaPJ-QDMt8",
@@ -2348,10 +2248,6 @@
      "motivo": "título quase igual a um já publicado (0.85)"
     },
     {
-     "angulo": "onde_jogar:video-XT7SfGRj0Kg",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
-    },
-    {
      "angulo": "quanto_rende:video-XT7SfGRj0Kg",
      "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
     },
@@ -2396,10 +2292,6 @@
      "motivo": "texto repetido: 0.72 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
     },
     {
-     "angulo": "onde_jogar:video-YNIUyKiPWHs",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
-    },
-    {
      "angulo": "quanto_rende:video-YNIUyKiPWHs",
      "motivo": "título já publicado neste canal: Quanto rende CEIFALUME em 2 minutos"
     },
@@ -2442,10 +2334,6 @@
     {
      "angulo": "como_funciona:video-FPaXQA1XnDk",
      "motivo": "texto repetido: 0.72 de semelhança com \"Como funciona: o canal da casa publicou o vídeo \"CEIFALUME é\""
-    },
-    {
-     "angulo": "onde_jogar:video-FPaXQA1XnDk",
-     "motivo": "título já publicado neste canal: Onde jogar CEIFALUME sem instalar loja"
     },
     {
      "angulo": "quanto_rende:video-FPaXQA1XnDk",
@@ -2521,23 +2409,27 @@
     },
     {
      "angulo": "novo-devlog",
-     "motivo": "mesmo ângulo do último vídeo publicado (novo-devlog) — o ângulo roda"
+     "motivo": "título já publicado neste canal: Os devlogs do Ceifalume ficam abertos no itch.io"
+    },
+    {
+     "angulo": "novo-canais",
+     "motivo": "mesmo ângulo do último vídeo publicado (novo-canais) — o ângulo roda"
     },
     {
      "angulo": "passo_a_passo",
-     "motivo": "título quase igual a um já publicado (0.95)"
+     "motivo": "título quase igual a um já publicado (0.96)"
     },
     {
      "angulo": "medida_por_minuto",
-     "motivo": "título quase igual a um já publicado (0.97)"
+     "motivo": "título já publicado neste canal: A conta por minuto em CEIFALUME: 8 colheitas em 2 min"
     },
     {
      "angulo": "semente_do_dia",
-     "motivo": "título quase igual a um já publicado (0.95)"
+     "motivo": "título quase igual a um já publicado (0.96)"
     },
     {
      "angulo": "ficha_da_partida",
-     "motivo": "título quase igual a um já publicado (0.94)"
+     "motivo": "título quase igual a um já publicado (0.90)"
     },
     {
      "angulo": "numeros",
@@ -2561,11 +2453,11 @@
     },
     {
      "angulo": "moedas",
-     "motivo": "título quase igual a um já publicado (0.95)"
+     "motivo": "título quase igual a um já publicado (0.93)"
     },
     {
      "angulo": "cultivo",
-     "motivo": "título quase igual a um já publicado (0.90)"
+     "motivo": "título quase igual a um já publicado (0.92)"
     },
     {
      "angulo": "tutorial",
@@ -2580,7 +2472,7 @@
      "motivo": "fato ausente no relatório desta partida: _anterior"
     }
    ],
-   "angulos_aprovados": 1,
+   "angulos_aprovados": 28,
    "angulos_candidatos": 636
   },
   {

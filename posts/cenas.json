@@ -7983,6 +7983,27 @@
     ],
     "verde_final": "A:0.038 B:0.035 C:0.036 D:0.000 E:0.010"
    }
+  },
+  {
+   "quando": "2026-12-20T22:40:24Z",
+   "estrategia": "nabo",
+   "assinatura": "13fa5393fe71",
+   "resumo": {
+    "estrategia": "nabo",
+    "plantadas": 9,
+    "colhidas": 8,
+    "bicos": 1225,
+    "sementes": [],
+    "melhorias": [
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 347,
+      "t": 71.7
+     }
+    ],
+    "verde_final": "A:0.038 B:0.035 C:0.036 D:0.000 E:0.044"
+   }
   }
  ]
 }
