@@ -32,11 +32,11 @@
    "partida": 13,
    "delta": 17,
    "por_dia": null,
-   "ritmo_medido": 0.254,
-   "previsao_dias": 79,
-   "prazo_estimado": "2027-03-08",
+   "ritmo_medido": 0.25,
+   "previsao_dias": 80,
+   "prazo_estimado": "2027-03-10",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.254/dia): prazo renovado para a data que o ritmo entrega (2027-03-08)"
+   "motivo": "não fecha no prazo no ritmo medido (0.25/dia): prazo renovado para a data que o ritmo entrega (2027-03-10)"
   },
   {
    "meta": "YouTube: inscritos",
@@ -48,11 +48,11 @@
    "partida": 24,
    "delta": 2,
    "por_dia": null,
-   "ritmo_medido": 0.03,
-   "previsao_dias": 467,
-   "prazo_estimado": "2028-03-30",
+   "ritmo_medido": 0.029,
+   "previsao_dias": 483,
+   "prazo_estimado": "2028-04-16",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.03/dia): prazo renovado para a data que o ritmo entrega (2028-03-30)"
+   "motivo": "não fecha no prazo no ritmo medido (0.029/dia): prazo renovado para a data que o ritmo entrega (2028-04-16)"
   },
   {
    "meta": "YouTube: shorts",
@@ -75,11 +75,11 @@
    "partida": 44,
    "delta": 11,
    "por_dia": null,
-   "ritmo_medido": 0.164,
-   "previsao_dias": 275,
-   "prazo_estimado": "2027-09-20",
+   "ritmo_medido": 0.162,
+   "previsao_dias": 278,
+   "prazo_estimado": "2027-09-24",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.164/dia): prazo renovado para a data que o ritmo entrega (2027-09-20)"
+   "motivo": "não fecha no prazo no ritmo medido (0.162/dia): prazo renovado para a data que o ritmo entrega (2027-09-24)"
   },
   {
    "meta": "itch: seguidores (aposentada)",
@@ -107,9 +107,9 @@
   }
  ],
  "placar_contexto": {
-  "dias_restantes": -37,
+  "dias_restantes": -38,
   "prazo": "2026-11-12",
-  "dias_decorridos": 67,
+  "dias_decorridos": 68,
   "metas_com_leitura": 5,
   "metas_sem_leitura": 2,
   "metas_aposentadas": 1
