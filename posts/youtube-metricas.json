@@ -1,7 +1,15 @@
 {
- "medido_em": "2026-12-20T09:43:19Z",
+ "medido_em": "2026-12-20T19:33:49Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
+  {
+   "id": "UC58_VsFzno",
+   "titulo": "Só existe uma página com os links oficiais da casa",
+   "publicado_em": "2026-12-20T17:41:36Z",
+   "views": 1,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "1Mdky_G1jUo",
    "titulo": "Os devlogs do Ceifalume ficam abertos no itch.io",
@@ -356,8 +364,8 @@
   }
  ],
  "totais": {
-  "videos": 44,
-  "views": 127,
+  "videos": 45,
+  "views": 128,
   "likes": 0,
   "comentarios": 0
  }
