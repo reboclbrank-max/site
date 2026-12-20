@@ -1,20 +1,20 @@
 # Pendências do dono
 
-Medido em 2026-12-19T17:10:55Z (o devlog do itch é público: dá para conferir de fora).
+Medido em 2026-12-20T08:38:03Z (o devlog do itch é público: dá para conferir de fora).
 
 ## Estado da casa
 
-- Vídeos publicados: 44 · último: QIYn2IeQCjQ (A newsletter do Ceifalume avisa só quando muda…)
-- Capas da casa: 84 aplicada(s) · canal com 169 vídeos, 51 com capa da casa, 11 citam jogo da casa no título · nenhum da casa sem capa (medido em 2026-11-07T04:43)
+- Vídeos publicados: 46 · último: 1Mdky_G1jUo (Os devlogs do Ceifalume ficam abertos no itch.io)
+- Capas da casa: 86 aplicada(s) · canal com 169 vídeos, 51 com capa da casa, 11 citam jogo da casa no título · nenhum da casa sem capa (medido em 2026-11-07T04:43)
 - PRANCHETA no itch: build 19604665 (a casa viu em 2026-11-07T05:38) · esse build não sobe por aqui: o dono publica no itch
-- Fila: 4 pendente(s) (pesquisar 2, publicar 2) · a mais velha: pesquisar-20261218T060016Z há 35.2 h · 435 feita(s)
-- Régua de metas: medida há 4.8 h · prazo 2026-11-12 · prazo vencido há 37 dia(s)
-- Pulsos: 1861 · última publicação 2026-12-19T16:20:13Z · última medição 2026-12-19T13:40:22Z
+- Fila: 4 pendente(s) (pesquisar 2, publicar 2) · a mais velha: pesquisar-20261219T060012Z há 26.6 h · 441 feita(s)
+- Régua de metas: medida há 20.3 h · prazo 2026-11-12 · prazo vencido há 37 dia(s)
+- Pulsos: 1893 · última publicação 2026-12-19T20:20:19Z · última medição 2026-12-20T06:20:12Z
 
-- Agenda: o cron pede **105** disparos/dia e o GitHub entregou **64.44/dia** (janela de 7 dia(s), medido em 2026-12-19). Pior entrega: alertas-proativos 14.3% (1.86/dia); publicar-instagram 24.2% (6.29/dia).
-- Corrente: em dia (último pulso 19/12 14:00, há 10 min) · próximo pulso 19/12 14:20
+- Agenda: o cron pede **105** disparos/dia e o GitHub entregou **68.29/dia** (janela de 7 dia(s), medido em 2026-12-20). Pior entrega: alertas-proativos 16.5% (2.14/dia); publicar-instagram 25.8% (6.71/dia).
+- Corrente: em dia (último pulso 20/12 04:40, há 58 min) · próximo pulso 20/12 09:00
 
-- Originalidade: últimos 7 dias: 14 post(s), todos textos diferentes · média 3.73/dia · o último dia com repetição foi 2026-10-25
+- Originalidade: últimos 7 dias: 13 post(s), todos textos diferentes · média 3.73/dia · o último dia com repetição foi 2026-10-25
 
 - Pauta: 13 par(es) assunto+ângulo livre(s) agora · o redator monta pauta: sim · a rotação volta a partir do 20º uso (medido: 40 escolhas seguidas sem ficar sem pauta)
 
@@ -31,7 +31,7 @@ Nada. Nenhuma pendência depende de clique do dono nesta medição.
 
 ## Sem caminho automático (medido, não pedido)
 
-- **publicar o devlog do gameplay no itch** — a página pública de devlog respondeu 429 e não tem o post; o painel do itch responde 403 (Cloudflare) para IP de datacenter e a API oficial não tem endpoint de devlog — medido em 31/10/2026
+- **publicar o devlog do gameplay no itch** — a página pública de devlog respondeu 200 e não tem o post; o painel do itch responde 403 (Cloudflare) para IP de datacenter e a API oficial não tem endpoint de devlog — medido em 31/10/2026
   - sondagem: `docs/sondagens/ITCH-DEVLOG-SEM-CAMINHO-AUTOMATICO.json`
   - chega ao jogador por: blog/ceifalume-gameplay.html (site da casa, sem trava nenhuma)
   - chega ao jogador por: https://youtu.be/GuE7af6dYo8 (YouTube, público)
@@ -46,7 +46,12 @@ Decidido em 2026-11-07. Ficam fora da cobrança diária; o motivo está escrito 
 
 ## Medições
 
-- **publicar o devlog do gameplay no itch**: a página pública de devlog respondeu 429 e não tem o post; o painel do itch responde 403 (Cloudflare) para IP de datacenter e a API oficial não tem endpoint de devlog — medido em 31/10/2026
+- **publicar o devlog do gameplay no itch**: a página pública de devlog respondeu 200 e não tem o post; o painel do itch responde 403 (Cloudflare) para IP de datacenter e a API oficial não tem endpoint de devlog — medido em 31/10/2026
 - **subir o build com o selo do gameplay (modo push + PUBLICAR)**: build 2257110 no ar (versão 2026.10.31-0046, https://rebocl-brank.itch.io/ceifalume) — push run 41151936756 ('✓ enviado'); status run 41152028164 → IGUAL, 0 novos, 0 modificados, 0 apagados, 13 iguais contra o build 2257110; MAS o run 41153867292 (modo uploads) lista só os uploads 19268311 e 19268322, ambos de 16/09, e a página abre 19268311 — cujo index.html NÃO tem o selo do gameplay (modo jogador). | conferência do servido (31/10/2026): index.js/index.pck/index.wasm IGUAIS ao repositório por sha256; index.html diferente (casca do itch).
 - **o jogo no itch entregar o conteúdo do repositório (e o vídeo chegar lá)**: conferência do servido (sha256, arquivo por arquivo): index.html DIFERENTE, index.js IGUAL, index.pck IGUAL, index.wasm IGUAL — o jogo que o jogador recebe é o do repositório; o vídeo chega pelo GIF da descrição, que é servido por nós. o upload que a página abre é o 19268311 (16/09), NÃO o do canal html5; porém o conteúdo do jogo servido (index.js, index.pck, index.wasm) é byte a byte igual ao do repositório — medido em 31/10/2026 por sha256. A casca HTML é a do itch (injeta htmlgame.js e não tem o selo), e o vídeo chega ao visitante pelo GIF da descrição, que é servido por nós e agora leva o selo carimbado.
 - **vídeo de gameplay no YouTube**: registro em posts/youtube-publicados.json
+
+## Posts já no devlog público
+
+- 1 semana de Ceifalume: o que vem na 0.2 (e eu quero sua opinião)
+- 0.1 no ar: a fazenda não dorme
