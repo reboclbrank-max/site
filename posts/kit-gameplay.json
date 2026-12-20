@@ -2,19 +2,19 @@
  "pacotes": [
   {
    "id": "ceifalume-gameplay",
-   "angulo": "novo-devlog",
-   "fato": "oficio-devlog",
+   "angulo": "novo-canais",
+   "fato": "casa-canais",
    "numeros": {
-    "plantadas": 14,
-    "colhidas": 4,
-    "toques": 1347,
+    "plantadas": 9,
+    "colhidas": 12,
+    "toques": 944,
     "minutos": 2,
-    "toques_por_minuto": 674
+    "toques_por_minuto": 472
    },
    "slug": "ceifalume",
    "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
    "arquivo_existe": true,
-   "bytes": 3737487,
+   "bytes": 4467265,
    "capa": "media/gameplay/ceifalume-capa.png",
    "capa_existe": true,
    "dimensoes": [
@@ -22,8 +22,8 @@
     720
    ],
    "formato": "vídeo normal (16:9)",
-   "titulo": "Os devlogs do Ceifalume ficam abertos no itch.io",
-   "descricao": "O desenvolvimento do Ceifalume tem devlogs públicos no itch.io, com comentários de quem acompanha. O feedback fica visível na própria página do jogo.\n\nFonte: jogos/ceifalume/index.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\n#ceifalume #devlog",
+   "titulo": "Só existe uma página com os links oficiais da casa",
+   "descricao": "A casa mantém uma página única reunindo todos os canais oficiais. É ali que os endereços válidos estão listados; qualquer outro link circulando não é oficial.\n\nFonte: canais.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\n#ceifalume #canal",
    "tags": [
     "ceifalume",
     "jogo de fazenda",
@@ -41,7 +41,7 @@
    "recusas_do_redator": [
     {
      "angulo": "como_funciona:ceifalume-8h",
-     "motivo": "título já publicado neste canal: Como funciona: as plantações crescem e as vendas acontecem"
+     "motivo": "texto repetido: 0.85 de semelhança com \"Como funciona: as plantações crescem e as vendas acontecem\""
     },
     {
      "angulo": "onde_jogar:ceifalume-8h",
@@ -2517,15 +2517,19 @@
     },
     {
      "angulo": "novo-telegram",
-     "motivo": "mesmo ângulo do último vídeo publicado (novo-telegram) — o ângulo roda"
+     "motivo": "título já publicado neste canal: Os avisos de versão do Ceifalume ficam no Telegram"
+    },
+    {
+     "angulo": "novo-devlog",
+     "motivo": "mesmo ângulo do último vídeo publicado (novo-devlog) — o ângulo roda"
     },
     {
      "angulo": "passo_a_passo",
-     "motivo": "título quase igual a um já publicado (0.97)"
+     "motivo": "título quase igual a um já publicado (0.95)"
     },
     {
      "angulo": "medida_por_minuto",
-     "motivo": "título quase igual a um já publicado (0.98)"
+     "motivo": "título quase igual a um já publicado (0.97)"
     },
     {
      "angulo": "semente_do_dia",
@@ -2533,7 +2537,7 @@
     },
     {
      "angulo": "ficha_da_partida",
-     "motivo": "título quase igual a um já publicado (0.92)"
+     "motivo": "título quase igual a um já publicado (0.94)"
     },
     {
      "angulo": "numeros",
@@ -2545,11 +2549,11 @@
     },
     {
      "angulo": "rotulo",
-     "motivo": "título quase igual a um já publicado (0.92)"
+     "motivo": "título quase igual a um já publicado (0.94)"
     },
     {
      "angulo": "convite",
-     "motivo": "título quase igual a um já publicado (0.98)"
+     "motivo": "título quase igual a um já publicado (0.97)"
     },
     {
      "angulo": "bastidor",
@@ -2561,7 +2565,7 @@
     },
     {
      "angulo": "cultivo",
-     "motivo": "título já publicado neste canal: 0 células com milho pronto no fim da partida"
+     "motivo": "título quase igual a um já publicado (0.90)"
     },
     {
      "angulo": "tutorial",
@@ -2576,7 +2580,7 @@
      "motivo": "fato ausente no relatório desta partida: _anterior"
     }
    ],
-   "angulos_aprovados": 2,
+   "angulos_aprovados": 1,
    "angulos_candidatos": 636
   },
   {

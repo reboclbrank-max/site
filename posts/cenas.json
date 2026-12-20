@@ -7956,6 +7956,33 @@
     "passos_confirmados": 15
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-20T17:41:01Z",
+   "estrategia": "meia-cela",
+   "assinatura": "b72297255fdf",
+   "resumo": {
+    "estrategia": "meia-cela",
+    "plantadas": 9,
+    "colhidas": 12,
+    "bicos": 944,
+    "sementes": [],
+    "melhorias": [
+     {
+      "id": "lanterna",
+      "nome": "Acender Lanterna",
+      "custo": 270,
+      "t": 72.5
+     },
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 224,
+      "t": 76
+     }
+    ],
+    "verde_final": "A:0.038 B:0.035 C:0.036 D:0.000 E:0.010"
+   }
   }
  ]
 }
