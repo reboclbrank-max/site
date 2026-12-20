@@ -2,6 +2,23 @@
  "_o_que_e": "chamadas de vídeo publicadas nos canais da casa — é isto que impede chamar o mesmo vídeo duas vezes",
  "chamadas": [
   {
+   "quando": "2026-12-20T22:40:18Z",
+   "video_id": "UC58_VsFzno",
+   "canal": "bluesky",
+   "texto": "Vídeo novo no canal: \"Só existe uma página com os links oficiais da casa\". Na partida gravada: 9 mudas, 12 colheitas, em 2 minutos. É o CEIFALUME-GAMEPLAY. #ceifalume-gameplay\nhttps://youtu.be/UC58_VsFzno",
+   "titulo": "Só existe uma página com os links oficiais da casa",
+   "resultado": "recusado",
+   "motivo": "mesma forma de um post recente do canal (abertura rotulo, 4 frases, 1 hashtags): Só existe uma página com os links oficiais da casa",
+   "numeros": {
+    "video": "UC58_VsFzno",
+    "historico_do_canal": 84,
+    "nota_juizo": 0.462,
+    "jogos_citados": [
+     "ceifalume"
+    ]
+   }
+  },
+  {
    "quando": "2026-12-20T17:46:42Z",
    "video_id": "UC58_VsFzno",
    "canal": "bluesky",
