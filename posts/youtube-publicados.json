@@ -1,6 +1,25 @@
 {
  "publicados": [
   {
+   "id": "UC58_VsFzno",
+   "url": "https://youtu.be/UC58_VsFzno",
+   "slug": "ceifalume-gameplay",
+   "titulo": "Só existe uma página com os links oficiais da casa",
+   "descricao": "A casa mantém uma página única reunindo todos os canais oficiais. É ali que os endereços válidos estão listados; qualquer outro link circulando não é oficial.\n\nFonte: canais.html (conferido em 2026-11-06).\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.",
+   "descricao_completa": false,
+   "angulo": "novo-canais",
+   "fato": "casa-canais",
+   "numeros": {
+    "plantadas": 9,
+    "colhidas": 12,
+    "toques": 944,
+    "minutos": 2,
+    "toques_por_minuto": 472
+   },
+   "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
+   "quando": "2026-12-20T17:41:16Z"
+  },
+  {
    "id": "1Mdky_G1jUo",
    "url": "https://youtu.be/1Mdky_G1jUo",
    "slug": "ceifalume-gameplay",
