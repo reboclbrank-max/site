@@ -5506,11 +5506,11 @@
    "id": "publicar-20261219T182016Z",
    "tipo": "publicar",
    "prioridade": 60,
-   "estado": "pendente",
+   "estado": "feito",
    "tentativas": 0,
    "criada": "2026-12-19T18:20:16Z",
-   "executada": null,
-   "resultado": null,
+   "executada": "2026-12-20T12:00:19Z",
+   "resultado": "janela: dentro da janela (09h local); ciclos hoje 0/5\nRESUMO: publicacao=RECUSADA (nenhum dos 8 textos passou: motor não devolveu texto utilizável; motor não devolveu texto utilizável; motor não devolveu texto utilizável)\n/home/runner/work/site/site/tools/postador.py:890: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware ",
    "motivo": "decisão do relógio",
    "chave": "publicar-2026121918"
   },
@@ -5573,6 +5573,18 @@
    "resultado": "decisão: MANTER · diferença dentro do ruído: melhor 01h (1.25) vs mediana 1.25, desvio 0.48\ngravado em posts/aprendizado.json",
    "motivo": "decisão do relógio",
    "chave": "aprender-2026122007"
+  },
+  {
+   "id": "publicar-20261220T120019Z",
+   "tipo": "publicar",
+   "prioridade": 60,
+   "estado": "pendente",
+   "tentativas": 0,
+   "criada": "2026-12-20T12:00:19Z",
+   "executada": null,
+   "resultado": null,
+   "motivo": "decisão do relógio",
+   "chave": "publicar-2026122012"
   }
  ],
  "recusadas": [

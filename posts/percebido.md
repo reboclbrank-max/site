@@ -1,6 +1,6 @@
 # O que precisa ser feito
 
-Gerado em 2026-12-20T11:51:33Z pelo próprio ciclo, olhando o estado medido (não o relógio).
+Gerado em 2026-12-20T12:00:19Z pelo próprio ciclo, olhando o estado medido (não o relógio).
 
 > necessidade sem número não entra; o robô enfileira o que pode fazer e entrega ao dono o que só ele pode decidir.
 
