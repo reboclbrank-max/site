@@ -1,12 +1,20 @@
 {
- "medido_em": "2026-12-20T19:33:49Z",
+ "medido_em": "2026-12-21T00:42:10Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
+  {
+   "id": "qqy_qGxXvSE",
+   "titulo": "Onde jogar CEIFALUME sem instalar loja",
+   "publicado_em": "2026-12-20T22:41:06Z",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "UC58_VsFzno",
    "titulo": "Só existe uma página com os links oficiais da casa",
    "publicado_em": "2026-12-20T17:41:36Z",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comentarios": 0
   },
@@ -364,8 +372,8 @@
   }
  ],
  "totais": {
-  "videos": 45,
-  "views": 128,
+  "videos": 46,
+  "views": 129,
   "likes": 0,
   "comentarios": 0
  }
