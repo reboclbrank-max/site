@@ -8180,6 +8180,22 @@
     "passos_confirmados": 17
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-21T21:16:06Z",
+   "estrategia": "milho",
+   "assinatura": "350cef69307f",
+   "resumo": {
+    "estrategia": "milho",
+    "plantadas": 13,
+    "colhidas": 4,
+    "bicos": 967,
+    "sementes": [
+     "None"
+    ],
+    "melhorias": [],
+    "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.000"
+   }
   }
  ]
 }
