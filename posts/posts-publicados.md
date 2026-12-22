@@ -694,3 +694,6 @@ Sabia que 243 pessoas visitaram a página do Ceifalume no itch hoje enquanto sua
 
 ## 20/12/2026 20:41 UTC
 Versão 0.1 de Ceifalume lançada em 17 de setembro de 2026. Idle noturno para navegador e Android. #ceifalume
+
+## 22/12/2026 12:22 UTC
+Quer ver o making-of direto no editor? Vem pra **Prancheta**. Todos os canais oficiais tão listados na nossa página. #godot

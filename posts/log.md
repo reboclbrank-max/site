@@ -5920,3 +5920,29 @@
 | regua de metas (medicao) | ✅ bsky_seguidores=NAO_CONFIGURADO · ig_seguidores=NAO_OBSERVAVEL · ig_posts=NAO_OBSERVAVEL · itch_downloads=55(api) · itch_visitas=251(api) · youtube_inscritos=26(api) · youtube_shorts=13(api) · itch_seguidores=SEM_API · a |
 
 > Versão 0.1 de Ceifalume lançada em 17 de setembro de 2026. Idle noturno para navegador e Android. #ceifalume
+
+## 22/12/2026 12:22 UTC
+
+| canal | resultado |
+|---|---|
+| cerebro | ✅ redator: passou: janela ok, título próprio, um assunto, forma nova, texto novo · nota 0.77 |
+| pauta do ciclo | ✅ ponte_de_canal · casa |
+| destino editorial | ✅ rota oficial catalogo |
+| tema do ciclo | ✅ ponte_de_canal · casa |
+| ntfy (push do dono) | ✅ push 200 |
+| telegram | ⚪ falta o segredo TELEGRAM_TOKEN + TELEGRAM_CHAT |
+| bluesky | ⚪ falta o segredo BLUESKY_HANDLE + BLUESKY_APPPASS |
+| mastodon | ⚪ falta o segredo MASTODON_URL + MASTODON_TOKEN |
+| reel semanal | ➖ envio direto legado (reel) desativado; usar o workflow central do Instagram |
+| instagram | ➖ envio direto legado (imagem) desativado; usar o workflow central do Instagram |
+| threads | ⚪ falta o segredo THREADS_USER_ID + THREADS_TOKEN |
+| nostr | ⚪ falta o segredo NOSTR_KEY |
+| discord | ⚪ falta o segredo DISCORD_WEBHOOK |
+| cacador de oportunidades | ⚪ configuracao do canal ausente |
+| aula do cerebro | ✅ licao gravada (6 perguntas no ciclo) |
+| descobridor de redes | ✅ pesquisei 12 redes → 5 livre(s): meta.discourse, tilvids-pee |
+| censo mundial | ✅ mundo medido: redes-ativas=52 · redes-mortas=35 |
+| vigia da caixa (auto-recovery) | ✅ cofare sem gmail |
+| regua de metas (medicao) | ✅ bsky_seguidores=NAO_CONFIGURADO · ig_seguidores=NAO_OBSERVAVEL · ig_posts=NAO_OBSERVAVEL · itch_downloads=57(api) · itch_visitas=254(api) · youtube_inscritos=26(api) · youtube_shorts=13(api) · itch_seguidores=SEM_API · a |
+
+> Quer ver o making-of direto no editor? Vem pra **Prancheta**. Todos os canais oficiais tão listados na nossa página. #godot
