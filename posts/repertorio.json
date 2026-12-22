@@ -3178,6 +3178,31 @@
    "hashtags": 1,
    "nota": 0.692,
    "texto": "Não tem instalação: roda direto no navegador ou no APK Android. #prancheta"
+  },
+  {
+   "quando": "2026-12-22T18:41:14Z",
+   "canal": "site",
+   "angulo": "devlog_aberto",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-acessibilidade",
+    "prancheta-guia",
+    "prancheta-som"
+   ],
+   "abertura": "corrigindo o",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 2,
+   "nota": 0.846,
+   "texto": "Corrigindo o áudio: navegador trava som até o 1º toque. Limitação chata, mas é o padrão web hoje. #prancheta #jogobrasileiro"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3424,23 +3449,29 @@
   "video-FPaXQA1XnDk"
  ],
  "ultimo": {
-  "quando": "2026-12-22T16:22:08Z",
+  "quando": "2026-12-22T18:41:14Z",
   "canal": "site",
-  "angulo": "o_que_nao_tem",
+  "angulo": "devlog_aberto",
   "assunto": "prancheta",
   "fatos": [
-   "prancheta-ficticio",
-   "prancheta-offline"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-acessibilidade",
+   "prancheta-guia",
+   "prancheta-som"
   ],
-  "abertura": "nao tem",
+  "abertura": "corrigindo o",
   "tipo_abertura": "rotulo",
   "esqueleto": [
    "rotulo",
+   "frase",
    "frase"
   ],
-  "hashtags": 1,
-  "nota": 0.692,
-  "texto": "Não tem instalação: roda direto no navegador ou no APK Android. #prancheta"
+  "hashtags": 2,
+  "nota": 0.846,
+  "texto": "Corrigindo o áudio: navegador trava som até o 1º toque. Limitação chata, mas é o padrão web hoje. #prancheta #jogobrasileiro"
  },
  "publicacoes": [
   {
@@ -4739,6 +4770,17 @@
    "texto": "Não tem instalação: roda direto no navegador ou no APK Android. #prancheta",
    "titulo": "Não tem instalação: roda direto no navegador ou no APK Android.",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-22T18:41:14Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Corrigindo o áudio: navegador trava som até o 1º toque. Limitação chata, mas é o padrão web hoje. #prancheta #jogobrasileiro",
+   "titulo": "Corrigindo o áudio: navegador trava som até o 1º toque.",
+   "nota": 0.846,
    "tipo": "publicacao"
   }
  ]

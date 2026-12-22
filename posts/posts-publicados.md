@@ -700,3 +700,6 @@ Quer ver o making-of direto no editor? Vem pra **Prancheta**. Todos os canais of
 
 ## 22/12/2026 16:22 UTC
 Não tem instalação: roda direto no navegador ou no APK Android. #prancheta
+
+## 22/12/2026 18:41 UTC
+Corrigindo o áudio: navegador trava som até o 1º toque. Limitação chata, mas é o padrão web hoje. #prancheta #jogobrasileiro
