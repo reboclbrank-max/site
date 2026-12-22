@@ -697,3 +697,6 @@ Versão 0.1 de Ceifalume lançada em 17 de setembro de 2026. Idle noturno para n
 
 ## 22/12/2026 12:22 UTC
 Quer ver o making-of direto no editor? Vem pra **Prancheta**. Todos os canais oficiais tão listados na nossa página. #godot
+
+## 22/12/2026 16:22 UTC
+Não tem instalação: roda direto no navegador ou no APK Android. #prancheta

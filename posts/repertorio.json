@@ -3159,6 +3159,25 @@
    "hashtags": 1,
    "nota": 0.769,
    "texto": "Quer ver o making-of direto no editor? Vem pra **Prancheta**. Todos os canais oficiais tão listados na nossa página. #godot"
+  },
+  {
+   "quando": "2026-12-22T16:22:08Z",
+   "canal": "site",
+   "angulo": "o_que_nao_tem",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-ficticio",
+    "prancheta-offline"
+   ],
+   "abertura": "nao tem",
+   "tipo_abertura": "rotulo",
+   "esqueleto": [
+    "rotulo",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.692,
+   "texto": "Não tem instalação: roda direto no navegador ou no APK Android. #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3405,29 +3424,23 @@
   "video-FPaXQA1XnDk"
  ],
  "ultimo": {
-  "quando": "2026-12-22T12:21:51Z",
+  "quando": "2026-12-22T16:22:08Z",
   "canal": "site",
-  "angulo": "ponte_de_canal",
-  "assunto": "casa",
+  "angulo": "o_que_nao_tem",
+  "assunto": "prancheta",
   "fatos": [
-   "casa-canais",
-   "casa-newsletter",
-   "casa-telegram",
-   "prancheta-trailer",
-   "video-YNIUyKiPWHs",
-   "video-FPaXQA1XnDk"
+   "prancheta-ficticio",
+   "prancheta-offline"
   ],
-  "abertura": "quer ver",
-  "tipo_abertura": "frase",
+  "abertura": "nao tem",
+  "tipo_abertura": "rotulo",
   "esqueleto": [
-   "pergunta",
-   "frase",
-   "frase",
+   "rotulo",
    "frase"
   ],
   "hashtags": 1,
-  "nota": 0.769,
-  "texto": "Quer ver o making-of direto no editor? Vem pra **Prancheta**. Todos os canais oficiais tão listados na nossa página. #godot"
+  "nota": 0.692,
+  "texto": "Não tem instalação: roda direto no navegador ou no APK Android. #prancheta"
  },
  "publicacoes": [
   {
@@ -4715,6 +4728,17 @@
    "texto": "Quer ver o making-of direto no editor? Vem pra **Prancheta**. Todos os canais oficiais tão listados na nossa página. #godot",
    "titulo": "Quer ver o making-of direto no editor?",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-22T16:22:08Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Não tem instalação: roda direto no navegador ou no APK Android. #prancheta",
+   "titulo": "Não tem instalação: roda direto no navegador ou no APK Android.",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]
