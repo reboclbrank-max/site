@@ -3203,6 +3203,31 @@
    "hashtags": 2,
    "nota": 0.846,
    "texto": "Corrigindo o áudio: navegador trava som até o 1º toque. Limitação chata, mas é o padrão web hoje. #prancheta #jogobrasileiro"
+  },
+  {
+   "quando": "2026-12-23T12:02:20Z",
+   "canal": "site",
+   "angulo": "dica_de_jogador",
+   "assunto": "casa",
+   "fatos": [
+    "medido-video",
+    "medido-bluesky-seguidores-2026-12-16",
+    "medido-youtube-inscritos-2026-12-16",
+    "medido-youtube-shorts-2026-12-16",
+    "medido-bluesky-seguidores-2026-12-17",
+    "medido-youtube-inscritos-2026-12-17",
+    "medido-youtube-shorts-2026-12-17"
+   ],
+   "abertura": "ceifalume some",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 0,
+   "nota": 0.692,
+   "texto": "Ceifalume some no canal 13? É o Shorts travado. Fecha e abre o app que ele volta pra porta certa."
   }
  ],
  "fatos_de_uma_vez": [
@@ -3446,32 +3471,38 @@
   "medido-itch-downloads-2026-12-17",
   "medido-itch-visitas-2026-12-17",
   "video-YNIUyKiPWHs",
-  "video-FPaXQA1XnDk"
+  "video-FPaXQA1XnDk",
+  "medido-bluesky-seguidores-2026-12-16",
+  "medido-youtube-inscritos-2026-12-16",
+  "medido-youtube-shorts-2026-12-16",
+  "medido-bluesky-seguidores-2026-12-17",
+  "medido-youtube-inscritos-2026-12-17",
+  "medido-youtube-shorts-2026-12-17"
  ],
  "ultimo": {
-  "quando": "2026-12-22T18:41:14Z",
+  "quando": "2026-12-23T12:02:20Z",
   "canal": "site",
-  "angulo": "devlog_aberto",
-  "assunto": "prancheta",
+  "angulo": "dica_de_jogador",
+  "assunto": "casa",
   "fatos": [
-   "prancheta-trocas",
-   "prancheta-narracao",
-   "prancheta-divisoes",
-   "prancheta-mercado",
-   "prancheta-acessibilidade",
-   "prancheta-guia",
-   "prancheta-som"
+   "medido-video",
+   "medido-bluesky-seguidores-2026-12-16",
+   "medido-youtube-inscritos-2026-12-16",
+   "medido-youtube-shorts-2026-12-16",
+   "medido-bluesky-seguidores-2026-12-17",
+   "medido-youtube-inscritos-2026-12-17",
+   "medido-youtube-shorts-2026-12-17"
   ],
-  "abertura": "corrigindo o",
-  "tipo_abertura": "rotulo",
+  "abertura": "ceifalume some",
+  "tipo_abertura": "frase",
   "esqueleto": [
-   "rotulo",
+   "pergunta",
    "frase",
    "frase"
   ],
-  "hashtags": 2,
-  "nota": 0.846,
-  "texto": "Corrigindo o áudio: navegador trava som até o 1º toque. Limitação chata, mas é o padrão web hoje. #prancheta #jogobrasileiro"
+  "hashtags": 0,
+  "nota": 0.692,
+  "texto": "Ceifalume some no canal 13? É o Shorts travado. Fecha e abre o app que ele volta pra porta certa."
  },
  "publicacoes": [
   {
@@ -4781,6 +4812,17 @@
    "texto": "Corrigindo o áudio: navegador trava som até o 1º toque. Limitação chata, mas é o padrão web hoje. #prancheta #jogobrasileiro",
    "titulo": "Corrigindo o áudio: navegador trava som até o 1º toque.",
    "nota": 0.846,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-23T12:02:20Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Ceifalume some no canal 13? É o Shorts travado. Fecha e abre o app que ele volta pra porta certa.",
+   "titulo": "Ceifalume some no canal 13?",
+   "nota": 0.692,
    "tipo": "publicacao"
   }
  ]

@@ -703,3 +703,6 @@ Não tem instalação: roda direto no navegador ou no APK Android. #prancheta
 
 ## 22/12/2026 18:41 UTC
 Corrigindo o áudio: navegador trava som até o 1º toque. Limitação chata, mas é o padrão web hoje. #prancheta #jogobrasileiro
+
+## 23/12/2026 12:02 UTC
+Ceifalume some no canal 13? É o Shorts travado. Fecha e abre o app que ele volta pra porta certa.
