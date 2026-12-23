@@ -8789,6 +8789,41 @@
     "passos_confirmados": 16
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-23T19:15:23Z",
+   "estrategia": "cara",
+   "assinatura": "e164d6ddda78",
+   "resumo": {
+    "estrategia": "cara",
+    "plantadas": 13,
+    "colhidas": 4,
+    "bicos": 1306,
+    "sementes": [
+     "None"
+    ],
+    "melhorias": [
+     {
+      "id": "poco",
+      "nome": "Cavar Poço",
+      "custo": 13,
+      "t": 24.7
+     },
+     {
+      "id": "composteira",
+      "nome": "Composteira",
+      "custo": 30,
+      "t": 77.6
+     },
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 153,
+      "t": 79.3
+     }
+    ],
+    "verde_final": "A:0.056 B:0.051 C:0.052 D:0.073 E:0.043"
+   }
   }
  ]
 }
