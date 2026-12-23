@@ -3253,6 +3253,35 @@
    "hashtags": 1,
    "nota": 0.692,
    "texto": "#prancheta 1. Priorize a formação base e talentos de Copa Nacional para construir um elenco competitivo. 2."
+  },
+  {
+   "quando": "2026-12-23T18:22:32Z",
+   "canal": "site",
+   "angulo": "numero_medido",
+   "assunto": "casa",
+   "fatos": [
+    "medido-video",
+    "medido-bluesky-seguidores-2026-12-16",
+    "medido-youtube-inscritos-2026-12-16",
+    "medido-youtube-shorts-2026-12-16",
+    "medido-bluesky-seguidores-2026-12-17",
+    "medido-youtube-inscritos-2026-12-17",
+    "medido-youtube-shorts-2026-12-17",
+    "medido-bluesky-seguidores-2026-12-23",
+    "medido-views-xt7sfgrj0kg-2026-12-23",
+    "medido-youtube-inscritos-2026-12-23",
+    "medido-youtube-shorts-2026-12-23"
+   ],
+   "abertura": "#corrigindo o",
+   "tipo_abertura": "emoji",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 2,
+   "nota": 0.769,
+   "texto": "#corrigindo o layout, o YouTube subiu para 26 inscritos hoje. Ceifalume mantendo o ritmo com mais um vídeo indie. #gamedevbr"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3502,32 +3531,40 @@
   "medido-youtube-shorts-2026-12-16",
   "medido-bluesky-seguidores-2026-12-17",
   "medido-youtube-inscritos-2026-12-17",
-  "medido-youtube-shorts-2026-12-17"
+  "medido-youtube-shorts-2026-12-17",
+  "medido-bluesky-seguidores-2026-12-23",
+  "medido-views-xt7sfgrj0kg-2026-12-23",
+  "medido-youtube-inscritos-2026-12-23",
+  "medido-youtube-shorts-2026-12-23"
  ],
  "ultimo": {
-  "quando": "2026-12-23T14:22:23Z",
+  "quando": "2026-12-23T18:22:32Z",
   "canal": "site",
-  "angulo": "tres_passos",
-  "assunto": "prancheta",
+  "angulo": "numero_medido",
+  "assunto": "casa",
   "fatos": [
-   "prancheta-trocas",
-   "prancheta-narracao",
-   "prancheta-divisoes",
-   "prancheta-mercado",
-   "prancheta-offline",
-   "prancheta-acessibilidade",
-   "prancheta-guia"
+   "medido-video",
+   "medido-bluesky-seguidores-2026-12-16",
+   "medido-youtube-inscritos-2026-12-16",
+   "medido-youtube-shorts-2026-12-16",
+   "medido-bluesky-seguidores-2026-12-17",
+   "medido-youtube-inscritos-2026-12-17",
+   "medido-youtube-shorts-2026-12-17",
+   "medido-bluesky-seguidores-2026-12-23",
+   "medido-views-xt7sfgrj0kg-2026-12-23",
+   "medido-youtube-inscritos-2026-12-23",
+   "medido-youtube-shorts-2026-12-23"
   ],
-  "abertura": "#prancheta 1.",
+  "abertura": "#corrigindo o",
   "tipo_abertura": "emoji",
   "esqueleto": [
    "frase",
    "frase",
-   "passo"
+   "frase"
   ],
-  "hashtags": 1,
-  "nota": 0.692,
-  "texto": "#prancheta 1. Priorize a formação base e talentos de Copa Nacional para construir um elenco competitivo. 2."
+  "hashtags": 2,
+  "nota": 0.769,
+  "texto": "#corrigindo o layout, o YouTube subiu para 26 inscritos hoje. Ceifalume mantendo o ritmo com mais um vídeo indie. #gamedevbr"
  },
  "publicacoes": [
   {
@@ -4859,6 +4896,17 @@
    "texto": "#prancheta 1. Priorize a formação base e talentos de Copa Nacional para construir um elenco competitivo. 2.",
    "titulo": "#prancheta 1.",
    "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-23T18:22:32Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "#corrigindo o layout, o YouTube subiu para 26 inscritos hoje. Ceifalume mantendo o ritmo com mais um vídeo indie. #gamedevbr",
+   "titulo": "#corrigindo o layout, o YouTube subiu para 26 inscritos hoje.",
+   "nota": 0.769,
    "tipo": "publicacao"
   }
  ]
