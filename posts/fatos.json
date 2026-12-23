@@ -2670,6 +2670,15 @@
    "origem": "posts/youtube-publicados.json",
    "quando": "2026-12-23",
    "usa_uma_vez": true
+  },
+  {
+   "id": "video-nNNQznn2TKw",
+   "assunto": "casa",
+   "classe": "canal",
+   "afirmacao": "o canal da casa publicou o vídeo \"CEIFALUME0.1 saiu em17 de setembro feito no Godot4\"",
+   "origem": "posts/youtube-publicados.json",
+   "quando": "2026-12-23",
+   "usa_uma_vez": true
   }
  ]
 }
