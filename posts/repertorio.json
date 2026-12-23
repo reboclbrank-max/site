@@ -3282,6 +3282,30 @@
    "hashtags": 2,
    "nota": 0.769,
    "texto": "#corrigindo o layout, o YouTube subiu para 26 inscritos hoje. Ceifalume mantendo o ritmo com mais um vídeo indie. #gamedevbr"
+  },
+  {
+   "quando": "2026-12-23T20:42:19Z",
+   "canal": "site",
+   "angulo": "mecanica_por_dentro",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "aproveite as",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "Aproveite as 5 trocas para reestruturar seu time. Coloque seu melhor atacante nos minutos finais e segure a vantagem com frescor. #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3538,33 +3562,28 @@
   "medido-youtube-shorts-2026-12-23"
  ],
  "ultimo": {
-  "quando": "2026-12-23T18:22:32Z",
+  "quando": "2026-12-23T20:42:19Z",
   "canal": "site",
-  "angulo": "numero_medido",
-  "assunto": "casa",
+  "angulo": "mecanica_por_dentro",
+  "assunto": "prancheta",
   "fatos": [
-   "medido-video",
-   "medido-bluesky-seguidores-2026-12-16",
-   "medido-youtube-inscritos-2026-12-16",
-   "medido-youtube-shorts-2026-12-16",
-   "medido-bluesky-seguidores-2026-12-17",
-   "medido-youtube-inscritos-2026-12-17",
-   "medido-youtube-shorts-2026-12-17",
-   "medido-bluesky-seguidores-2026-12-23",
-   "medido-views-xt7sfgrj0kg-2026-12-23",
-   "medido-youtube-inscritos-2026-12-23",
-   "medido-youtube-shorts-2026-12-23"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-acessibilidade",
+   "prancheta-guia"
   ],
-  "abertura": "#corrigindo o",
-  "tipo_abertura": "emoji",
+  "abertura": "aproveite as",
+  "tipo_abertura": "frase",
   "esqueleto": [
    "frase",
    "frase",
    "frase"
   ],
-  "hashtags": 2,
+  "hashtags": 1,
   "nota": 0.769,
-  "texto": "#corrigindo o layout, o YouTube subiu para 26 inscritos hoje. Ceifalume mantendo o ritmo com mais um vídeo indie. #gamedevbr"
+  "texto": "Aproveite as 5 trocas para reestruturar seu time. Coloque seu melhor atacante nos minutos finais e segure a vantagem com frescor. #prancheta"
  },
  "publicacoes": [
   {
@@ -4906,6 +4925,17 @@
    "fatos": [],
    "texto": "#corrigindo o layout, o YouTube subiu para 26 inscritos hoje. Ceifalume mantendo o ritmo com mais um vídeo indie. #gamedevbr",
    "titulo": "#corrigindo o layout, o YouTube subiu para 26 inscritos hoje.",
+   "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-23T20:42:19Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Aproveite as 5 trocas para reestruturar seu time. Coloque seu melhor atacante nos minutos finais e segure a vantagem com frescor. #prancheta",
+   "titulo": "Aproveite as 5 trocas para reestruturar seu time.",
    "nota": 0.769,
    "tipo": "publicacao"
   }
