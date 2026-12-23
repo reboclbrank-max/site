@@ -1,104 +1,99 @@
 {
  "jogo": "prancheta",
- "estrategia": "contra_ataque",
+ "estrategia": "pressao_rapida",
  "endereco": "https://html-classic.itch.zone/html/19604665/index.html?v=1791321920",
  "decisoes": [
   {
-   "t": 13.8,
+   "t": 14.2,
    "motivo": "abrir o menu do jogo",
    "acao": "toque em 500,87"
   },
   {
-   "t": 17.9,
+   "t": 18.8,
    "motivo": "aceitar o convite do clube",
    "acao": "toque em 500,179"
   },
   {
-   "t": 21.2,
+   "t": 22.2,
    "motivo": "aplicar a sugestão do staff",
    "acao": "toque em 500,232"
   },
   {
-   "t": 24.3,
+   "t": 25.5,
    "motivo": "aplicar o microciclo da semana",
    "acao": "toque em 500,612"
   },
   {
-   "t": 27.8,
+   "t": 29.2,
    "motivo": "abrir a prancheta",
    "acao": "toque em 500,259"
   },
   {
-   "t": 32.7,
+   "t": 34.5,
    "motivo": "jogar com o plano recomendado",
    "acao": "toque em 500,289"
   },
   {
-   "t": 35.4,
-   "motivo": "seguir sem mexer (sem instrução)",
-   "acao": "toque em 636,573"
+   "t": 37.4,
+   "motivo": "dar instrução no intervalo (pressionar)",
+   "acao": "toque em 110,608"
   },
   {
-   "t": 38.1,
+   "t": 40.4,
    "motivo": "acelerar a partida",
    "acao": "toque em 700,685"
   },
   {
-   "t": 41.4,
+   "t": 43.9,
    "motivo": "partida em andamento",
    "acao": "toque em 700,685"
   },
   {
-   "t": 44.6,
+   "t": 47.3,
    "motivo": "partida em andamento",
    "acao": "toque em 640,360"
   },
   {
-   "t": 48,
+   "t": 50.9,
    "motivo": "partida em andamento",
    "acao": "toque em 110,608"
   },
   {
-   "t": 51.4,
+   "t": 54.3,
    "motivo": "partida em andamento",
    "acao": "toque em 636,573"
   },
   {
-   "t": 54.7,
+   "t": 57.7,
    "motivo": "partida em andamento",
    "acao": "toque em 700,685"
   },
   {
-   "t": 58,
+   "t": 61.2,
    "motivo": "partida em andamento",
    "acao": "toque em 640,360"
   },
   {
-   "t": 61.3,
+   "t": 64.6,
    "motivo": "partida em andamento",
    "acao": "toque em 110,608"
   },
   {
-   "t": 64.7,
+   "t": 68,
    "motivo": "partida em andamento",
    "acao": "toque em 636,573"
   },
   {
-   "t": 67.9,
+   "t": 71.6,
    "motivo": "partida em andamento",
    "acao": "toque em 700,685"
   },
   {
-   "t": 71.2,
-   "motivo": "partida em andamento",
-   "acao": "toque em 640,360"
-  },
-  {
-   "t": 75.1,
+   "t": 75.7,
    "motivo": "pular para o fim da partida",
    "acao": "toque em 900,705"
   }
  ],
- "passos_confirmados": 16,
- "toques_partida": 10
+ "passos_confirmados": 15,
+ "toques_partida": 9
 }
