@@ -2556,6 +2556,73 @@
    "origem": "posts/youtube-publicados.json",
    "quando": "2026-12-17",
    "usa_uma_vez": true
+  },
+  {
+   "id": "video-qqy_qGxXvSE",
+   "assunto": "casa",
+   "classe": "canal",
+   "afirmacao": "o canal da casa publicou o vídeo \"Onde jogar CEIFALUME sem instalar loja\"",
+   "origem": "posts/youtube-publicados.json",
+   "quando": "2026-12-23",
+   "usa_uma_vez": true
+  },
+  {
+   "id": "medido-bluesky-seguidores-2026-12-23",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "Bluesky — seguidores: 30 hoje, medido pela própria casa em 23/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-23",
+   "validade_dias": 7,
+   "repetivel": false
+  },
+  {
+   "id": "medido-views-xt7sfgrj0kg-2026-12-23",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "o vídeo \"APK do CEIFALUME tem79 MB e instala fora da Play Store\" está com 18 views, medido em 23/12",
+   "origem": "posts/youtube-metricas.json",
+   "quando": "2026-12-23",
+   "validade_dias": 3,
+   "repetivel": false
+  },
+  {
+   "id": "video-UC58_VsFzno",
+   "assunto": "casa",
+   "classe": "canal",
+   "afirmacao": "o canal da casa publicou o vídeo \"Só existe uma página com os links oficiais da casa\"",
+   "origem": "posts/youtube-publicados.json",
+   "quando": "2026-12-23",
+   "usa_uma_vez": true
+  },
+  {
+   "id": "medido-youtube-inscritos-2026-12-23",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "YouTube — inscritos: 26 hoje, medido pela própria casa em 23/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-23",
+   "validade_dias": 7,
+   "repetivel": false
+  },
+  {
+   "id": "video-1Mdky_G1jUo",
+   "assunto": "casa",
+   "classe": "canal",
+   "afirmacao": "o canal da casa publicou o vídeo \"Os devlogs do Ceifalume ficam abertos no itch.io\"",
+   "origem": "posts/youtube-publicados.json",
+   "quando": "2026-12-23",
+   "usa_uma_vez": true
+  },
+  {
+   "id": "medido-youtube-shorts-2026-12-23",
+   "assunto": "casa",
+   "classe": "numero",
+   "afirmacao": "YouTube — shorts: 13 hoje, medido pela própria casa em 23/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-23",
+   "validade_dias": 7,
+   "repetivel": false
   }
  ]
 }
