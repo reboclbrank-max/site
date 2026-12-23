@@ -706,3 +706,6 @@ Corrigindo o áudio: navegador trava som até o 1º toque. Limitação chata, ma
 
 ## 23/12/2026 12:02 UTC
 Ceifalume some no canal 13? É o Shorts travado. Fecha e abre o app que ele volta pra porta certa.
+
+## 23/12/2026 14:23 UTC
+#prancheta 1. Priorize a formação base e talentos de Copa Nacional para construir um elenco competitivo. 2.

@@ -3228,6 +3228,31 @@
    "hashtags": 0,
    "nota": 0.692,
    "texto": "Ceifalume some no canal 13? É o Shorts travado. Fecha e abre o app que ele volta pra porta certa."
+  },
+  {
+   "quando": "2026-12-23T14:22:23Z",
+   "canal": "site",
+   "angulo": "tres_passos",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-offline",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "#prancheta 1.",
+   "tipo_abertura": "emoji",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "passo"
+   ],
+   "hashtags": 1,
+   "nota": 0.692,
+   "texto": "#prancheta 1. Priorize a formação base e talentos de Copa Nacional para construir um elenco competitivo. 2."
   }
  ],
  "fatos_de_uma_vez": [
@@ -3480,29 +3505,29 @@
   "medido-youtube-shorts-2026-12-17"
  ],
  "ultimo": {
-  "quando": "2026-12-23T12:02:20Z",
+  "quando": "2026-12-23T14:22:23Z",
   "canal": "site",
-  "angulo": "dica_de_jogador",
-  "assunto": "casa",
+  "angulo": "tres_passos",
+  "assunto": "prancheta",
   "fatos": [
-   "medido-video",
-   "medido-bluesky-seguidores-2026-12-16",
-   "medido-youtube-inscritos-2026-12-16",
-   "medido-youtube-shorts-2026-12-16",
-   "medido-bluesky-seguidores-2026-12-17",
-   "medido-youtube-inscritos-2026-12-17",
-   "medido-youtube-shorts-2026-12-17"
+   "prancheta-trocas",
+   "prancheta-narracao",
+   "prancheta-divisoes",
+   "prancheta-mercado",
+   "prancheta-offline",
+   "prancheta-acessibilidade",
+   "prancheta-guia"
   ],
-  "abertura": "ceifalume some",
-  "tipo_abertura": "frase",
+  "abertura": "#prancheta 1.",
+  "tipo_abertura": "emoji",
   "esqueleto": [
-   "pergunta",
    "frase",
-   "frase"
+   "frase",
+   "passo"
   ],
-  "hashtags": 0,
+  "hashtags": 1,
   "nota": 0.692,
-  "texto": "Ceifalume some no canal 13? É o Shorts travado. Fecha e abre o app que ele volta pra porta certa."
+  "texto": "#prancheta 1. Priorize a formação base e talentos de Copa Nacional para construir um elenco competitivo. 2."
  },
  "publicacoes": [
   {
@@ -4822,6 +4847,17 @@
    "fatos": [],
    "texto": "Ceifalume some no canal 13? É o Shorts travado. Fecha e abre o app que ele volta pra porta certa.",
    "titulo": "Ceifalume some no canal 13?",
+   "nota": 0.692,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-23T14:22:23Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "#prancheta 1. Priorize a formação base e talentos de Copa Nacional para construir um elenco competitivo. 2.",
+   "titulo": "#prancheta 1.",
    "nota": 0.692,
    "tipo": "publicacao"
   }
