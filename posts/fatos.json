@@ -2623,6 +2623,53 @@
    "quando": "2026-12-23",
    "validade_dias": 7,
    "repetivel": false
+  },
+  {
+   "id": "video-bfyMGb2rxTo",
+   "assunto": "casa",
+   "classe": "canal",
+   "afirmacao": "o canal da casa publicou o vídeo \"Os avisos de versão do Ceifalume ficam no Telegram\"",
+   "origem": "posts/youtube-publicados.json",
+   "quando": "2026-12-23",
+   "usa_uma_vez": true
+  },
+  {
+   "id": "medido-itch-downloads-2026-12-23",
+   "assunto": "ceifalume",
+   "classe": "numero",
+   "afirmacao": "itch — downloads: 57 hoje, medido pela própria casa em 23/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-23",
+   "validade_dias": 7,
+   "repetivel": false
+  },
+  {
+   "id": "video-QIYn2IeQCjQ",
+   "assunto": "casa",
+   "classe": "canal",
+   "afirmacao": "o canal da casa publicou o vídeo \"A newsletter do Ceifalume avisa só quando muda a versão\"",
+   "origem": "posts/youtube-publicados.json",
+   "quando": "2026-12-23",
+   "usa_uma_vez": true
+  },
+  {
+   "id": "medido-itch-visitas-2026-12-23",
+   "assunto": "ceifalume",
+   "classe": "numero",
+   "afirmacao": "itch — visitas: 254 hoje, medido pela própria casa em 23/12",
+   "origem": "posts/placar-metas.json",
+   "quando": "2026-12-23",
+   "validade_dias": 7,
+   "repetivel": false
+  },
+  {
+   "id": "video-sfErD4py1L8",
+   "assunto": "casa",
+   "classe": "canal",
+   "afirmacao": "o canal da casa publicou o vídeo \"Os três primeiros dias do Ceifalume são o tutorial\"",
+   "origem": "posts/youtube-publicados.json",
+   "quando": "2026-12-23",
+   "usa_uma_vez": true
   }
  ]
 }
