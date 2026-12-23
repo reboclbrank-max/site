@@ -8914,6 +8914,33 @@
     "passos_confirmados": 16
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-23T23:51:34Z",
+   "estrategia": "meia-cela",
+   "assinatura": "84d76085f4a5",
+   "resumo": {
+    "estrategia": "meia-cela",
+    "plantadas": 8,
+    "colhidas": 12,
+    "bicos": 944,
+    "sementes": [],
+    "melhorias": [
+     {
+      "id": "composteira",
+      "nome": "Composteira",
+      "custo": 386,
+      "t": 90.2
+     },
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 509,
+      "t": 92.2
+     }
+    ],
+    "verde_final": "A:0.038 B:0.035 C:0.036 D:0.122 E:0.000"
+   }
   }
  ]
 }
