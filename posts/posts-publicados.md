@@ -721,3 +721,6 @@ Qual é a sua estratégia para lidar com as 5 trocas permitidas durante o jogo? 
 
 ## 24/12/2026 14:22 UTC
 🌙 A Ceifalume já tem 6 culturas no celeiro e está na hora de colher a noite. Não tem hora pra jogar, só entrar e garantir sua safra! #ceifalume
+
+## 24/12/2026 16:42 UTC
+E aí, desenvolvedor sozinho(a), o que a #gamedevbr te reserva hoje? A **Prancheta** finalmente liberou a versão 0.1. Que funcionalidade você estreou por primeiro nela?

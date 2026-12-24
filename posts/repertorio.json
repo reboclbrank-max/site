@@ -3355,6 +3355,26 @@
    "hashtags": 1,
    "nota": 0.769,
    "texto": "🌙 A Ceifalume já tem 6 culturas no celeiro e está na hora de colher a noite. Não tem hora pra jogar, só entrar e garantir sua safra! #ceifalume"
+  },
+  {
+   "quando": "2026-12-24T16:42:36Z",
+   "canal": "site",
+   "angulo": "pergunta_que_ensina",
+   "assunto": "oficio",
+   "fatos": [
+    "oficio-versao-prancheta",
+    "oficio-versao-ceifalume"
+   ],
+   "abertura": "e ai,",
+   "tipo_abertura": "pergunta",
+   "esqueleto": [
+    "pergunta",
+    "frase",
+    "pergunta"
+   ],
+   "hashtags": 1,
+   "nota": 0.923,
+   "texto": "E aí, desenvolvedor sozinho(a), o que a #gamedevbr te reserva hoje? A **Prancheta** finalmente liberou a versão 0.1. Que funcionalidade você estreou por primeir"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3611,29 +3631,24 @@
   "medido-youtube-shorts-2026-12-23"
  ],
  "ultimo": {
-  "quando": "2026-12-24T14:22:21Z",
+  "quando": "2026-12-24T16:42:36Z",
   "canal": "site",
-  "angulo": "convite_a_testar",
-  "assunto": "ceifalume",
+  "angulo": "pergunta_que_ensina",
+  "assunto": "oficio",
   "fatos": [
-   "ceifalume-8h",
-   "ceifalume-chuva",
-   "ceifalume-tutorial",
-   "ceifalume-apk",
-   "ceifalume-save",
-   "ceifalume-culturas",
-   "ceifalume-melhorias"
+   "oficio-versao-prancheta",
+   "oficio-versao-ceifalume"
   ],
-  "abertura": "🌙 a",
-  "tipo_abertura": "emoji",
+  "abertura": "e ai,",
+  "tipo_abertura": "pergunta",
   "esqueleto": [
+   "pergunta",
    "frase",
-   "frase",
-   "frase"
+   "pergunta"
   ],
   "hashtags": 1,
-  "nota": 0.769,
-  "texto": "🌙 A Ceifalume já tem 6 culturas no celeiro e está na hora de colher a noite. Não tem hora pra jogar, só entrar e garantir sua safra! #ceifalume"
+  "nota": 0.923,
+  "texto": "E aí, desenvolvedor sozinho(a), o que a #gamedevbr te reserva hoje? A **Prancheta** finalmente liberou a versão 0.1. Que funcionalidade você estreou por primeir"
  },
  "publicacoes": [
   {
@@ -5009,6 +5024,17 @@
    "texto": "🌙 A Ceifalume já tem 6 culturas no celeiro e está na hora de colher a noite. Não tem hora pra jogar, só entrar e garantir sua safra! #ceifalume",
    "titulo": "🌙 A Ceifalume já tem 6 culturas no celeiro e está na hora de colher a noite.",
    "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-24T16:42:36Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "E aí, desenvolvedor sozinho(a), o que a #gamedevbr te reserva hoje? A **Prancheta** finalmente liberou a versão 0.1. Que funcionalidade você estreou por primeiro nela?",
+   "titulo": "E aí, desenvolvedor sozinho(a), o que a #gamedevbr te reserva hoje?",
+   "nota": 0.923,
    "tipo": "publicacao"
   }
  ]
