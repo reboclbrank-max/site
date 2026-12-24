@@ -1,5 +1,5 @@
 {
- "medido_em": "2026-12-24T10:53:44Z",
+ "medido_em": "2026-12-24T20:50:16Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
   {
@@ -30,7 +30,7 @@
    "id": "bfyMGb2rxTo",
    "titulo": "Os avisos de versão do Ceifalume ficam no Telegram",
    "publicado_em": "2026-12-19T17:18:12Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comentarios": 0
   },
@@ -78,7 +78,7 @@
    "id": "XT7SfGRj0Kg",
    "titulo": "APK do CEIFALUME tem79 MB e instala fora da Play Store",
    "publicado_em": "2026-12-09T18:22:13Z",
-   "views": 21,
+   "views": 22,
    "likes": 0,
    "comentarios": 0
   },
@@ -373,7 +373,7 @@
  ],
  "totais": {
   "videos": 46,
-  "views": 141,
+  "views": 143,
   "likes": 0,
   "comentarios": 0
  }
