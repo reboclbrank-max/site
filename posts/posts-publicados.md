@@ -718,3 +718,6 @@ Aproveite as 5 trocas para reestruturar seu time. Coloque seu melhor atacante no
 
 ## 24/12/2026 12:02 UTC
 Qual é a sua estratégia para lidar com as 5 trocas permitidas durante o jogo? #prancheta
+
+## 24/12/2026 14:22 UTC
+🌙 A Ceifalume já tem 6 culturas no celeiro e está na hora de colher a noite. Não tem hora pra jogar, só entrar e garantir sua safra! #ceifalume

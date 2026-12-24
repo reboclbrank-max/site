@@ -3330,6 +3330,31 @@
    "hashtags": 1,
    "nota": 0.769,
    "texto": "Qual é a sua estratégia para lidar com as 5 trocas permitidas durante o jogo? #prancheta"
+  },
+  {
+   "quando": "2026-12-24T14:22:21Z",
+   "canal": "site",
+   "angulo": "convite_a_testar",
+   "assunto": "ceifalume",
+   "fatos": [
+    "ceifalume-8h",
+    "ceifalume-chuva",
+    "ceifalume-tutorial",
+    "ceifalume-apk",
+    "ceifalume-save",
+    "ceifalume-culturas",
+    "ceifalume-melhorias"
+   ],
+   "abertura": "🌙 a",
+   "tipo_abertura": "emoji",
+   "esqueleto": [
+    "frase",
+    "frase",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "🌙 A Ceifalume já tem 6 culturas no celeiro e está na hora de colher a noite. Não tem hora pra jogar, só entrar e garantir sua safra! #ceifalume"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3586,28 +3611,29 @@
   "medido-youtube-shorts-2026-12-23"
  ],
  "ultimo": {
-  "quando": "2026-12-24T12:02:32Z",
+  "quando": "2026-12-24T14:22:21Z",
   "canal": "site",
-  "angulo": "pergunta_ao_publico",
-  "assunto": "prancheta",
+  "angulo": "convite_a_testar",
+  "assunto": "ceifalume",
   "fatos": [
-   "prancheta-trocas",
-   "prancheta-narracao",
-   "prancheta-ficticio",
-   "prancheta-divisoes",
-   "prancheta-mercado",
-   "prancheta-acessibilidade",
-   "prancheta-guia"
+   "ceifalume-8h",
+   "ceifalume-chuva",
+   "ceifalume-tutorial",
+   "ceifalume-apk",
+   "ceifalume-save",
+   "ceifalume-culturas",
+   "ceifalume-melhorias"
   ],
-  "abertura": "qual e",
-  "tipo_abertura": "frase",
+  "abertura": "🌙 a",
+  "tipo_abertura": "emoji",
   "esqueleto": [
-   "pergunta",
+   "frase",
+   "frase",
    "frase"
   ],
   "hashtags": 1,
   "nota": 0.769,
-  "texto": "Qual é a sua estratégia para lidar com as 5 trocas permitidas durante o jogo? #prancheta"
+  "texto": "🌙 A Ceifalume já tem 6 culturas no celeiro e está na hora de colher a noite. Não tem hora pra jogar, só entrar e garantir sua safra! #ceifalume"
  },
  "publicacoes": [
   {
@@ -4971,6 +4997,17 @@
    "fatos": [],
    "texto": "Qual é a sua estratégia para lidar com as 5 trocas permitidas durante o jogo? #prancheta",
    "titulo": "Qual é a sua estratégia para lidar com as 5 trocas permitidas durante o jogo?",
+   "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-24T14:22:21Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "🌙 A Ceifalume já tem 6 culturas no celeiro e está na hora de colher a noite. Não tem hora pra jogar, só entrar e garantir sua safra! #ceifalume",
+   "titulo": "🌙 A Ceifalume já tem 6 culturas no celeiro e está na hora de colher a noite.",
    "nota": 0.769,
    "tipo": "publicacao"
   }
