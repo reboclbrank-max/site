@@ -3306,6 +3306,30 @@
    "hashtags": 1,
    "nota": 0.769,
    "texto": "Aproveite as 5 trocas para reestruturar seu time. Coloque seu melhor atacante nos minutos finais e segure a vantagem com frescor. #prancheta"
+  },
+  {
+   "quando": "2026-12-24T12:02:32Z",
+   "canal": "site",
+   "angulo": "pergunta_ao_publico",
+   "assunto": "prancheta",
+   "fatos": [
+    "prancheta-trocas",
+    "prancheta-narracao",
+    "prancheta-ficticio",
+    "prancheta-divisoes",
+    "prancheta-mercado",
+    "prancheta-acessibilidade",
+    "prancheta-guia"
+   ],
+   "abertura": "qual e",
+   "tipo_abertura": "frase",
+   "esqueleto": [
+    "pergunta",
+    "frase"
+   ],
+   "hashtags": 1,
+   "nota": 0.769,
+   "texto": "Qual é a sua estratégia para lidar com as 5 trocas permitidas durante o jogo? #prancheta"
   }
  ],
  "fatos_de_uma_vez": [
@@ -3562,28 +3586,28 @@
   "medido-youtube-shorts-2026-12-23"
  ],
  "ultimo": {
-  "quando": "2026-12-23T20:42:19Z",
+  "quando": "2026-12-24T12:02:32Z",
   "canal": "site",
-  "angulo": "mecanica_por_dentro",
+  "angulo": "pergunta_ao_publico",
   "assunto": "prancheta",
   "fatos": [
    "prancheta-trocas",
    "prancheta-narracao",
+   "prancheta-ficticio",
    "prancheta-divisoes",
    "prancheta-mercado",
    "prancheta-acessibilidade",
    "prancheta-guia"
   ],
-  "abertura": "aproveite as",
+  "abertura": "qual e",
   "tipo_abertura": "frase",
   "esqueleto": [
-   "frase",
-   "frase",
+   "pergunta",
    "frase"
   ],
   "hashtags": 1,
   "nota": 0.769,
-  "texto": "Aproveite as 5 trocas para reestruturar seu time. Coloque seu melhor atacante nos minutos finais e segure a vantagem com frescor. #prancheta"
+  "texto": "Qual é a sua estratégia para lidar com as 5 trocas permitidas durante o jogo? #prancheta"
  },
  "publicacoes": [
   {
@@ -4936,6 +4960,17 @@
    "fatos": [],
    "texto": "Aproveite as 5 trocas para reestruturar seu time. Coloque seu melhor atacante nos minutos finais e segure a vantagem com frescor. #prancheta",
    "titulo": "Aproveite as 5 trocas para reestruturar seu time.",
+   "nota": 0.769,
+   "tipo": "publicacao"
+  },
+  {
+   "quando": "2026-12-24T12:02:32Z",
+   "canal": "site",
+   "angulo": null,
+   "assunto": null,
+   "fatos": [],
+   "texto": "Qual é a sua estratégia para lidar com as 5 trocas permitidas durante o jogo? #prancheta",
+   "titulo": "Qual é a sua estratégia para lidar com as 5 trocas permitidas durante o jogo?",
    "nota": 0.769,
    "tipo": "publicacao"
   }

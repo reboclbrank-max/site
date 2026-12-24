@@ -715,3 +715,6 @@ Ceifalume some no canal 13? É o Shorts travado. Fecha e abre o app que ele volt
 
 ## 23/12/2026 20:42 UTC
 Aproveite as 5 trocas para reestruturar seu time. Coloque seu melhor atacante nos minutos finais e segure a vantagem com frescor. #prancheta
+
+## 24/12/2026 12:02 UTC
+Qual é a sua estratégia para lidar com as 5 trocas permitidas durante o jogo? #prancheta
