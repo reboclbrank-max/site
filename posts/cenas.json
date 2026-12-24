@@ -9310,6 +9310,41 @@
     "passos_confirmados": 15
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-24T23:42:47Z",
+   "estrategia": "milho",
+   "assinatura": "ab5117f0326c",
+   "resumo": {
+    "estrategia": "milho",
+    "plantadas": 18,
+    "colhidas": 4,
+    "bicos": 1236,
+    "sementes": [
+     "None"
+    ],
+    "melhorias": [
+     {
+      "id": "lanterna",
+      "nome": "Acender Lanterna",
+      "custo": 79,
+      "t": 26.9
+     },
+     {
+      "id": "composteira",
+      "nome": "Composteira",
+      "custo": 39,
+      "t": 79
+     },
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 162,
+      "t": 80.4
+     }
+    ],
+    "verde_final": "A:0.056 B:0.035 C:0.036 D:0.000 E:0.043"
+   }
   }
  ]
 }
