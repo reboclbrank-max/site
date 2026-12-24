@@ -9109,6 +9109,27 @@
     "passos_confirmados": 15
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-24T19:04:32Z",
+   "estrategia": "nabo",
+   "assinatura": "421142bdc3db",
+   "resumo": {
+    "estrategia": "nabo",
+    "plantadas": 11,
+    "colhidas": 7,
+    "bicos": 905,
+    "sementes": [],
+    "melhorias": [
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 108,
+      "t": 34.6
+     }
+    ],
+    "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.010"
+   }
   }
  ]
 }
