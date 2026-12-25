@@ -9427,6 +9427,100 @@
     "passos_confirmados": 15
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-25T16:55:58Z",
+   "estrategia": "contra_ataque",
+   "assinatura": "cd9b8be089b6",
+   "resumo": {
+    "jogo": "prancheta",
+    "estrategia": "contra_ataque",
+    "passos": [
+     [
+      "toque em 500,87",
+      13.0
+     ],
+     [
+      "toque em 500,179",
+      17.0
+     ],
+     [
+      "toque em 500,232",
+      21.0
+     ],
+     [
+      "toque em 500,612",
+      24.0
+     ],
+     [
+      "toque em 500,259",
+      27.0
+     ],
+     [
+      "toque em 500,289",
+      32.0
+     ],
+     [
+      "toque em 636,573",
+      35.0
+     ],
+     [
+      "toque em 700,685",
+      38.0
+     ],
+     [
+      "toque em 700,685",
+      41.0
+     ],
+     [
+      "toque em 640,360",
+      44.0
+     ],
+     [
+      "toque em 110,608",
+      47.0
+     ],
+     [
+      "toque em 636,573",
+      50.0
+     ],
+     [
+      "toque em 700,685",
+      54.0
+     ],
+     [
+      "toque em 640,360",
+      57.0
+     ],
+     [
+      "toque em 110,608",
+      60.0
+     ],
+     [
+      "toque em 636,573",
+      64.0
+     ],
+     [
+      "toque em 700,685",
+      67.0
+     ],
+     [
+      "toque em 640,360",
+      70.0
+     ],
+     [
+      "toque em 110,608",
+      74.0
+     ],
+     [
+      "toque em 900,705",
+      78.0
+     ]
+    ],
+    "toques_partida": 11,
+    "passos_confirmados": 17
+   },
+   "jogo": "prancheta"
   }
  ]
 }
