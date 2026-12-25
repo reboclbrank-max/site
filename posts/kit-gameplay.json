@@ -6,14 +6,14 @@
    "fato": null,
    "numeros": {
     "plantadas": 13,
-    "colhidas": 5,
-    "toques": 1254,
-    "segundos": 136
+    "colhidas": 8,
+    "toques": 1260,
+    "segundos": 137
    },
    "slug": "ceifalume",
    "arquivo": "media/gameplay/ceifalume-gameplay-instrucoes.mp4",
    "arquivo_existe": true,
-   "bytes": 3888810,
+   "bytes": 3348627,
    "capa": "media/gameplay/ceifalume-capa.png",
    "capa_existe": true,
    "dimensoes": [
@@ -21,8 +21,8 @@
     720
    ],
    "formato": "vídeo normal (16:9)",
-   "titulo": "CEIFALUME 0.1: 5 colheitas, 13 mudas plantadas, 1254 toques em 2 min de jogo",
-   "descricao": "CEIFALUME 0.1 — jogo idle de fazenda noturna.\n\nComo funciona: plante, colha e negocie à luz da lanterna.\nO que chama atenção: as plantações crescem por até 8 horas mesmo com o jogo fechado.\nOnde jogar: grátis no navegador ou no Android, sem conta.\nFeito com Godot, feito no Brasil.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nEsta partida: 13 mudas plantadas, 5 colheitas, 1254 toques em 2 minutos de gravação.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\n#jogobrasileiro #godot",
+   "titulo": "CEIFALUME 0.1: 8 colheitas, 13 mudas plantadas, 1260 toques em 2 min de jogo",
+   "descricao": "CEIFALUME 0.1 — jogo idle de fazenda noturna.\n\nComo funciona: plante, colha e negocie à luz da lanterna.\nO que chama atenção: as plantações crescem por até 8 horas mesmo com o jogo fechado.\nOnde jogar: grátis no navegador ou no Android, sem conta.\nFeito com Godot, feito no Brasil.\n\nJogar: https://reboclbrank-max.github.io/site/jogos/ceifalume/\nTodos os canais da casa: https://reboclbrank-max.github.io/site/canais.html\n\nGameplay: gravado automaticamente do próprio jogo rodando no navegador (build web do repositório). A trilha é sintetizada pelo próprio script de produção e as legendas descrevem o que o agente fez na partida.\n\nEsta partida: 13 mudas plantadas, 8 colheitas, 1260 toques em 2 minutos de gravação.\n\nCanal de dev solo: bastidores, versões e o que quebrou no caminho.\n\n#jogobrasileiro #godot",
    "tags": [
     "ceifalume",
     "jogo de fazenda",
@@ -2864,15 +2864,15 @@
     },
     {
      "angulo": "passo_a_passo",
-     "motivo": "título já publicado neste canal: Passo a passo: 13 mudas e 5 colheitas em 2 min de CEIFALUME"
-    },
-    {
-     "angulo": "medida_por_minuto",
      "motivo": "título quase igual a um já publicado (0.98)"
     },
     {
+     "angulo": "medida_por_minuto",
+     "motivo": "título já publicado neste canal: A conta por minuto em CEIFALUME: 8 colheitas em 2 min"
+    },
+    {
      "angulo": "semente_do_dia",
-     "motivo": "título quase igual a um já publicado (0.97)"
+     "motivo": "título quase igual a um já publicado (0.95)"
     },
     {
      "angulo": "ficha_da_partida",
@@ -2888,7 +2888,7 @@
     },
     {
      "angulo": "rotulo",
-     "motivo": "título quase igual a um já publicado (0.92)"
+     "motivo": "título quase igual a um já publicado (0.95)"
     },
     {
      "angulo": "convite",
@@ -2900,11 +2900,11 @@
     },
     {
      "angulo": "moedas",
-     "motivo": "título quase igual a um já publicado (0.95)"
+     "motivo": "título quase igual a um já publicado (0.93)"
     },
     {
      "angulo": "cultivo",
-     "motivo": "título quase igual a um já publicado (0.92)"
+     "motivo": "título quase igual a um já publicado (0.93)"
     },
     {
      "angulo": "tutorial",
