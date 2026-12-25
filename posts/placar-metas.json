@@ -32,11 +32,11 @@
    "partida": 13,
    "delta": 17,
    "por_dia": null,
-   "ritmo_medido": 0.236,
-   "previsao_dias": 85,
-   "prazo_estimado": "2027-03-19",
+   "ritmo_medido": 0.233,
+   "previsao_dias": 86,
+   "prazo_estimado": "2027-03-21",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.236/dia): prazo renovado para a data que o ritmo entrega (2027-03-19)"
+   "motivo": "não fecha no prazo no ritmo medido (0.233/dia): prazo renovado para a data que o ritmo entrega (2027-03-21)"
   },
   {
    "meta": "YouTube: inscritos",
@@ -48,11 +48,11 @@
    "partida": 24,
    "delta": 2,
    "por_dia": null,
-   "ritmo_medido": 0.028,
-   "previsao_dias": 500,
-   "prazo_estimado": "2028-05-07",
+   "ritmo_medido": 0.027,
+   "previsao_dias": 519,
+   "prazo_estimado": "2028-05-27",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.028/dia): prazo renovado para a data que o ritmo entrega (2028-05-07)"
+   "motivo": "não fecha no prazo no ritmo medido (0.027/dia): prazo renovado para a data que o ritmo entrega (2028-05-27)"
   },
   {
    "meta": "YouTube: shorts",
@@ -68,18 +68,18 @@
   {
    "meta": "itch: downloads",
    "alvo": 100,
-   "observado": 57,
-   "falta": 43,
+   "observado": 58,
+   "falta": 42,
    "status": "RENOVADA",
    "fonte": "api.itch.io/profile/games (chave no runner)",
    "partida": 44,
-   "delta": 13,
+   "delta": 14,
    "por_dia": null,
-   "ritmo_medido": 0.181,
-   "previsao_dias": 238,
-   "prazo_estimado": "2027-08-19",
+   "ritmo_medido": 0.192,
+   "previsao_dias": 219,
+   "prazo_estimado": "2027-08-01",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.181/dia): prazo renovado para a data que o ritmo entrega (2027-08-19)"
+   "motivo": "não fecha no prazo no ritmo medido (0.192/dia): prazo renovado para a data que o ritmo entrega (2027-08-01)"
   },
   {
    "meta": "itch: seguidores (aposentada)",
@@ -96,7 +96,7 @@
   {
    "meta": "itch: visitas",
    "alvo": "—",
-   "observado": 255,
+   "observado": 256,
    "falta": null,
    "status": "ACOMPANHADA",
    "fonte": "api.itch.io/profile/games (chave no runner)",
@@ -107,9 +107,9 @@
   }
  ],
  "placar_contexto": {
-  "dias_restantes": -42,
+  "dias_restantes": -43,
   "prazo": "2026-11-12",
-  "dias_decorridos": 72,
+  "dias_decorridos": 73,
   "metas_com_leitura": 5,
   "metas_sem_leitura": 2,
   "metas_aposentadas": 1
