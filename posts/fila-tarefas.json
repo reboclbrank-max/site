@@ -6196,13 +6196,25 @@
    "id": "publicar-20261225T160023Z",
    "tipo": "publicar",
    "prioridade": 60,
-   "estado": "pendente",
+   "estado": "feito",
    "tentativas": 0,
    "criada": "2026-12-25T16:00:23Z",
+   "executada": "2026-12-25T18:20:16Z",
+   "resultado": "janela: dentro da janela (15h local); ciclos hoje 0/5\nRESUMO: publicacao=RECUSADA (nenhum dos 8 textos passou: nota do juízo abaixo do mínimo (0.39 < 0.65); nota do juízo abaixo do mínimo (0.61 < 0.65); nota do juízo abaixo do mínimo (0.39 < 0.65))\n/home/runner/work/site/site/tools/postador.py:890: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future v",
+   "motivo": "decisão do relógio",
+   "chave": "publicar-2026122516"
+  },
+  {
+   "id": "publicar-20261225T182016Z",
+   "tipo": "publicar",
+   "prioridade": 60,
+   "estado": "pendente",
+   "tentativas": 0,
+   "criada": "2026-12-25T18:20:16Z",
    "executada": null,
    "resultado": null,
    "motivo": "decisão do relógio",
-   "chave": "publicar-2026122516"
+   "chave": "publicar-2026122518"
   }
  ],
  "recusadas": [
