@@ -1,104 +1,104 @@
 {
  "jogo": "prancheta",
- "estrategia": "posse_normal",
+ "estrategia": "contra_ataque",
  "endereco": "https://html-classic.itch.zone/html/19604665/index.html?v=1791321920",
  "decisoes": [
   {
-   "t": 13.6,
+   "t": 13.8,
    "motivo": "abrir o menu do jogo",
    "acao": "toque em 500,87"
   },
   {
-   "t": 17.8,
+   "t": 18,
    "motivo": "aceitar o convite do clube",
    "acao": "toque em 500,179"
   },
   {
-   "t": 20.9,
+   "t": 21.2,
    "motivo": "aplicar a sugestão do staff",
    "acao": "toque em 500,232"
   },
   {
-   "t": 24,
+   "t": 24.4,
    "motivo": "aplicar o microciclo da semana",
    "acao": "toque em 500,612"
   },
   {
-   "t": 27.4,
+   "t": 27.9,
    "motivo": "abrir a prancheta",
    "acao": "toque em 500,259"
   },
   {
-   "t": 32.2,
+   "t": 33,
    "motivo": "jogar com o plano recomendado",
    "acao": "toque em 500,289"
   },
   {
-   "t": 34.9,
+   "t": 35.7,
    "motivo": "seguir sem mexer (sem instrução)",
    "acao": "toque em 636,573"
   },
   {
-   "t": 38.1,
+   "t": 38.5,
+   "motivo": "acelerar a partida",
+   "acao": "toque em 700,685"
+  },
+  {
+   "t": 41.8,
+   "motivo": "partida em andamento",
+   "acao": "toque em 700,685"
+  },
+  {
+   "t": 45.2,
    "motivo": "partida em andamento",
    "acao": "toque em 640,360"
   },
   {
-   "t": 41.5,
+   "t": 48.6,
    "motivo": "partida em andamento",
    "acao": "toque em 110,608"
   },
   {
-   "t": 44.8,
+   "t": 51.9,
    "motivo": "partida em andamento",
    "acao": "toque em 636,573"
   },
   {
-   "t": 48.1,
+   "t": 55.3,
+   "motivo": "partida em andamento",
+   "acao": "toque em 700,685"
+  },
+  {
+   "t": 58.6,
    "motivo": "partida em andamento",
    "acao": "toque em 640,360"
   },
   {
-   "t": 51.3,
-   "motivo": "partida em andamento",
-   "acao": "toque em 640,360"
-  },
-  {
-   "t": 54.6,
+   "t": 61.9,
    "motivo": "partida em andamento",
    "acao": "toque em 110,608"
   },
   {
-   "t": 58,
+   "t": 65.2,
    "motivo": "partida em andamento",
    "acao": "toque em 636,573"
   },
   {
-   "t": 61.3,
+   "t": 68.6,
+   "motivo": "partida em andamento",
+   "acao": "toque em 700,685"
+  },
+  {
+   "t": 71.8,
    "motivo": "partida em andamento",
    "acao": "toque em 640,360"
   },
   {
-   "t": 64.5,
-   "motivo": "partida em andamento",
-   "acao": "toque em 640,360"
-  },
-  {
-   "t": 67.7,
-   "motivo": "partida em andamento",
-   "acao": "toque em 110,608"
-  },
-  {
-   "t": 71,
-   "motivo": "partida em andamento",
-   "acao": "toque em 636,573"
-  },
-  {
-   "t": 74.2,
-   "motivo": "partida em andamento",
-   "acao": "toque em 640,360"
+   "t": 75.6,
+   "motivo": "pular para o fim da partida",
+   "acao": "toque em 900,705"
   }
  ],
- "passos_confirmados": 17,
- "toques_partida": 12
+ "passos_confirmados": 16,
+ "toques_partida": 10
 }
