@@ -9521,6 +9521,39 @@
     "passos_confirmados": 17
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-25T18:57:14Z",
+   "estrategia": "trigo",
+   "assinatura": "f6c032c2d833",
+   "resumo": {
+    "estrategia": "trigo",
+    "plantadas": 13,
+    "colhidas": 5,
+    "bicos": 1254,
+    "sementes": [],
+    "melhorias": [
+     {
+      "id": "poco",
+      "nome": "Cavar Poço",
+      "custo": -77,
+      "t": 58.5
+     },
+     {
+      "id": "lanterna",
+      "nome": "Acender Lanterna",
+      "custo": 85,
+      "t": 59.9
+     },
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 224,
+      "t": 62.9
+     }
+    ],
+    "verde_final": "A:0.038 B:0.035 C:0.036 D:0.000 E:0.010"
+   }
   }
  ]
 }
