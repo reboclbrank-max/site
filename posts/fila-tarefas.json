@@ -6263,6 +6263,18 @@
    "resultado": null,
    "motivo": "decisão do relógio",
    "chave": "pesquisar-2026122606"
+  },
+  {
+   "id": "aprender-20261226T070015Z",
+   "tipo": "aprender",
+   "prioridade": 30,
+   "estado": "feito",
+   "tentativas": 0,
+   "criada": "2026-12-26T07:00:15Z",
+   "executada": "2026-12-26T07:00:15Z",
+   "resultado": "decisão: MANTER · diferença dentro do ruído: melhor 01h (1.25) vs mediana 1.25, desvio 0.48\ngravado em posts/aprendizado.json",
+   "motivo": "decisão do relógio",
+   "chave": "aprender-2026122607"
   }
  ],
  "recusadas": [
