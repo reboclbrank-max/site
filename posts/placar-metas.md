@@ -11,17 +11,17 @@
 | YouTube: shorts | 4 | 13 | 0 | — | ATINGIDO | — |
 | itch: downloads | 100 | 58 | 42 | — | RENOVADA | +14 |
 | itch: seguidores (aposentada) | 10 | NAO_OBSERVAVEL | — | — | SEM_LEITURA | — |
-| itch: visitas | — | 256 | — | — | ACOMPANHADA | — |
+| itch: visitas | — | 257 | — | — | ACOMPANHADA | — |
 
-Prazo **vencido** em **2026-11-12** (há 43 dia(s)). Fecharam 1 de 4 meta(s) com alvo. Não fecharam: Bluesky: seguidores (observado 30 de 50, faltaram 20); YouTube: inscritos (observado 26 de 40, faltaram 14); itch: downloads (observado 58 de 100, faltaram 42). 3 meta(s) aposentada(s) ficam fora do veredito, sem leitura possível: Instagram: publicações, Instagram: seguidores, itch: seguidores (aposentada). O prazo era do dono, não do robô: renovar, aposentar ou manter o alvo escrito é decisão dele, com este número na mão.
+Prazo **vencido** em **2026-11-12** (há 44 dia(s)). Fecharam 1 de 4 meta(s) com alvo. Não fecharam: Bluesky: seguidores (observado 30 de 50, faltaram 20); YouTube: inscritos (observado 26 de 40, faltaram 14); itch: downloads (observado 58 de 100, faltaram 42). 3 meta(s) aposentada(s) ficam fora do veredito, sem leitura possível: Instagram: publicações, Instagram: seguidores, itch: seguidores (aposentada). O prazo era do dono, não do robô: renovar, aposentar ou manter o alvo escrito é decisão dele, com este número na mão.
 
 `por_dia` fica vazio a partir daqui: não há prazo para dividir a falta por dia.
 
 **Pelo ritmo medido** (delta desde 13/10 ÷ dias decorridos):
 
-- **Bluesky: seguidores** — RENOVADA: 0.233/dia → falta 20 → 86 dia(s), em 2027-03-21
-- **YouTube: inscritos** — RENOVADA: 0.027/dia → falta 14 → 519 dia(s), em 2028-05-27
-- **itch: downloads** — RENOVADA: 0.192/dia → falta 42 → 219 dia(s), em 2027-08-01
+- **Bluesky: seguidores** — RENOVADA: 0.23/dia → falta 20 → 87 dia(s), em 2027-03-23
+- **YouTube: inscritos** — RENOVADA: 0.027/dia → falta 14 → 519 dia(s), em 2028-05-28
+- **itch: downloads** — RENOVADA: 0.189/dia → falta 42 → 223 dia(s), em 2027-08-06
 
 > Nenhuma das metas em curso fecha o prazo com o ritmo medido. O prazo oficial continua escrito acima; as datas desta lista são o que o ritmo entrega de fato.
 
