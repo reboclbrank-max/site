@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-26T10:34:46Z",
+ "quando": "2026-12-26T19:41:08Z",
  "regra": {
   "janela_horas": 72,
   "criterio": "views do vídeo novo > mediana de views dos vídeos que o canal já tinha antes dele e inscritos ganhos >= 1 na mesma janela",
@@ -55,7 +55,7 @@
   "views_novo": 2,
   "mediana_base": 2.0,
   "inscritos_ganhos": null,
-  "horas_no_ar": 131.9,
+  "horas_no_ar": 141.0,
   "janela_horas": 72
  },
  "video_novo_veredito": {
@@ -65,7 +65,7 @@
    "views_novo": 2,
    "mediana_base": 2.0,
    "inscritos_ganhos": null,
-   "horas_no_ar": 131.9,
+   "horas_no_ar": 141.0,
    "janela_horas": 72
   }
  },
@@ -88,7 +88,7 @@
     "views_novo": 2,
     "mediana_base": 2.0,
     "inscritos_ganhos": 0,
-    "horas_no_ar": 131.9,
+    "horas_no_ar": 141.0,
     "janela_horas": 72
    }
   },
@@ -110,7 +110,7 @@
     "views_novo": 3,
     "mediana_base": 2.0,
     "inscritos_ganhos": 0,
-    "horas_no_ar": 136.9,
+    "horas_no_ar": 146.0,
     "janela_horas": 72
    }
   },
@@ -132,7 +132,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 0,
-    "horas_no_ar": 156.1,
+    "horas_no_ar": 165.2,
     "janela_horas": 72
    }
   },
@@ -154,7 +154,7 @@
     "views_novo": 1,
     "mediana_base": 2.0,
     "inscritos_ganhos": 0,
-    "horas_no_ar": 161.3,
+    "horas_no_ar": 170.4,
     "janela_horas": 72
    }
   },
@@ -176,7 +176,7 @@
     "views_novo": 1,
     "mediana_base": 2.0,
     "inscritos_ganhos": 0,
-    "horas_no_ar": 179.6,
+    "horas_no_ar": 188.7,
     "janela_horas": 72
    }
   },
@@ -198,7 +198,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 0,
-    "horas_no_ar": 184.7,
+    "horas_no_ar": 193.8,
     "janela_horas": 72
    }
   },
@@ -220,7 +220,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 0,
-    "horas_no_ar": 203.6,
+    "horas_no_ar": 212.7,
     "janela_horas": 72
    }
   },
@@ -242,7 +242,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 0,
-    "horas_no_ar": 208.5,
+    "horas_no_ar": 217.6,
     "janela_horas": 72
    }
   },
@@ -264,7 +264,7 @@
     "views_novo": 1,
     "mediana_base": 2.0,
     "inscritos_ganhos": 0,
-    "horas_no_ar": 229.2,
+    "horas_no_ar": 238.3,
     "janela_horas": 72
    }
   },
@@ -286,7 +286,7 @@
     "views_novo": 29,
     "mediana_base": 2.0,
     "inscritos_ganhos": 1,
-    "horas_no_ar": 400.2,
+    "horas_no_ar": 409.3,
     "janela_horas": 72
    }
   },
@@ -308,7 +308,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 778.4,
+    "horas_no_ar": 787.5,
     "janela_horas": 72
    }
   },
@@ -330,7 +330,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 783.1,
+    "horas_no_ar": 792.2,
     "janela_horas": 72
    }
   },
@@ -352,7 +352,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 806.6,
+    "horas_no_ar": 815.7,
     "janela_horas": 72
    }
   },
@@ -374,7 +374,7 @@
     "views_novo": 2,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 831.0,
+    "horas_no_ar": 840.1,
     "janela_horas": 72
    }
   },
@@ -396,7 +396,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 853.9,
+    "horas_no_ar": 863.0,
     "janela_horas": 72
    }
   },
@@ -418,7 +418,7 @@
     "views_novo": 2,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 877.4,
+    "horas_no_ar": 886.5,
     "janela_horas": 72
    }
   },
@@ -440,7 +440,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 880.0,
+    "horas_no_ar": 889.1,
     "janela_horas": 72
    }
   },
@@ -462,7 +462,7 @@
     "views_novo": 2,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 901.8,
+    "horas_no_ar": 910.9,
     "janela_horas": 72
    }
   },
@@ -484,7 +484,7 @@
     "views_novo": 15,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 925.3,
+    "horas_no_ar": 934.4,
     "janela_horas": 72
    }
   },
@@ -506,7 +506,7 @@
     "views_novo": 1,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 925.4,
+    "horas_no_ar": 934.5,
     "janela_horas": 72
    }
   },
@@ -528,7 +528,7 @@
     "views_novo": 16,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 934.2,
+    "horas_no_ar": 943.3,
     "janela_horas": 72
    }
   },
@@ -550,7 +550,7 @@
     "views_novo": 6,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 948.0,
+    "horas_no_ar": 957.1,
     "janela_horas": 72
    }
   },
@@ -572,7 +572,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 948.1,
+    "horas_no_ar": 957.2,
     "janela_horas": 72
    }
   },
@@ -594,7 +594,7 @@
     "views_novo": 12,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 949.4,
+    "horas_no_ar": 958.5,
     "janela_horas": 72
    }
   },
@@ -616,7 +616,7 @@
     "views_novo": 3,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 951.2,
+    "horas_no_ar": 960.3,
     "janela_horas": 72
    }
   },
@@ -638,7 +638,7 @@
     "views_novo": 1,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 971.1,
+    "horas_no_ar": 980.2,
     "janela_horas": 72
    }
   },
@@ -660,7 +660,7 @@
     "views_novo": 4,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 975.5,
+    "horas_no_ar": 984.6,
     "janela_horas": 72
    }
   },
@@ -682,7 +682,7 @@
     "views_novo": 9,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 995.3,
+    "horas_no_ar": 1004.4,
     "janela_horas": 72
    }
   },
@@ -704,7 +704,7 @@
     "views_novo": 2,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1000.2,
+    "horas_no_ar": 1009.3,
     "janela_horas": 72
    }
   },
@@ -726,7 +726,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1022.6,
+    "horas_no_ar": 1031.7,
     "janela_horas": 72
    }
   },
@@ -748,7 +748,7 @@
     "views_novo": 2,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1046.3,
+    "horas_no_ar": 1055.4,
     "janela_horas": 72
    }
   },
@@ -770,7 +770,7 @@
     "views_novo": 2,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1070.8,
+    "horas_no_ar": 1079.9,
     "janela_horas": 72
    }
   },
@@ -792,7 +792,7 @@
     "views_novo": 3,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1094.6,
+    "horas_no_ar": 1103.7,
     "janela_horas": 72
    }
   },
@@ -814,7 +814,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1115.9,
+    "horas_no_ar": 1125.0,
     "janela_horas": 72
    }
   },
@@ -836,7 +836,7 @@
     "views_novo": 1,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1139.5,
+    "horas_no_ar": 1148.6,
     "janela_horas": 72
    }
   },
@@ -858,7 +858,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1144.5,
+    "horas_no_ar": 1153.6,
     "janela_horas": 72
    }
   },
@@ -880,7 +880,7 @@
     "views_novo": 6,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1163.7,
+    "horas_no_ar": 1172.8,
     "janela_horas": 72
    }
   },
@@ -902,7 +902,7 @@
     "views_novo": 2,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1168.7,
+    "horas_no_ar": 1177.8,
     "janela_horas": 72
    }
   },
@@ -924,7 +924,7 @@
     "views_novo": 0,
     "mediana_base": 2.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1184.7,
+    "horas_no_ar": 1193.8,
     "janela_horas": 72
    }
   },
@@ -946,7 +946,7 @@
     "views_novo": 2,
     "mediana_base": 3.5,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1186.5,
+    "horas_no_ar": 1195.6,
     "janela_horas": 72
    }
   },
@@ -968,7 +968,7 @@
     "views_novo": 0,
     "mediana_base": 5.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1190.5,
+    "horas_no_ar": 1199.6,
     "janela_horas": 72
    }
   },
@@ -990,7 +990,7 @@
     "views_novo": 2,
     "mediana_base": 9.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1192.2,
+    "horas_no_ar": 1201.3,
     "janela_horas": 72
    }
   },
@@ -1012,7 +1012,7 @@
     "views_novo": 0,
     "mediana_base": 13.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1194.1,
+    "horas_no_ar": 1203.2,
     "janela_horas": 72
    }
   },
@@ -1034,7 +1034,7 @@
     "views_novo": 0,
     "mediana_base": 19.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1194.3,
+    "horas_no_ar": 1203.4,
     "janela_horas": 72
    }
   },
@@ -1056,7 +1056,7 @@
     "views_novo": 5,
     "mediana_base": 25.0,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1194.4,
+    "horas_no_ar": 1203.6,
     "janela_horas": 72
    }
   },
@@ -1078,7 +1078,7 @@
     "views_novo": 13,
     "mediana_base": 33.5,
     "inscritos_ganhos": 2,
-    "horas_no_ar": 1253.3,
+    "horas_no_ar": 1262.4,
     "janela_horas": 72
    }
   }
