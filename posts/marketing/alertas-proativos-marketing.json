@@ -2,21 +2,48 @@
   "ativo": true,
   "alertas": [
     {
-      "id": "al_1798321274150_001",
+      "id": "al_1798334636080_001",
       "tipo": "engajamento_baixo",
       "mensagem": "Engajamento baixo no youtube para prancheta: 2 interações",
       "severidade": "media",
       "rede": "youtube",
-      "criadoEm": "2026-12-26T21:41:14.150Z",
+      "criadoEm": "2026-12-27T01:23:56.080Z",
       "resolvido": false
     },
     {
-      "id": "al_1798321274403_002",
+      "id": "al_1798334636081_002",
+      "tipo": "fila_estagnada",
+      "mensagem": "Fila estagnada em instagram para ambos há 5h",
+      "severidade": "alta",
+      "rede": "instagram",
+      "criadoEm": "2026-12-27T01:23:56.081Z",
+      "resolvido": false
+    },
+    {
+      "id": "al_1798334636081_003",
+      "tipo": "fila_estagnada",
+      "mensagem": "Fila estagnada em instagram para ceifalume há 4h",
+      "severidade": "alta",
+      "rede": "instagram",
+      "criadoEm": "2026-12-27T01:23:56.081Z",
+      "resolvido": false
+    },
+    {
+      "id": "al_1798334636081_004",
+      "tipo": "fila_estagnada",
+      "mensagem": "Fila estagnada em instagram para prancheta há 4h",
+      "severidade": "alta",
+      "rede": "instagram",
+      "criadoEm": "2026-12-27T01:23:56.081Z",
+      "resolvido": false
+    },
+    {
+      "id": "al_1798334636342_005",
       "tipo": "token_expirando",
       "mensagem": "Token do Instagram INVÁLIDO agora ({\"error\":{\"message\":\"Error validating access token: Session has expired on Satur)",
       "severidade": "critica",
       "rede": "instagram",
-      "criadoEm": "2026-12-26T21:41:14.403Z",
+      "criadoEm": "2026-12-27T01:23:56.342Z",
       "resolvido": false
     }
   ],
@@ -37,7 +64,7 @@
       "ativo": true
     }
   ],
-  "ultima_execucao": "2026-12-26T21:41:14.150Z",
-  "criadoEm": "2026-12-26T21:41:14.149Z",
-  "atualizadoEm": "2026-12-26T21:41:14.403Z"
+  "ultima_execucao": "2026-12-27T01:23:56.080Z",
+  "criadoEm": "2026-12-27T01:23:56.080Z",
+  "atualizadoEm": "2026-12-27T01:23:56.342Z"
 }
