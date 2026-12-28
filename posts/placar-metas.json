@@ -32,11 +32,11 @@
    "partida": 13,
    "delta": 17,
    "por_dia": null,
-   "ritmo_medido": 0.227,
-   "previsao_dias": 89,
-   "prazo_estimado": "2027-03-26",
+   "ritmo_medido": 0.224,
+   "previsao_dias": 90,
+   "prazo_estimado": "2027-03-28",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.227/dia): prazo renovado para a data que o ritmo entrega (2027-03-26)"
+   "motivo": "não fecha no prazo no ritmo medido (0.224/dia): prazo renovado para a data que o ritmo entrega (2027-03-28)"
   },
   {
    "meta": "YouTube: inscritos",
@@ -48,11 +48,11 @@
    "partida": 24,
    "delta": 2,
    "por_dia": null,
-   "ritmo_medido": 0.027,
-   "previsao_dias": 519,
-   "prazo_estimado": "2028-05-29",
+   "ritmo_medido": 0.026,
+   "previsao_dias": 539,
+   "prazo_estimado": "2028-06-19",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.027/dia): prazo renovado para a data que o ritmo entrega (2028-05-29)"
+   "motivo": "não fecha no prazo no ritmo medido (0.026/dia): prazo renovado para a data que o ritmo entrega (2028-06-19)"
   },
   {
    "meta": "YouTube: shorts",
@@ -75,11 +75,11 @@
    "partida": 44,
    "delta": 14,
    "por_dia": null,
-   "ritmo_medido": 0.187,
-   "previsao_dias": 225,
-   "prazo_estimado": "2027-08-09",
+   "ritmo_medido": 0.184,
+   "previsao_dias": 229,
+   "prazo_estimado": "2027-08-14",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.187/dia): prazo renovado para a data que o ritmo entrega (2027-08-09)"
+   "motivo": "não fecha no prazo no ritmo medido (0.184/dia): prazo renovado para a data que o ritmo entrega (2027-08-14)"
   },
   {
    "meta": "itch: seguidores (aposentada)",
@@ -96,7 +96,7 @@
   {
    "meta": "itch: visitas",
    "alvo": "—",
-   "observado": 262,
+   "observado": 263,
    "falta": null,
    "status": "ACOMPANHADA",
    "fonte": "api.itch.io/profile/games (chave no runner)",
@@ -107,9 +107,9 @@
   }
  ],
  "placar_contexto": {
-  "dias_restantes": -45,
+  "dias_restantes": -46,
   "prazo": "2026-11-12",
-  "dias_decorridos": 75,
+  "dias_decorridos": 76,
   "metas_com_leitura": 5,
   "metas_sem_leitura": 2,
   "metas_aposentadas": 1
