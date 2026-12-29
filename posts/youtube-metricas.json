@@ -1,5 +1,5 @@
 {
- "medido_em": "2026-12-28T12:23:19Z",
+ "medido_em": "2026-12-29T00:17:16Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
   {
@@ -78,7 +78,7 @@
    "id": "XT7SfGRj0Kg",
    "titulo": "APK do CEIFALUME tem79 MB e instala fora da Play Store",
    "publicado_em": "2026-12-09T18:22:13Z",
-   "views": 37,
+   "views": 40,
    "likes": 0,
    "comentarios": 0
   },
@@ -198,7 +198,7 @@
    "id": "C_KjgaipGJg",
    "titulo": "PRANCHETA: sem instrução e velocidade rápida, mostrando a virada",
    "publicado_em": "2026-11-16T19:20:34Z",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comentarios": 0
   },
@@ -373,7 +373,7 @@
  ],
  "totais": {
   "videos": 46,
-  "views": 159,
+  "views": 163,
   "likes": 0,
   "comentarios": 1
  }
