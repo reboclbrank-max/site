@@ -2,30 +2,48 @@
   "ativo": true,
   "alertas": [
     {
-      "id": "al_1798496360878_001",
+      "id": "al_1798519029938_001",
       "tipo": "engajamento_baixo",
       "mensagem": "Engajamento baixo no youtube para prancheta: 2 interações",
       "severidade": "media",
       "rede": "youtube",
-      "criadoEm": "2026-12-28T22:19:20.878Z",
+      "criadoEm": "2026-12-29T04:37:09.938Z",
       "resolvido": false
     },
     {
-      "id": "al_1798496360878_002",
+      "id": "al_1798519029938_002",
       "tipo": "fila_estagnada",
-      "mensagem": "Fila estagnada em instagram para ambos há 2h",
+      "mensagem": "Fila estagnada em instagram para ambos há 8h",
       "severidade": "alta",
       "rede": "instagram",
-      "criadoEm": "2026-12-28T22:19:20.878Z",
+      "criadoEm": "2026-12-29T04:37:09.938Z",
       "resolvido": false
     },
     {
-      "id": "al_1798496361165_003",
+      "id": "al_1798519029938_003",
+      "tipo": "fila_estagnada",
+      "mensagem": "Fila estagnada em instagram para ceifalume há 7h",
+      "severidade": "alta",
+      "rede": "instagram",
+      "criadoEm": "2026-12-29T04:37:09.938Z",
+      "resolvido": false
+    },
+    {
+      "id": "al_1798519029939_004",
+      "tipo": "fila_estagnada",
+      "mensagem": "Fila estagnada em instagram para prancheta há 7h",
+      "severidade": "alta",
+      "rede": "instagram",
+      "criadoEm": "2026-12-29T04:37:09.939Z",
+      "resolvido": false
+    },
+    {
+      "id": "al_1798519030168_005",
       "tipo": "token_expirando",
       "mensagem": "Token do Instagram INVÁLIDO agora ({\"error\":{\"message\":\"Error validating access token: Session has expired on Satur)",
       "severidade": "critica",
       "rede": "instagram",
-      "criadoEm": "2026-12-28T22:19:21.165Z",
+      "criadoEm": "2026-12-29T04:37:10.168Z",
       "resolvido": false
     }
   ],
@@ -46,7 +64,7 @@
       "ativo": true
     }
   ],
-  "ultima_execucao": "2026-12-28T22:19:20.878Z",
-  "criadoEm": "2026-12-28T22:19:20.877Z",
-  "atualizadoEm": "2026-12-28T22:19:21.165Z"
+  "ultima_execucao": "2026-12-29T04:37:09.938Z",
+  "criadoEm": "2026-12-29T04:37:09.938Z",
+  "atualizadoEm": "2026-12-29T04:37:10.168Z"
 }
