@@ -10709,6 +10709,27 @@
     "passos_confirmados": 16
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-29T20:17:35Z",
+   "estrategia": "cara",
+   "assinatura": "15567840aae5",
+   "resumo": {
+    "estrategia": "cara",
+    "plantadas": 8,
+    "colhidas": 8,
+    "bicos": 1110,
+    "sementes": [],
+    "melhorias": [
+     {
+      "id": "composteira",
+      "nome": "Composteira",
+      "custo": -59,
+      "t": 114.4
+     }
+    ],
+    "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.000"
+   }
   }
  ]
 }
