@@ -25,18 +25,18 @@
   {
    "meta": "Bluesky: seguidores",
    "alvo": 50,
-   "observado": 30,
-   "falta": 20,
+   "observado": 29,
+   "falta": 21,
    "status": "RENOVADA",
    "fonte": "API pública do Bluesky",
    "partida": 13,
-   "delta": 17,
+   "delta": 16,
    "por_dia": null,
-   "ritmo_medido": 0.221,
-   "previsao_dias": 91,
-   "prazo_estimado": "2027-03-30",
+   "ritmo_medido": 0.205,
+   "previsao_dias": 103,
+   "prazo_estimado": "2027-04-12",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.221/dia): prazo renovado para a data que o ritmo entrega (2027-03-30)"
+   "motivo": "não fecha no prazo no ritmo medido (0.205/dia): prazo renovado para a data que o ritmo entrega (2027-04-12)"
   },
   {
    "meta": "YouTube: inscritos",
@@ -50,9 +50,9 @@
    "por_dia": null,
    "ritmo_medido": 0.026,
    "previsao_dias": 539,
-   "prazo_estimado": "2028-06-20",
+   "prazo_estimado": "2028-06-21",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.026/dia): prazo renovado para a data que o ritmo entrega (2028-06-20)"
+   "motivo": "não fecha no prazo no ritmo medido (0.026/dia): prazo renovado para a data que o ritmo entrega (2028-06-21)"
   },
   {
    "meta": "YouTube: shorts",
@@ -75,11 +75,11 @@
    "partida": 44,
    "delta": 14,
    "por_dia": null,
-   "ritmo_medido": 0.182,
-   "previsao_dias": 231,
-   "prazo_estimado": "2027-08-17",
+   "ritmo_medido": 0.179,
+   "previsao_dias": 235,
+   "prazo_estimado": "2027-08-22",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.182/dia): prazo renovado para a data que o ritmo entrega (2027-08-17)"
+   "motivo": "não fecha no prazo no ritmo medido (0.179/dia): prazo renovado para a data que o ritmo entrega (2027-08-22)"
   },
   {
    "meta": "itch: seguidores (aposentada)",
@@ -107,9 +107,9 @@
   }
  ],
  "placar_contexto": {
-  "dias_restantes": -47,
+  "dias_restantes": -48,
   "prazo": "2026-11-12",
-  "dias_decorridos": 77,
+  "dias_decorridos": 78,
   "metas_com_leitura": 5,
   "metas_sem_leitura": 2,
   "metas_aposentadas": 1
