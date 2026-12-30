@@ -11000,6 +11000,29 @@
     "passos_confirmados": 16
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-30T19:50:26Z",
+   "estrategia": "meia-cela",
+   "assinatura": "be67d4dc0d53",
+   "resumo": {
+    "estrategia": "meia-cela",
+    "plantadas": 11,
+    "colhidas": 6,
+    "bicos": 1231,
+    "sementes": [
+     "None"
+    ],
+    "melhorias": [
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 50,
+      "t": 28.6
+     }
+    ],
+    "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.000"
+   }
   }
  ]
 }
