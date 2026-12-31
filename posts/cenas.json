@@ -11211,6 +11211,33 @@
     "passos_confirmados": 17
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2026-12-31T20:05:17Z",
+   "estrategia": "nabo",
+   "assinatura": "75008275f4ce",
+   "resumo": {
+    "estrategia": "nabo",
+    "plantadas": 24,
+    "colhidas": 4,
+    "bicos": 925,
+    "sementes": [],
+    "melhorias": [
+     {
+      "id": "poco",
+      "nome": "Cavar Poço",
+      "custo": 108,
+      "t": 27.5
+     },
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 126,
+      "t": 84
+     }
+    ],
+    "verde_final": "A:0.038 B:0.035 C:0.036 D:0.000 E:0.044"
+   }
   }
  ]
 }
