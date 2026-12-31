@@ -13,15 +13,15 @@
 | itch: seguidores (aposentada) | 10 | NAO_OBSERVAVEL | — | — | SEM_LEITURA | — |
 | itch: visitas | — | 264 | — | — | ACOMPANHADA | — |
 
-Prazo **vencido** em **2026-11-12** (há 48 dia(s)). Fecharam 1 de 4 meta(s) com alvo. Não fecharam: Bluesky: seguidores (observado 29 de 50, faltaram 21); YouTube: inscritos (observado 26 de 40, faltaram 14); itch: downloads (observado 58 de 100, faltaram 42). 3 meta(s) aposentada(s) ficam fora do veredito, sem leitura possível: Instagram: publicações, Instagram: seguidores, itch: seguidores (aposentada). O prazo era do dono, não do robô: renovar, aposentar ou manter o alvo escrito é decisão dele, com este número na mão.
+Prazo **vencido** em **2026-11-12** (há 49 dia(s)). Fecharam 1 de 4 meta(s) com alvo. Não fecharam: Bluesky: seguidores (observado 29 de 50, faltaram 21); YouTube: inscritos (observado 26 de 40, faltaram 14); itch: downloads (observado 58 de 100, faltaram 42). 3 meta(s) aposentada(s) ficam fora do veredito, sem leitura possível: Instagram: publicações, Instagram: seguidores, itch: seguidores (aposentada). O prazo era do dono, não do robô: renovar, aposentar ou manter o alvo escrito é decisão dele, com este número na mão.
 
 `por_dia` fica vazio a partir daqui: não há prazo para dividir a falta por dia.
 
 **Pelo ritmo medido** (delta desde 13/10 ÷ dias decorridos):
 
-- **Bluesky: seguidores** — RENOVADA: 0.205/dia → falta 21 → 103 dia(s), em 2027-04-12
-- **YouTube: inscritos** — RENOVADA: 0.026/dia → falta 14 → 539 dia(s), em 2028-06-21
-- **itch: downloads** — RENOVADA: 0.179/dia → falta 42 → 235 dia(s), em 2027-08-22
+- **Bluesky: seguidores** — RENOVADA: 0.203/dia → falta 21 → 104 dia(s), em 2027-04-14
+- **YouTube: inscritos** — RENOVADA: 0.025/dia → falta 14 → 560 dia(s), em 2028-07-13
+- **itch: downloads** — RENOVADA: 0.177/dia → falta 42 → 238 dia(s), em 2027-08-26
 
 > Nenhuma das metas em curso fecha o prazo com o ritmo medido. O prazo oficial continua escrito acima; as datas desta lista são o que o ritmo entrega de fato.
 
