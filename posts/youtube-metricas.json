@@ -1,5 +1,5 @@
 {
- "medido_em": "2026-12-31T01:56:55Z",
+ "medido_em": "2026-12-31T11:32:13Z",
  "fonte": "YouTube Data API v3 · videos.list (part=snippet,statistics)",
  "videos": [
   {
@@ -366,14 +366,14 @@
    "id": "f5kQFOQs0To",
    "titulo": "CEIFALUME 0.1 — jogo idle de fazenda noturna (jogo indie brasileiro) — gameplay gravado no navegador",
    "publicado_em": "2026-11-04T05:17:56Z",
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "comentarios": 1
   }
  ],
  "totais": {
   "videos": 46,
-  "views": 173,
+  "views": 174,
   "likes": 0,
   "comentarios": 1
  }
