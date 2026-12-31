@@ -2,18 +2,11 @@
  "_o_que_e": "memoria do orquestrador 24h: o que ja foi feito e quando",
  "versao": 1,
  "ultima_publicacao": "2026-12-30T21:40:22Z",
- "ultima_medicao": "2026-12-30T18:00:17Z",
+ "ultima_medicao": "2026-12-31T00:00:18Z",
  "ultima_pesquisa": "2026-12-30T06:00:16Z",
  "ultima_aprendizagem": "2026-12-30T07:00:18Z",
- "pulsos": 2411,
+ "pulsos": 2412,
  "historico": [
-  {
-   "quando": "2026-12-30T07:20:22Z",
-   "acao": "dormir",
-   "motivo": "fora da janela (04h local)",
-   "codigo": 0,
-   "saida": "nada a fazer (dormir)"
-  },
   {
    "quando": "2026-12-30T07:40:20Z",
    "acao": "dormir",
@@ -286,6 +279,13 @@
    "motivo": "teto diario atingido (5 de 5)",
    "codigo": 0,
    "saida": "nada a fazer (dormir)"
+  },
+  {
+   "quando": "2026-12-31T00:00:18Z",
+   "acao": "medir",
+   "motivo": "fila: [medir-20261231T000018Z] decisão do relógio",
+   "codigo": 0,
+   "saida": "fila: 1 de 1 tarefa(s) feita(s) neste pulso"
   }
  ]
 }
