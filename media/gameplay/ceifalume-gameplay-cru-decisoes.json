@@ -1,9 +1,9 @@
 {
  "decisoes": [
   {
-   "t": 1.1,
+   "t": 1,
    "tutorial": 0,
-   "dialogo": 0.008,
+   "dialogo": 0.036,
    "titulo": 0,
    "hud": 0,
    "moedas": null,
@@ -24,7 +24,7 @@
    "barras": [
     0.194,
     0.234,
-    0.004,
+    0,
     0.048,
     0
    ],
@@ -32,38 +32,38 @@
    "acao": "toque em 640,484"
   },
   {
-   "t": 2.8,
+   "t": 2,
    "tutorial": 0,
-   "dialogo": 0.192,
-   "titulo": 0,
+   "dialogo": 0.156,
+   "titulo": 0.058,
    "hud": 0,
    "moedas": null,
    "verdes": [
     0,
-    0,
-    0,
-    0,
-    0
+    0.018,
+    0.001,
+    0.023,
+    0.006
    ],
    "cascas": [
     0,
     0,
     0,
-    0,
-    0
+    0.031,
+    0.043
    ],
    "barras": [
+    0.003,
     0,
     0,
     0,
-    0,
-    0
+    0.002
    ],
-   "motivo": "tela de abertura (sem HUD)",
+   "motivo": "tela de título (0.06)",
    "acao": "toque em 640,484"
   },
   {
-   "t": 4.8,
+   "t": 3.5,
    "tutorial": 0.585,
    "dialogo": 0.878,
    "titulo": 0,
@@ -94,7 +94,7 @@
    "acao": "toque em 640,331 · tutorial saiu da tela"
   },
   {
-   "t": 6.4,
+   "t": 4.7,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
@@ -125,7 +125,7 @@
    "acao": "semente + célula(s) A,B,C,D"
   },
   {
-   "t": 15,
+   "t": 13.2,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
@@ -148,87 +148,25 @@
    "barras": [
     0.006,
     0.008,
-    0.006,
+    0.004,
     0,
-    0.077
-   ],
-   "motivo": "save: fazenda crescendo, moeda no bico",
-   "acao": "rajada de 64 bicos (+64 moedas)"
-  },
-  {
-   "t": 16.4,
-   "tutorial": 0,
-   "dialogo": 0.08,
-   "titulo": 0,
-   "hud": 0.084,
-   "moedas": 25,
-   "verdes": [
-    0,
-    0,
-    0,
-    0,
-    0.01
-   ],
-   "cascas": [
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "barras": [
-    0.127,
-    0.116,
-    0.115,
-    0.118,
-    0.077
-   ],
-   "motivo": "save: 4 célula(s) vazia(s) [A,B,C,D]",
-   "acao": "semente + célula(s) A,B,C,D"
-  },
-  {
-   "t": 24.8,
-   "tutorial": 0,
-   "dialogo": 0.08,
-   "titulo": 0,
-   "hud": 0.084,
-   "moedas": 25,
-   "verdes": [
-    0,
-    0,
-    0,
-    0,
-    0.01
-   ],
-   "cascas": [
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "barras": [
-    0.145,
-    0.133,
-    0.132,
-    0.136,
     0.077
    ],
    "motivo": "save: fazenda crescendo, moeda no bico",
    "acao": "rajada de 70 bicos (+70 moedas)"
   },
   {
-   "t": 25.9,
+   "t": 14.2,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
    "hud": 0.084,
    "moedas": 25,
    "verdes": [
-    0.1,
-    0.092,
-    0.094,
-    0.122,
+    0,
+    0,
+    0,
+    0,
     0.01
    ],
    "cascas": [
@@ -239,27 +177,27 @@
     0
    ],
    "barras": [
-    0.266,
-    0.243,
-    0.245,
-    0.26,
+    0.129,
+    0.116,
+    0.117,
+    0.118,
     0.077
    ],
    "motivo": "save: 3 célula(s) vazia(s) [A,B,C]",
    "acao": "semente + célula(s) A,B,C"
   },
   {
-   "t": 27.5,
+   "t": 15.8,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 139,
+   "moedas": 75,
    "verdes": [
-    0.1,
-    0.092,
-    0.094,
-    0.122,
+    0,
+    0,
+    0,
+    0,
     0.01
    ],
    "cascas": [
@@ -270,27 +208,27 @@
     0
    ],
    "barras": [
-    0.278,
-    0.255,
-    0.257,
-    0.271,
+    0.142,
+    0.129,
+    0.13,
+    0.131,
     0.077
    ],
    "motivo": "comprar Cavar Poço (40 moedas · crescimento +10% (colhe antes, mais ciclos))",
-   "acao": "comprar Cavar Poço (nível 2)"
+   "acao": "tentei comprar Cavar Poço (não pegou)"
   },
   {
-   "t": 29.1,
+   "t": 17.3,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 139,
+   "moedas": 75,
    "verdes": [
-    0.1,
-    0.092,
-    0.094,
-    0.122,
+    0,
+    0,
+    0,
+    0,
     0.01
    ],
    "cascas": [
@@ -301,25 +239,56 @@
     0
    ],
    "barras": [
-    0.3,
-    0.274,
-    0.278,
-    0.293,
+    0.165,
+    0.151,
+    0.15,
+    0.156,
     0.077
    ],
    "motivo": "comprar Acender Lanterna (60 moedas · +1 moeda por colheita)",
    "acao": "tentei comprar Acender Lanterna (não pegou)"
   },
   {
-   "t": 37.6,
+   "t": 25.8,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 31,
+   "moedas": 35,
    "verdes": [
-    0.101,
-    0.093,
+    0.1,
+    0.092,
+    0.094,
+    0.122,
+    0.01
+   ],
+   "cascas": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "barras": [
+    0.188,
+    0.172,
+    0.171,
+    0.178,
+    0.077
+   ],
+   "motivo": "save: fazenda crescendo, moeda no bico",
+   "acao": "rajada de 88 bicos (+88 moedas)"
+  },
+  {
+   "t": 34.1,
+   "tutorial": 0,
+   "dialogo": 0.08,
+   "titulo": 0,
+   "hud": 0.084,
+   "moedas": 35,
+   "verdes": [
+    0.1,
+    0.092,
     0.094,
     0.122,
     0.01
@@ -334,20 +303,20 @@
    "barras": [
     0.325,
     0.296,
-    0.301,
-    0.318,
+    0.299,
+    0.316,
     0.077
    ],
    "motivo": "save: fazenda crescendo, moeda no bico",
-   "acao": "rajada de 70 bicos (+70 moedas)"
+   "acao": "rajada de 90 bicos (+90 moedas)"
   },
   {
-   "t": 46.1,
+   "t": 42.5,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 31,
+   "moedas": 35,
    "verdes": [
     0.038,
     0.035,
@@ -370,15 +339,15 @@
     0.077
    ],
    "motivo": "save: fazenda crescendo, moeda no bico",
-   "acao": "rajada de 73 bicos (+73 moedas)"
+   "acao": "rajada de 90 bicos (+90 moedas)"
   },
   {
-   "t": 54.7,
+   "t": 50.8,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 31,
+   "moedas": 35,
    "verdes": [
     0.038,
     0.035,
@@ -401,15 +370,15 @@
     0.077
    ],
    "motivo": "save: fazenda crescendo, moeda no bico",
-   "acao": "rajada de 73 bicos (+73 moedas)"
+   "acao": "rajada de 91 bicos (+91 moedas)"
   },
   {
-   "t": 63.1,
+   "t": 59.3,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 31,
+   "moedas": 35,
    "verdes": [
     0.038,
     0.035,
@@ -432,15 +401,15 @@
     0.077
    ],
    "motivo": "save: fazenda crescendo, moeda no bico",
-   "acao": "rajada de 74 bicos (+74 moedas)"
+   "acao": "rajada de 90 bicos (+90 moedas)"
   },
   {
-   "t": 71.8,
+   "t": 67.5,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 31,
+   "moedas": 35,
    "verdes": [
     0.038,
     0.035,
@@ -463,15 +432,15 @@
     0.077
    ],
    "motivo": "save: fazenda crescendo, moeda no bico",
-   "acao": "rajada de 75 bicos (+75 moedas)"
+   "acao": "rajada de 92 bicos (+92 moedas)"
   },
   {
-   "t": 80.2,
+   "t": 76,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 31,
+   "moedas": 35,
    "verdes": [
     0.038,
     0.035,
@@ -494,15 +463,108 @@
     0.077
    ],
    "motivo": "save: fazenda crescendo, moeda no bico",
-   "acao": "rajada de 74 bicos (+74 moedas)"
+   "acao": "rajada de 90 bicos (+90 moedas)"
   },
   {
-   "t": 82.3,
+   "t": 84.4,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 322,
+   "moedas": 35,
+   "verdes": [
+    0.038,
+    0.035,
+    0.036,
+    0,
+    0.01
+   ],
+   "cascas": [
+    0.028,
+    0.026,
+    0.026,
+    0.037,
+    0
+   ],
+   "barras": [
+    0.444,
+    0.407,
+    0.403,
+    0.444,
+    0.077
+   ],
+   "motivo": "save: fazenda crescendo, moeda no bico",
+   "acao": "rajada de 92 bicos (+92 moedas)"
+  },
+  {
+   "t": 92.9,
+   "tutorial": 0,
+   "dialogo": 0.08,
+   "titulo": 0,
+   "hud": 0.084,
+   "moedas": 35,
+   "verdes": [
+    0.038,
+    0.035,
+    0.036,
+    0,
+    0.01
+   ],
+   "cascas": [
+    0.028,
+    0.026,
+    0.026,
+    0.037,
+    0
+   ],
+   "barras": [
+    0.444,
+    0.407,
+    0.403,
+    0.444,
+    0.077
+   ],
+   "motivo": "save: fazenda crescendo, moeda no bico",
+   "acao": "rajada de 90 bicos (+90 moedas)"
+  },
+  {
+   "t": 101.1,
+   "tutorial": 0,
+   "dialogo": 0.08,
+   "titulo": 0,
+   "hud": 0.084,
+   "moedas": 35,
+   "verdes": [
+    0.038,
+    0.035,
+    0.036,
+    0,
+    0.01
+   ],
+   "cascas": [
+    0.028,
+    0.026,
+    0.026,
+    0.037,
+    0
+   ],
+   "barras": [
+    0.444,
+    0.407,
+    0.403,
+    0.444,
+    0.077
+   ],
+   "motivo": "save: fazenda crescendo, moeda no bico",
+   "acao": "rajada de 92 bicos (+92 moedas)"
+  },
+  {
+   "t": 102.8,
+   "tutorial": 0,
+   "dialogo": 0.08,
+   "titulo": 0,
+   "hud": 0.084,
+   "moedas": 849,
    "verdes": [
     0.038,
     0.035,
@@ -528,12 +590,12 @@
    "acao": "tentei comprar Composteira (não pegou)"
   },
   {
-   "t": 84,
+   "t": 104.1,
    "tutorial": 0,
    "dialogo": 0.08,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 322,
+   "moedas": 849,
    "verdes": [
     0.038,
     0.035,
@@ -559,12 +621,43 @@
    "acao": "comprar Comprar campo (nível 0)"
   },
   {
-   "t": 85.6,
+   "t": 104.6,
    "tutorial": 0,
    "dialogo": 0.079,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 196,
+   "moedas": 593,
+   "verdes": [
+    0.038,
+    0.035,
+    0.036,
+    0,
+    0
+   ],
+   "cascas": [
+    0.028,
+    0.026,
+    0.026,
+    0.037,
+    0
+   ],
+   "barras": [
+    0.444,
+    0.407,
+    0.403,
+    0.444,
+    0.075
+   ],
+   "motivo": "subir para Milho (venda 35 por ciclo)",
+   "acao": "aba da semente Milho"
+  },
+  {
+   "t": 105.8,
+   "tutorial": 0,
+   "dialogo": 0.079,
+   "titulo": 0,
+   "hud": 0.084,
+   "moedas": 593,
    "verdes": [
     0.038,
     0.035,
@@ -590,12 +683,12 @@
    "acao": "colher A,B,C,D + vender"
   },
   {
-   "t": 86.2,
+   "t": 106.6,
    "tutorial": 0,
    "dialogo": 0.078,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 196,
+   "moedas": 593,
    "verdes": [
     0,
     0,
@@ -621,12 +714,12 @@
    "acao": "semente + célula(s) E"
   },
   {
-   "t": 87.8,
+   "t": 114.9,
    "tutorial": 0,
-   "dialogo": 0.079,
+   "dialogo": 0.078,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 166,
+   "moedas": 593,
    "verdes": [
     0,
     0,
@@ -646,49 +739,18 @@
     0,
     0,
     0,
-    0.078
-   ],
-   "motivo": "save: 4 célula(s) vazia(s) [A,B,C,D]",
-   "acao": "semente + célula(s) A,B,C,D"
-  },
-  {
-   "t": 96.2,
-   "tutorial": 0,
-   "dialogo": 0.079,
-   "titulo": 0,
-   "hud": 0.084,
-   "moedas": 166,
-   "verdes": [
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "cascas": [
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "barras": [
-    0.012,
-    0.011,
-    0.008,
-    0,
-    0.091
+    0.076
    ],
    "motivo": "save: fazenda crescendo, moeda no bico",
-   "acao": "rajada de 70 bicos (+70 moedas)"
+   "acao": "rajada de 87 bicos (+87 moedas)"
   },
   {
-   "t": 98,
+   "t": 116.3,
    "tutorial": 0,
    "dialogo": 0.079,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 166,
+   "moedas": 593,
    "verdes": [
     0,
     0,
@@ -704,28 +766,28 @@
     0
    ],
    "barras": [
-    0.158,
-    0.143,
-    0.142,
-    0.145,
-    0.185
+    0,
+    0,
+    0,
+    0,
+    0.097
    ],
-   "motivo": "save: 4 célula(s) vazia(s) [A,B,C,D]",
-   "acao": "semente + célula(s) A,B,C,D"
+   "motivo": "save: 4 célula(s) pronta(s) [A,B,C,D]",
+   "acao": "colher A,B,C,D + vender"
   },
   {
-   "t": 106.4,
+   "t": 117.1,
    "tutorial": 0,
-   "dialogo": 0.079,
+   "dialogo": 0.078,
    "titulo": 0,
    "hud": 0.084,
-   "moedas": 166,
+   "moedas": 593,
    "verdes": [
-    0.1,
-    0.092,
-    0.094,
     0,
-    0.078
+    0,
+    0,
+    0,
+    0
    ],
    "cascas": [
     0,
@@ -735,147 +797,85 @@
     0
    ],
    "barras": [
-    0.185,
-    0.168,
-    0.167,
-    0.172,
-    0.202
+    0,
+    0.002,
+    0.002,
+    0,
+    0.1
+   ],
+   "motivo": "save: 1 célula(s) vazia(s) [E]",
+   "acao": "semente + célula(s) E"
+  },
+  {
+   "t": 125.4,
+   "tutorial": 0,
+   "dialogo": 0.078,
+   "titulo": 0,
+   "hud": 0.084,
+   "moedas": 612,
+   "verdes": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cascas": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "barras": [
+    0.002,
+    0.006,
+    0.004,
+    0,
+    0.101
    ],
    "motivo": "save: fazenda crescendo, moeda no bico",
-   "acao": "rajada de 69 bicos (+69 moedas)"
-  },
-  {
-   "t": 108.1,
-   "tutorial": 0,
-   "dialogo": 0.079,
-   "titulo": 0,
-   "hud": 0.084,
-   "moedas": 166,
-   "verdes": [
-    0.101,
-    0.092,
-    0.094,
-    0.122,
-    0.078
-   ],
-   "cascas": [
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "barras": [
-    0.332,
-    0.3,
-    0.303,
-    0.318,
-    0.295
-   ],
-   "motivo": "save: 4 célula(s) vazia(s) [A,B,C,D]",
-   "acao": "semente + célula(s) A,B,C,D"
-  },
-  {
-   "t": 116.6,
-   "tutorial": 0,
-   "dialogo": 0.079,
-   "titulo": 0,
-   "hud": 0.084,
-   "moedas": 166,
-   "verdes": [
-    0.101,
-    0.092,
-    0.094,
-    0.122,
-    0.078
-   ],
-   "cascas": [
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "barras": [
-    0.358,
-    0.325,
-    0.328,
-    0.345,
-    0.312
-   ],
-   "motivo": "save: fazenda crescendo, moeda no bico",
-   "acao": "rajada de 70 bicos (+70 moedas)"
-  },
-  {
-   "t": 125.3,
-   "tutorial": 0,
-   "dialogo": 0.079,
-   "titulo": 0.001,
-   "hud": 0.084,
-   "moedas": 285,
-   "verdes": [
-    0.038,
-    0.035,
-    0.036,
-    0,
-    0.044
-   ],
-   "cascas": [
-    0.028,
-    0.026,
-    0.026,
-    0.037,
-    0.022
-   ],
-   "barras": [
-    0.444,
-    0.407,
-    0.403,
-    0.444,
-    0.357
-   ],
-   "motivo": "save: fazenda crescendo, moeda no bico",
-   "acao": "rajada de 71 bicos (+71 moedas)"
+   "acao": "rajada de 85 bicos (+85 moedas)"
   },
   {
    "t": 133.7,
    "tutorial": 0,
    "dialogo": 0.079,
-   "titulo": 0.001,
+   "titulo": 0,
    "hud": 0.084,
-   "moedas": 285,
+   "moedas": 612,
    "verdes": [
-    0.038,
-    0.035,
-    0.036,
     0,
-    0.044
+    0,
+    0,
+    0,
+    0
    ],
    "cascas": [
-    0.028,
-    0.026,
-    0.026,
-    0.037,
-    0.022
+    0,
+    0,
+    0,
+    0,
+    0
    ],
    "barras": [
-    0.444,
-    0.407,
-    0.403,
-    0.444,
-    0.357
+    0.035,
+    0.035,
+    0.033,
+    0.032,
+    0.122
    ],
    "motivo": "save: fazenda crescendo, moeda no bico",
-   "acao": "rajada de 72 bicos (+72 moedas)"
+   "acao": "rajada de 87 bicos (+87 moedas)"
   }
  ],
- "plantadas": 24,
- "colhidas": 4,
+ "plantadas": 9,
+ "colhidas": 8,
  "telas": 3,
- "bicos": 925,
- "bicos_por_minuto": 426.9,
- "verde_final": "A:0.038 B:0.035 C:0.036 D:0.000 E:0.044",
- "tutorial_segundos": 1.6,
+ "bicos": 1234,
+ "bicos_por_minuto": 569.5,
+ "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.000",
+ "tutorial_segundos": 1.2,
  "tutorial_fechou": true,
  "tutorial_toques": 1,
  "economia": {
@@ -925,33 +925,33 @@
    "tutorial_visto": true
   },
   "fim": {
-   "moedas": 285,
+   "moedas": 612,
    "campos": 6,
    "camposLista": [
     {
-     "planta": "nabo",
+     "planta": "milho",
      "pronto": false,
-     "tempo": 22.365314181818185
+     "tempo": 0.6021729999999993
     },
     {
-     "planta": "nabo",
+     "planta": "milho",
      "pronto": false,
-     "tempo": 22.065962181818183
+     "tempo": 0.44000000000000006
     },
     {
-     "planta": "nabo",
+     "planta": "milho",
      "pronto": false,
-     "tempo": 21.797116181818183
+     "tempo": 0.23833333333333337
     },
     {
-     "planta": "nabo",
+     "planta": "milho",
      "pronto": false,
-     "tempo": 21.512494181818187
+     "tempo": 0
     },
     {
-     "planta": "nabo",
+     "planta": "milho",
      "pronto": false,
-     "tempo": 23.08052018181818
+     "tempo": 10.364740833333341
     },
     {
      "planta": "",
@@ -960,10 +960,10 @@
     }
    ],
    "dia": 1,
-   "semente": 0,
+   "semente": 1,
    "niveis": {
     "celeiro": 0,
-    "poco": 2,
+    "poco": 1,
     "lanterna": 0,
     "ajudante": 0,
     "composteira": 2,
@@ -980,31 +980,31 @@
    "tutorial_visto": true
   },
   "resumo": {
-   "gasto": 234,
-   "gasto_sementes": 120,
-   "ganho": 614,
-   "ganho_por_minuto": 283.38
+   "gasto": 256,
+   "gasto_sementes": 45,
+   "ganho": 888,
+   "ganho_por_minuto": 409.85
   },
   "melhorias": [
    {
-    "id": "poco",
-    "nome": "Cavar Poço",
-    "custo": 108,
-    "t": 27.5
-   },
-   {
     "id": "campo",
     "nome": "Comprar campo",
-    "custo": 126,
-    "t": 84
+    "custo": 256,
+    "t": 104.1
    }
   ],
-  "gasto_sementes": 120,
-  "sementes": []
+  "gasto_sementes": 45,
+  "sementes": [
+   {
+    "nome": "Milho",
+    "ok": true,
+    "t": 117.1
+   }
+  ]
  },
- "estrategia": "nabo",
+ "estrategia": "milho",
  "cena": {
-  "tetoSemente": 0,
+  "tetoSemente": 1,
   "tetoCelulas": 9
  },
  "limite": {

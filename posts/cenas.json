@@ -11414,6 +11414,29 @@
     "passos_confirmados": 16
    },
    "jogo": "prancheta"
+  },
+  {
+   "quando": "2027-01-01T20:13:52Z",
+   "estrategia": "milho",
+   "assinatura": "e81de4749a76",
+   "resumo": {
+    "estrategia": "milho",
+    "plantadas": 9,
+    "colhidas": 8,
+    "bicos": 1234,
+    "sementes": [
+     "None"
+    ],
+    "melhorias": [
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 256,
+      "t": 104.1
+     }
+    ],
+    "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.000"
+   }
   }
  ]
 }
