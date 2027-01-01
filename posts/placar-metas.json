@@ -32,11 +32,11 @@
    "partida": 13,
    "delta": 16,
    "por_dia": null,
-   "ritmo_medido": 0.203,
-   "previsao_dias": 104,
-   "prazo_estimado": "2027-04-14",
+   "ritmo_medido": 0.2,
+   "previsao_dias": 105,
+   "prazo_estimado": "2027-04-16",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.203/dia): prazo renovado para a data que o ritmo entrega (2027-04-14)"
+   "motivo": "não fecha no prazo no ritmo medido (0.2/dia): prazo renovado para a data que o ritmo entrega (2027-04-16)"
   },
   {
    "meta": "YouTube: inscritos",
@@ -50,9 +50,9 @@
    "por_dia": null,
    "ritmo_medido": 0.025,
    "previsao_dias": 560,
-   "prazo_estimado": "2028-07-13",
+   "prazo_estimado": "2028-07-14",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.025/dia): prazo renovado para a data que o ritmo entrega (2028-07-13)"
+   "motivo": "não fecha no prazo no ritmo medido (0.025/dia): prazo renovado para a data que o ritmo entrega (2028-07-14)"
   },
   {
    "meta": "YouTube: shorts",
@@ -68,18 +68,18 @@
   {
    "meta": "itch: downloads",
    "alvo": 100,
-   "observado": 58,
-   "falta": 42,
+   "observado": 60,
+   "falta": 40,
    "status": "RENOVADA",
    "fonte": "api.itch.io/profile/games (chave no runner)",
    "partida": 44,
-   "delta": 14,
+   "delta": 16,
    "por_dia": null,
-   "ritmo_medido": 0.177,
-   "previsao_dias": 238,
-   "prazo_estimado": "2027-08-26",
+   "ritmo_medido": 0.2,
+   "previsao_dias": 200,
+   "prazo_estimado": "2027-07-20",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.177/dia): prazo renovado para a data que o ritmo entrega (2027-08-26)"
+   "motivo": "não fecha no prazo no ritmo medido (0.2/dia): prazo renovado para a data que o ritmo entrega (2027-07-20)"
   },
   {
    "meta": "itch: seguidores (aposentada)",
@@ -107,9 +107,9 @@
   }
  ],
  "placar_contexto": {
-  "dias_restantes": -49,
+  "dias_restantes": -50,
   "prazo": "2026-11-12",
-  "dias_decorridos": 79,
+  "dias_decorridos": 80,
   "metas_com_leitura": 5,
   "metas_sem_leitura": 2,
   "metas_aposentadas": 1
