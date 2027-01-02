@@ -11437,6 +11437,33 @@
     ],
     "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.000"
    }
+  },
+  {
+   "quando": "2027-01-02T17:05:14Z",
+   "estrategia": "trigo",
+   "assinatura": "b9762d0d1f54",
+   "resumo": {
+    "estrategia": "trigo",
+    "plantadas": 8,
+    "colhidas": 12,
+    "bicos": 1149,
+    "sementes": [],
+    "melhorias": [
+     {
+      "id": "composteira",
+      "nome": "Composteira",
+      "custo": 139,
+      "t": 103.9
+     },
+     {
+      "id": "campo",
+      "nome": "Comprar campo",
+      "custo": 139,
+      "t": 105.7
+     }
+    ],
+    "verde_final": "A:0.000 B:0.000 C:0.000 D:0.000 E:0.000"
+   }
   }
  ]
 }
