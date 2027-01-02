@@ -25,18 +25,18 @@
   {
    "meta": "Bluesky: seguidores",
    "alvo": 50,
-   "observado": 29,
-   "falta": 21,
+   "observado": 30,
+   "falta": 20,
    "status": "RENOVADA",
    "fonte": "API pública do Bluesky",
    "partida": 13,
-   "delta": 16,
+   "delta": 17,
    "por_dia": null,
-   "ritmo_medido": 0.2,
-   "previsao_dias": 105,
-   "prazo_estimado": "2027-04-16",
+   "ritmo_medido": 0.21,
+   "previsao_dias": 96,
+   "prazo_estimado": "2027-04-08",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.2/dia): prazo renovado para a data que o ritmo entrega (2027-04-16)"
+   "motivo": "não fecha no prazo no ritmo medido (0.21/dia): prazo renovado para a data que o ritmo entrega (2027-04-08)"
   },
   {
    "meta": "YouTube: inscritos",
@@ -50,9 +50,9 @@
    "por_dia": null,
    "ritmo_medido": 0.025,
    "previsao_dias": 560,
-   "prazo_estimado": "2028-07-14",
+   "prazo_estimado": "2028-07-15",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.025/dia): prazo renovado para a data que o ritmo entrega (2028-07-14)"
+   "motivo": "não fecha no prazo no ritmo medido (0.025/dia): prazo renovado para a data que o ritmo entrega (2028-07-15)"
   },
   {
    "meta": "YouTube: shorts",
@@ -75,11 +75,11 @@
    "partida": 44,
    "delta": 16,
    "por_dia": null,
-   "ritmo_medido": 0.2,
-   "previsao_dias": 200,
-   "prazo_estimado": "2027-07-20",
+   "ritmo_medido": 0.198,
+   "previsao_dias": 203,
+   "prazo_estimado": "2027-07-24",
    "no_prazo": false,
-   "motivo": "não fecha no prazo no ritmo medido (0.2/dia): prazo renovado para a data que o ritmo entrega (2027-07-20)"
+   "motivo": "não fecha no prazo no ritmo medido (0.198/dia): prazo renovado para a data que o ritmo entrega (2027-07-24)"
   },
   {
    "meta": "itch: seguidores (aposentada)",
@@ -96,7 +96,7 @@
   {
    "meta": "itch: visitas",
    "alvo": "—",
-   "observado": 264,
+   "observado": 265,
    "falta": null,
    "status": "ACOMPANHADA",
    "fonte": "api.itch.io/profile/games (chave no runner)",
@@ -107,9 +107,9 @@
   }
  ],
  "placar_contexto": {
-  "dias_restantes": -50,
+  "dias_restantes": -51,
   "prazo": "2026-11-12",
-  "dias_decorridos": 80,
+  "dias_decorridos": 81,
   "metas_com_leitura": 5,
   "metas_sem_leitura": 2,
   "metas_aposentadas": 1
