@@ -7151,6 +7151,18 @@
    "resultado": "decisão: MANTER · diferença dentro do ruído: melhor 01h (1.25) vs mediana 1.25, desvio 0.48\ngravado em posts/aprendizado.json",
    "motivo": "decisão do relógio",
    "chave": "aprender-2027010207"
+  },
+  {
+   "id": "publicar-20270102T120022Z",
+   "tipo": "publicar",
+   "prioridade": 60,
+   "estado": "feito",
+   "tentativas": 0,
+   "criada": "2027-01-02T12:00:22Z",
+   "executada": "2027-01-02T12:00:22Z",
+   "resultado": "janela: dentro da janela (09h local); ciclos hoje 0/5\nRESUMO: publicacao=RECUSADA (nenhum dos 8 textos passou: nota do juízo abaixo do mínimo (0.39 < 0.65); nota do juízo abaixo do mínimo (0.61 < 0.65); nota do juízo abaixo do mínimo (0.39 < 0.65))\n/home/runner/work/site/site/tools/postador.py:890: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future v",
+   "motivo": "decisão do relógio",
+   "chave": "publicar-2027010212"
   }
  ],
  "recusadas": [
