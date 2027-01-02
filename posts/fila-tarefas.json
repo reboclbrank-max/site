@@ -7127,6 +7127,18 @@
    "resultado": null,
    "motivo": "decisão do relógio",
    "chave": "pesquisar-2027010206"
+  },
+  {
+   "id": "medir-20270102T062019Z",
+   "tipo": "medir",
+   "prioridade": 90,
+   "estado": "feito",
+   "tentativas": 0,
+   "criada": "2027-01-02T06:20:19Z",
+   "executada": "2027-01-02T06:20:19Z",
+   "resultado": "da em 25/10/2026 — o itch não publica contagem de seguidores em API nem em página pública\"\n  },\n  {\n   \"meta\": \"itch: visitas\",\n   \"alvo\": \"—\",\n   \"observado\": 265,\n   \"falta\": null,\n   \"status\": \"ACOMPANHADA\",\n   \"fonte\": \"api.itch.io/profile/games (chave no runner)\",\n   \"partida\": null,\n   \"delta\": null,\n   \"por_dia\": null,\n   \"motivo\": \"medida no lugar de itch: seguidores, sem alvo (alvo é deci",
+   "motivo": "decisão do relógio",
+   "chave": "medir-2027010206"
   }
  ],
  "recusadas": [
